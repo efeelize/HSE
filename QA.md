@@ -538,3 +538,94 @@ QA.md
 ### Q:Consider your own organisation’s health and safety policy. How does your organisation “live out” its policy in real life?
 
 ## 2.3 ISO45001 - An International H&S Management System Standard（教材 p169–186）
+
+### 视频练习截图（Claude 整理）
+
+![2.3 视频练习：17 项管理活动归入 PDCA](img/2.3-quiz-pdca-sort-17-items.png)
+
+> 视频练习要点（17 项归类）：
+> - **Plan**：维护计划（maintenance schedules）、安全方针、明确的角色和职责、培训矩阵（training matrices）、目标
+> - **Do**：培训、监督、沟通、执行规定（enforcement）、提供设备
+> - **Check**：检查（inspections）、审核、调查、事故报告
+> - **Act**：吸取教训、决定改进措施、评审绩效（review performance）
+> - ⚠️ 「维护计划」「培训矩阵」是**定好要做什么**，归 Plan；真正去维护、去培训才是 Do。
+
+![2.3 视频练习：BrightBuild 场景](img/2.3-quiz-brightbuild-scenario.png)
+
+![2.3 视频练习：BrightBuild 归类答案（Plan / Do）](img/2.3-quiz-brightbuild-pdca-answers.png)
+
+> 视频练习要点（BrightBuild）：
+> - **Plan**：识别现场主要危害和风险、建立法规清单（legal register）、设定减少事故的明确目标
+> - **Do**：为安全设备提供资源、每日班前简报、安全带和脚手架使用培训、建立记录和传达安全信息的程序
+
+![2.3 视频练习：GreenBuild 场景](img/2.3-quiz-greenbuild-scenario.png)
+
+![2.3 视频练习：GreenBuild 归类答案（PDCA）](img/2.3-quiz-greenbuild-pdca-answers.png)
+
+> 视频练习要点（GreenBuild）：
+> - **Plan**：识别高处作业和石棉危害、设定「零高处坠落」目标、建立法规清单、分配安全职责
+> - **Do**：提供脚手架、安全带和防尘系统；每周简报和隐患上报平台；石棉意识和人工搬运培训；消防和疏散演练
+> - **Check**：安排项目内部审核、现场检查和安全采样、把审核结果交给管理评审
+> - **Act**：调查起重险兆事件、找出分包商监督的缺陷、用吸取的教训持续改进
+> - ⚠️ 视频把「调查险兆事件」归 **Act**，但教材 p182–183 说：ISO 45001 把事故调查放在 **Check**（条款 9），HSG65 放在 **Act**。管理评审也一样：ISO 45001 归 Check（p181），HSG65 归 Act。考试答 PDCA 题时，**写明按哪个模型归类**。
+
+![2.3 ISO 45001 目录：条款 6–7](img/2.3-iso45001-contents-clause6-7.png)
+
+![2.3 ISO 45001 目录：条款 8–10](img/2.3-iso45001-contents-clause8-10.png)
+
+![2.3 视频练习：ISO 45001 条款归入 PDCA](img/2.3-quiz-clauses-to-pdca.png)
+
+> 视频练习要点（条款 → PDCA）：
+> - **Plan**：条款 6 策划（危害识别和风险评估、目标和实现目标的计划）
+> - **Do**：条款 7 支持、条款 8 运行（包括 8.2 应急准备和响应）
+> - **Check**：条款 9 绩效评价（包括 9.3 管理评审）
+> - **Act**：条款 10 改进
+> - 视频建议考试时把 ISO 45001 目录放在手边，方便判断场景里的做法属于哪个条款。条款 4（组织背景）和 5（领导力和员工参与）不在截图里，教材 p170、p173 把领导力放在 PDCA 的中心。
+
+### 2）考试重点（Claude 补充）
+
+> ⭐⭐⭐ ISO 45001 的性质（p169、p171）：国际标准，由独立于政府的标准委员会制定，2018 年 3 月取代 OHSAS 18001。**法律不强制**；实施了 ISO 45001 **不等于**守法（UK HSE 的观点）。HSE 提醒它可能**过于官僚、对某些组织不相称**；但标准本身说小型低风险组织可以用简单的体系。和 HSG65、ILO-OSH 2001 相比，最大的优势是**可以获得外部认证**。
+
+> ⭐⭐⭐ 条款和 PDCA 的对应（p170–171）：
+> - 条款 4 组织背景、条款 5 领导力和员工参与：PDCA 的基础和中心
+> - **Plan** = 条款 6 策划
+> - **Do** = 条款 7 支持 + 条款 8 运行
+> - **Check** = 条款 9 绩效评价
+> - **Act** = 条款 10 改进
+
+> ⭐⭐ 组织背景（p172，条款 4）：先了解**内部和外部因素**，以及员工和其他相关方（承包商、供应商、监管机构）的需求，再建体系。外部：文化、社会、政治、法律、财务、技术、环境、市场；内部：结构、角色、文化、方针、战略、资源、决策方式。目的是让体系**不是通用模板，而是针对本组织**（tailored）。然后据此确定体系的**范围**（一个现场、一个部门或整个企业）。
+
+> ⭐⭐⭐ 领导力和员工参与（p173–174，条款 5）：方针由最高管理层建立和支持；领导承诺**看得见**（把安全融入经营战略、提供资源、以身作则）；角色和职责明确；在各层级设定与方针挂钩、可衡量的目标；**积极鼓励员工参与和协商**。没有这两样，PDCA 只是「纸上作业」。
+
+> ⭐⭐⭐ 策划（p174–175，条款 6，Plan）：识别危害、风险和机会（包括非常规活动、紧急情况、压力和工作量）；保持守法（很多组织用**法规清单 legal register**）；设定**可衡量的目标**；计划行动（做什么、谁负责、何时完成、怎样评价）。
+
+> ⭐⭐⭐ 策划 vs 运行（p175、p179）：条款 6 是**战略层面**，决定要管什么风险、追求什么目标；条款 8 是**执行层面**，落实控制措施、安全作业制度。**Planning sets the direction; Operation puts it into action.**
+
+> ⭐⭐ 支持（p176–177，条款 7，Do）：资源（时间、钱、人、设备、技能）；能力（不只是证书，要能在实际中应用）；意识（员工了解方针、目标、危害、自己行为的影响和**不遵守的后果**）；**双向**沟通（包括承包商和访客）；文件化信息（受控、保持最新版本）。
+> - 📖 Will's Insights（p177）：张贴在工位上的旧版作业程序容易过期，审核发现会被开**轻微不符合项**。最好放在文件夹里统一管理。
+
+> ⭐⭐⭐ 运行（p178–179，条款 8，Do）：运行策划和控制（安全作业制度、施工方案、按**控制层级**优先消除和替代）；**变更管理**；**采购和承包商**（进来的设备、材料和服务要符合安全标准，承包商按本组织的安排安全作业）；**应急准备和响应**（识别紧急情况、准备程序、培训、**测试演练**）。
+> - 📖 Will's Insights（p179）：采购部门常为了短期省钱，雇了不合格的承包商、买了不达标的设备。采购流程应与安全管理体系挂钩。
+
+> ⭐⭐⭐ 绩效评价（p180–181，条款 9，Check）：监测和测量（检查、巡视、采样、分析事故和险兆趋势）；**合规评价**；**内部审核**（按计划间隔，看体系是否按预期运行，找优点、缺点和改进点）；**管理评审**（高层定期判断体系是否仍然适合、充分、有效，确保资源充足、改进由上而下推动）。
+
+> ⭐⭐⭐ 改进（p182，条款 10，Act）：两条路线——
+> - **被动路线**：事故、险兆、违反程序 → 按**不符合项**处理 → 相称地调查 → 找直接、间接、根本原因 → **纠正措施** → 验证有效性 → 标准化并分享。
+> - **主动路线**：即使没出事，Check 的活动（风险评估回顾、检查、审核、健康监护、趋势分析）也会发现改进机会 → 计划、试行、实施、监测。
+> - 改进**完成**的条件：措施已实施、传达并固化（文件、培训、控制都更新）；**有效性已确认**；经验推广到其他适用的地方。改进结果要**反馈到 Plan**，形成闭环。
+
+> ⚠️ 归类差异（p181–183）：**管理评审**和**事故调查**，ISO 45001 都放在 **Check**，HSG65 都放在 **Act**。教材说实际差别不大，但考试遇到 PDCA 归类题时，要写明依据哪个模型。
+
+> 📖 案例：Northwood Precision Engineering 的衰退（p183–186）：被投资公司收购后，新管理层为了降本增效拆掉了体系，最后发生严重的机械卷入事故。
+> - **Plan 失效**：新激光切割机不做风险评估就投用；不再更新法规清单；只有产量目标，没有安全目标。
+> - **Do 失效**：冻结培训预算（能力）；周会改成没人看的月度邮件（沟通）；找最便宜的承包商，不审资质、不做入场培训（采购）；操作工拆防护罩、主管默许（运行控制）。
+> - **Check 失效**：月检停了、险兆报告堆着没人分析、内审取消、管理评审无限期推迟。
+> - **Act 失效**：因为 Check 都停了，没有任何纠正措施。
+> - 这个案例的结构和 Mock 2 NorthBridge 正好相反（一个是体系变好，一个是变差），都是「按 PDCA 评价」题型的范本。
+
+> English:
+> - ISO 45001 is a voluntary international standard; implementing it does not by itself prove that an organisation is legally compliant.
+> - Under ISO 45001, planning sets the direction, while operational planning and control puts it into action.
+> - The organisation should establish its context so that the management system is tailored to its own risks rather than a generic template.
+> - Management review allows senior leaders to decide whether the system remains suitable, adequate and effective.
+> - Improvement is only complete when the effectiveness of corrective actions has been confirmed and lessons have been shared across the organisation.

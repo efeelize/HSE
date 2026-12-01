@@ -4009,12 +4009,27 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ### 反向表达｜disproportionate to 与……不相称
 
 > *Requiring three levels of approval to move an empty box out of a walkway would be disproportionate to the risk.*
-> 清理通道里的一个空箱子还要经过三级审批，手续就与风险不相称。联系第 2.3 课的 **overly bureaucratic** 一起记：前者评价手续与风险是否相称，后者描述手续过于繁琐。
+> 清理通道里的一个空箱子还要经过三级审批，手续就与风险不相称。联系 **overly bureaucratic** 一起记（教材 2.3 p169、p171 原文；笔记在 2.1 课 Bureaucratic 词条）：前者评价手续与风险是否相称，后者描述手续过于繁琐。
+
+### 常见搭配
+
+> - **tailored to the organisation’s realities / the site / each worker’s tasks** 针对组织实际情况／现场／每个工人的任务
+> - **site-specific / task-specific** 针对现场的／针对任务的（和 generic 相对）
+> - **proportionate to the risk** 与风险相称
+> - **disproportionate and overly complex** 不相称、过于复杂
+> - **investigate proportionately** 按事件严重程度相称地调查
+
+### 教材原句
+
+- *Understanding context ensures that the system is not generic but tailored to the organisation’s realities.*（p172，ISO 45001 条款 4 组织背景）
+- *Tailored approach: Can be closely aligned with the organisation’s unique operations and hazards.*（p194，2.4 非正式体系的好处）
+- *The HSE do caution against its bureaucratic approach, which may be disproportionate and overly complex for some organisations.*（p171）
+- *The organisation must report and investigate it proportionately…*（p182，条款 10 改进：事件按不符合项处理）
 
 ### 笔记关联
 
-> - **A generic document 通用文件、模板式文件** — `HSE_eng.md` 第 **2646** 行，第 **1.10** 课 *Pre-selection and Management of Contractors*。看到照搬的模板，用 **tailored to** 指出应补上哪项现场风险或作业细节。
-> - **Bureaucratic 官僚式的、手续繁琐的** — `HSE_eng.md` 第 **3039** 行，第 **2.1** 课 *The Basics of Management Systems*。评价管理程序时，用 **proportionate to / disproportionate to** 解释为什么这样的控制力度或审批层级合适或过度。
+> - **A generic document 通用文件、模板式文件** — 见第 **1.10** 课 *Pre-selection and Management of Contractors* 的同名词条。看到照搬的模板，用 **tailored to** 指出应补上哪项现场风险或作业细节。
+> - **Bureaucratic 官僚式的、手续繁琐的** — 见第 **2.1** 课 *The Basics of Management Systems* 的同名词条。评价管理程序时，用 **proportionate to / disproportionate to** 解释为什么这样的控制力度或审批层级合适或过度。
 
 ## ⭐⭐ Procurement [prəˈkjʊəmənt] 采购；货物和服务的采购过程
 
@@ -4041,4 +4056,8 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - **procurement of goods and services** 货物和服务的采购
 > - **specify health and safety requirements** 明确健康与安全要求
 > - **include safety requirements in procurement specifications** 把安全要求写进采购规格
+
+- *Procurement and contractors – making sure that equipment, materials, and services brought into the organisation meet health and safety standards, and that contractors work safely in line with the organisation’s arrangements.*（p178，条款 8 运行，属于 PDCA 的 Do）
+- *Procurement departments often focus on short-term cost savings and hire inappropriate contractors who work unsafely or purchase products/equipment that do not meet the required H&S standards.*（p179，Will’s Insights）
+- *Hiring the cheapest contractors without vetting their safety credentials or delivering site inductions bypassed safe procurement controls.*（p185，Northwood 案例）
 
