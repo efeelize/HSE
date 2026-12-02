@@ -4235,3 +4235,5 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 - Tick-box mentality: Organisations may focus on "passing the audit" rather than achieving genuine improvements in health and safety. Organisations may even seek to manipulate the audit scores by having pre-audit cleans and updates to documentation.（p191）
 - The client treated the collection of Risk Assessments and Method Statements as a purely administrative tick-box exercise.（p137）
 - A list of tick boxes can lead to people ticking them off habitually without properly checking.（p719）
+
+# 2.05 The General Statement of Policy

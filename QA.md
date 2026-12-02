@@ -635,3 +635,5 @@ QA.md
 ## Q:You have convened a meeting to persuade senior management to implement a certified ISO45001 OH&S Management System.What arguments could you use to persuade them to do this. (10)
 
 - Note: You should support your answer, where applicable, with relevant information from the scenario.
+
+# 2.05 The General Statement of Policy
