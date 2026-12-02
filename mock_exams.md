@@ -23,7 +23,19 @@
 
 - 老师建议：把这张图打印出来，考试当天贴在电脑旁边。
 
-# 二、我的答题规则
+# 二、交卷前检查清单（每次 mock 的丢分点汇总）
+
+- [ ] 点数比分数多吗？分小问的，每个小问都比分数多 1 个点吗？
+- [ ] 一个点只讲一件事吗？能拆的拆开了吗？
+- [ ] 每点都有 Point、Evidence、Explain 吗？
+- [ ] 义务的主体写对了吗？受影响的人写了吗？
+- [ ] 场景证据具体到一件事了吗？例子是场景里的行业吗？
+- [ ] 评价题（comment on the effectiveness）正反两面都写了吗？还是只写了「应该怎么做」？
+- [ ] 有没有写场景里没说的结果或事实？有没有夸大？
+- [ ] 每句都有动词吗？场景里已经发生的事用过去时了吗？
+- [ ] 记录用时了吗？
+
+# 三、我的答题规则
 
 ## 1. 按分值写点
 - 10 分的题写 **12 个点左右**，5 分的题写 6–7 个点（More points than marks）。
@@ -33,6 +45,7 @@
   - 罚款 / 法院费用 / 辩护费
   - 赔偿（有保险）/ 保费上涨
 - 字数紧张时，压缩每个点里的句子，**不减少点数**。
+- 分小问的题，每个小问单独封顶：(a) 3 分就写 4 点左右，多写的点**不会**挪到别的小问。
 
 ## 2. 每个点三步（P.E.E.）
 1. **Point**：没做到什么义务，或者是哪一项成本
@@ -51,10 +64,13 @@
 ## 4. 场景证据要具体
 - 写到一件具体的事：不写 *what workers do*，写 *the storage instruction*。
 - 教材里的例子不要照搬（制造业的 clean-up、damaged materials），换成场景里的行业。
+- 题目写「Note: based on the scenario only」→ 只写场景事实 + 一句说明它的作用，不写理论。
 
 ## 5. 推断的尺度
 - **从场景事实出发的推断可以得分。** 例：经理说「不是我负责」→ 说明不了解自己的职责 → 雇主没有提供必要的培训。
 - 场景**完全没提**的内容不要写。
+- **不要把结果写早**：场景只说设定了目标，就不能写目标已经达到。
+- **不要夸大**：场景没说的程度和性质不要加（普通例会不等于正式的管理评审）。
 - 推断用这个口吻：*There is no evidence in the scenario that…*
 
 ## 6.「说服管理层 / justify」类的题
@@ -72,42 +88,89 @@
 - 写场景里已经发生的事，用**过去时**。
 
 ## 8. 分小问、按 PDCA 评价的题
-- 每个小问单独封顶：(a) 3 分就写 4 点左右，多写的点**不会**挪到别的小问。
 - 按**这件事起什么作用**归类，不看场景里的先后顺序。
-- **管理评审**和**事故调查**：ISO 45001 归 Check，HSG65 归 Act（教材 p181–183）。答题时写明按哪个模型。
-- 「Note: based on the scenario only」→ 只写场景事实 + 一句说明它的作用，不写理论。
-- 不要把结果写早：场景只说「设定了减少伤害的目标」，就不能写「伤害减少了」。
-- 不要夸大：普通例会 ≠ 正式管理评审；场景没说资源充足，就不要写。
+- 各部分的内容和容易归错的项目，见 QA.md「题型速查」第 11 条。
 
 ![老师提示：PDCA 题考的是能否区分管理体系的四个部分](img/exam-tip-pdca-four-parts.png)
 
 - 老师在 2.3 视频里说：这类题一部分是在考**你能不能分清管理体系的四个部分**，看到场景要能认出哪些属于 Plan。
 
-# 三、时间安排
+# 四、答题表达库（按答题功能分）
 
-## 1. 练习
-- **限时写初稿**，不问人、不查太久；再**不限时修改**。
-- 10 分的题 25–30 分钟，5 分的题 12–15 分钟。
-- 10 分题的 30 分钟：5 分钟读题和列点 → 20 分钟写 → 5 分钟检查。
-- 卡住就先跳过，写下一个点。
-- 发给 Claude 批改时写上**用了多少分钟**。
+> 用法：想好要写的点 → 在这里找句型 → 换成场景里的人和事，自己打字写。不要整句照搬，考后面试会问你写的每一点。
+> 这里只放句型骨架。每类后面的「查」是 HSE_eng.md 里可以接着看的词条。
 
-## 2. 正式考试
-- 100 分，官方建议 4–5 小时，总字数不超过 3000 词（约 30 词 / 分）。
-- 真正的限制是 24 小时的时间窗口，**我的计划是按 8 小时安排**：
+## 1. 指出问题：没做到什么义务
 
-| 阶段 | 时间 | 做什么 |
-|---|---|---|
-| 读题和列提纲 | 约 1.5 小时 | 读场景两遍，划证据；每题列出要写的点和教材页码 |
-| 写初稿 | 约 4 小时 | 按分值分配，每点 1–2 句 |
-| 休息 | 中间穿插 | 吃饭、睡觉 |
-| 修改 | 约 1.5 小时 | 数点数、查是否离题、补场景证据、控制字数 |
-| 收尾 | 约 1 小时 | 参考文献、字数、转 PDF、提交 |
+- *The employer has a duty to provide …, but the scenario shows that …*（义务的主体写雇主，再写谁没做到）
+- *The employer failed to … / There was no … in place.*
+- *This is a breach of Article 16 of C155 / R164 para 10(c), because …*（条款号可写可不写，义务的措辞要准）
+- *Workers have a duty to take reasonable care of their own safety and that of others, but …*（写清危及谁）
+> 查：⭐⭐⭐ Responsibility / Accountability（1.6）；⭐⭐ Supervision（1.6）；R164 第 10、16 段（QA 1.4）
 
-- 至少提前 2–3 小时提交，迟交不收，只收 PDF。
-- 具体的开始时间和窗口，以报名确认邮件为准。
+## 2. 引用场景证据
 
-# 四、Mock 记录
+- *This is shown by … / as shown by …*
+- *For example, the scenario states that …*
+- *This is evidenced by the fact that …*
+> 证据要具体到一件事：不写 *what workers do*，写 *the storage instruction*。
+
+## 3. 推断：场景没明说，但可以推出来
+
+- *This suggests that … / It can be inferred that …*
+- *There is no evidence in the scenario that …*
+- *The fact that managers ignored the warnings suggests that health and safety is not a priority.*
+> 查：⭐⭐⭐ Inference（1.1）
+
+## 4. 写后果
+
+- *This could lead to / result in / increase the risk of …*
+- *… may give rise to / contribute to …*
+- *… may discourage workers from reporting near misses.*
+- *Workers become more fatigued and more likely to make mistakes.*
+- *…, which puts workers and visitors at risk of slipping and suffering fractures.*（写清什么伤害、谁受伤）
+- *…, so workers may stop reporting hazards.*
+- *…, which shows a gap between commitment and action.*
+> 查：⭐⭐⭐ Hazard / Risk（1.4）；⭐ Rationed（2.5）
+
+## 5. 提建议
+
+- *The employer should … / It would be reasonable to …*
+- *Defects should be reported and repaired promptly / in a timely manner.*
+- *… should be put in place before work starts.*
+- *… should be reviewed periodically and after any significant change.*
+- *… should be provided free of charge and preferably during working hours.*
+- *A named person should be responsible for …, with a deadline for completion.*
+> 查：⭐ Have … in place（1.2）；⭐⭐ Periodically review（1.4）；⭐⭐ Be free of charge（2.2）；⭐⭐⭐ Corrective actions（2.2）
+
+## 6. 评价：正反两面都写（comment on the effectiveness）
+
+- 正面：*The organisation appears to care about …, as shown by … / This is a positive aspect, as …*
+- 正面：*Performance matches the policy commitment to consultation, as the safety committee meets monthly.*
+- 负面：*However, … / Although …, …*
+- 对照标尺：*The policy commits to …, but in practice …, so performance falls short of the policy.*
+> 查：⭐⭐ Benchmark（1.1）；⭐⭐ Congruent with（2.5）
+
+## 7. 合理可行（SFAIRP）
+
+- *Fitting guard rails is reasonably practicable, as the cost is low compared with the risk of serious injury.*
+> 查：⭐⭐⭐ So far as is reasonably practicable（1.5）
+
+## 8. 说服管理层、讲成本
+
+- *These costs can be avoided if the proposals are implemented.*
+- *Uninsured costs are usually far higher than insured costs, such as lost production, sick pay and fines, which cannot be insured.*
+- *The cost of inaction is far greater than the cost of action.*
+- *Investigating the incident would take up management time.*
+- *Although there are initial hurdles such as cost and time, these are outweighed by the long-term benefits.*
+> 查：QA 1.2 考试重点；⭐ Hurdles（2.4）；答题规则第 6 条
+
+## 9. 连接和追加
+
+- *In addition, … / Furthermore, … / not to mention …*
+- *Whereas …*（对比两种体系、两个角色）
+
+# 五、Mock 记录
 
 ## Mock 1：Element 1（2026-11-13）
 - 题目：Task 1 R164 雇主和工人的违反（10 分）；Task 2 财务论据（10 分）
@@ -128,16 +191,8 @@
   - 培训：经理不了解自己的职责，说明雇主没有提供必要的培训
   - 工人义务拆成两点：照顾自己 / 照顾他人
 - Task 2
-  - 预防和合理性的 5 个论据（见上面第二部分第 6 条）
+  - 预防和合理性的 5 个论据（见答题规则第 6 条）
   - 保费上涨、法院费用、急救的时间和耗材、设备和电路损坏
-
-### 下次检查清单
-- [ ] 点数比分数多吗？
-- [ ] 每点都有 Point、Evidence、Explain 吗？
-- [ ] 义务的主体写对了吗？受影响的人写了吗？
-- [ ] 场景证据具体到一件事了吗？
-- [ ] 有没有可以再拆开的点？
-- [ ] 记录用时了吗？
 
 ## Mock 2：NorthBridge Engineering（2026-11-26）
 - 题目：Task 1 按 PDCA 评价 NorthBridge 被 Structura 收购后体系的改进（Plan 3、Do 5、Check 2、Act 2，共 12 分），**只用场景**
@@ -160,20 +215,3 @@
 - 发现损坏的排烟系统并及时更换 → Act / Do
 - 调查找到根本原因 → Check；采取纠正措施、向全员分享结果、改变监督做法 → Act
 - 把审核和调查的教训纳入明年的目标 → Act
-
-### 下次检查清单（追加）
-- [ ] 每个小问的点数比分数多 1 个吗？
-- [ ] 有没有把一个点里的两件事拆开？
-- [ ] 每句有动词吗？用的是过去时吗？
-- [ ] 有没有写场景里没说的结果或事实？
-
-# 五、常用表达
-- 导致：result in / cause / give rise to / contribute to / increase the risk of
-- 使人不敢做：discourage … from …
-- 追加一项：not to mention
-- 及时：promptly / in a timely manner
-- 占用管理时间：take up management time
-- 更疲劳、更易出错：more fatigued and more likely to make mistakes
-- 推断：There is no evidence in the scenario that…
-- 怎样才合理：It would be reasonable to…
-- 回到建议：This can be avoided if the proposals are implemented.

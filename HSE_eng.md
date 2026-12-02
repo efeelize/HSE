@@ -1,87 +1,16 @@
 > 星级说明：⭐⭐⭐ 必考高频 ｜ ⭐⭐ 常考 ｜ ⭐ 了解、会用 ｜ 读懂即可的词放在每课最后的表格里
 
-# 答题表达库（按答题功能分，考试时先查这里）
-
-> 用法：想好要写的点 → 在这里找句型 → 换成场景里的人和事，自己打字写。不要整句照搬，考后面试会问你写的每一点。
-> 词条里的英文句都是同一套写法，这里只放骨架。每类后面列了可以接着查的词条。
-
-## 1. 指出问题：没做到什么义务
-
-- *The employer has a duty to provide …, but the scenario shows that …*（义务的主体写雇主，再写谁没做到）
-- *The employer failed to … / There was no … in place.*
-- *This is a breach of Article 16 of C155 / R164 para 10(c), because …*（条款号可写可不写，义务的措辞要准）
-- *Workers have a duty to take reasonable care of their own safety and that of others, but …*（写清危及谁）
-> 查：⭐⭐⭐ Responsibility / Accountability（1.6）；⭐⭐ Supervision（1.6）；R164 第 10、16 段（QA 1.4）
-
-## 2. 引用场景证据
-
-- *This is shown by … / as shown by …*
-- *For example, the scenario states that …*
-- *This is evidenced by the fact that …*
-> 证据要具体到一件事：不写 *what workers do*，写 *the storage instruction*。
-
-## 3. 推断：场景没明说，但可以推出来
-
-- *This suggests that … / It can be inferred that …*
-- *There is no evidence in the scenario that …*
-- *The fact that managers ignored the warnings suggests that health and safety is not a priority.*
-> 查：⭐⭐⭐ Inference（1.1）
-
-## 4. 写后果
-
-- *This could lead to / result in / increase the risk of …*
-- *…, which puts workers and visitors at risk of slipping and suffering fractures.*（写清什么伤害、谁受伤）
-- *…, so workers may stop reporting hazards.*
-- *…, which shows a gap between commitment and action.*
-> 查：⭐⭐⭐ Hazard / Risk（1.4）；⭐ Rationed（2.5）
-
-## 5. 提建议
-
-- *The employer should … / It would be reasonable to …*
-- *… should be put in place before work starts.*
-- *… should be reviewed periodically and after any significant change.*
-- *… should be provided free of charge and preferably during working hours.*
-- *A named person should be responsible for …, with a deadline for completion.*
-> 查：⭐ Have … in place（1.2）；⭐⭐ Periodically review（1.4）；⭐⭐ Be free of charge（2.2）；⭐⭐⭐ Corrective actions（2.2）
-
-## 6. 评价：正反两面都写（comment on the effectiveness）
-
-- 正面：*The organisation appears to care about …, as shown by … / This is a positive aspect, as …*
-- 正面：*Performance matches the policy commitment to consultation, as the safety committee meets monthly.*
-- 负面：*However, … / Although …, …*
-- 对照标尺：*The policy commits to …, but in practice …, so performance falls short of the policy.*
-> 查：⭐⭐ Benchmark（1.1）；⭐⭐ Congruent with（2.5）
-
-## 7. 合理可行（SFAIRP）
-
-- *Fitting guard rails is reasonably practicable, as the cost is low compared with the risk of serious injury.*
-> 查：⭐⭐⭐ So far as is reasonably practicable（1.5）
-
-## 8. 说服管理层、讲成本
-
-- *These costs can be avoided if the proposals are implemented.*
-- *Uninsured costs are usually far higher than insured costs, such as lost production, sick pay and fines, which cannot be insured.*
-- *The cost of inaction is far greater than the cost of action.*
-- *Although there are initial hurdles such as cost and time, these are outweighed by the long-term benefits.*
-> 查：QA 1.2 考试重点；⭐ Hurdles（2.4）；mock_exams.md 第二部分第 6 条
-
-## 9. 连接和追加
-
-- *In addition, … / Furthermore, … / not to mention …*
-- *Whereas …*（对比两种体系、两个角色）
-
-## 我的常见错误（来自 Mock 1、Mock 2）
-
-- [ ] 义务的主体写错：写成 *the team leader should implement supervision*，应写雇主有义务，team leader 没做到
-- [ ] 没写清危及谁：*reasonable care* 要写「自己和他人」，不是「工作环境」
-- [ ] 一段塞几个点：一点一段，能拆就拆（照顾自己／照顾他人；罚款／诉讼费）
-- [ ] 证据不具体：要写到场景里的一件事
-- [ ] 照搬教材行业的例子：换成场景里的行业
-- [ ] 评价题只写「应该怎么做」：要写做到没有、做得好不好，正反两面
-- [ ] 写了场景完全没提的内容：只从场景事实出发推断
-- 拼写和小语法错误不扣分，意思清楚最重要
-
 # 1.1 Moral Expectations（教材 p11–27）
+
+## ⭐⭐⭐ Inference [ˈɪnfərəns] 推论
+
+> 考试里怎么用：场景题常要你从组织的做法推断态度和文化，比如无视警告 → 不重视安全。答题句式：This suggests that…
+>
+> English: The fact that managers ignored the warnings suggests that health and safety is not a priority in the organisation.
+
+> 答题句式：This suggests that … / It can be inferred that …
+
+- You can express these inferences as statements about what the organisation’s actions show they care or do not care about.
 
 ## ⭐⭐ Expectant mother 孕妇
 
@@ -90,13 +19,6 @@
 > English: The risk assessment should consider vulnerable workers, such as expectant mothers, young workers and people with disabilities.
 
 - Employers owe extra care to those at greater risk— such as young workers, new or expectant mothers, people with disabilities, and members of the public who may be unaware of workplace dangers.
-
-## ⭐ Transparently 透明地、公开地 / Transparency 透明、公开
-
-> 考试里怎么用：道德理由里要公开、诚实地报告事故和安全绩效（1.1）；ILO-OSH 要求审核结果和员工代表讨论，确保透明和共同参与（2.2，p164）。
-> *Audit results should be discussed with worker representatives to ensure transparency and shared ownership of improvements.*
-
-- Audit results must be reported to those responsible for corrective action and discussed with worker representatives to ensure transparency and shared ownership.（p164）
 
 ## ⭐⭐ Benchmark [ˈbentʃmɑːk] 对标／基准
 
@@ -206,27 +128,12 @@
 | 教材 | 1.1（p16、28）、1.10（p131）、3.3 | **1.8**（p105） | **3.4**（p333） |
 | 场景里的问题 | 新人不懂规矩出了事 | 几家单位各讲各的、信息不一致 | 情况变了、刚出过事、工人不清楚当天危害 |
 
-## ⭐⭐⭐ Inference [ˈɪnfərəns] 推论
+## ⭐ Transparently 透明地、公开地 / Transparency 透明、公开
 
-> 考试里怎么用：场景题常要你从组织的做法推断态度和文化，比如无视警告 → 不重视安全。答题句式：This suggests that…
->
-> English: The fact that managers ignored the warnings suggests that health and safety is not a priority in the organisation.
+> 考试里怎么用：道德理由里要公开、诚实地报告事故和安全绩效（1.1）；ILO-OSH 要求审核结果和员工代表讨论，确保透明和共同参与（2.2，p164）。
+> *Audit results should be discussed with worker representatives to ensure transparency and shared ownership of improvements.*
 
-> 答题句式：This suggests that … / It can be inferred that …
-
-- You can express these inferences as statements about what the organisation’s actions show they care or do not care about.
-
-### 读懂即可（不用于答题表达）
-
-| 词 | 意思 | 考试里怎么理解 | 页码 |
-|---|---|---|---|
-| Underpin | 支持、是……的基础 | 道德理由：重视生命是一切安全管理的基础 | p12 |
-| Compassion | 关怀、同情 | 道德理由：出事后诚实、尊重地对待工人和家属 | p13 |
-| Societal | 社会的 | 道德理由：社会不接受把利润放在安全之上；答题写 society expects employers to… | p13 |
-| Shared ownership | 共同承担、共同参与 | 审核结果和员工代表讨论 → 大家共同参与改进（ILO-OSH） | p164 |
-| The ILO Declaration on Fundamental Principles and Rights at Work | ILO《工作中的基本原则和权利宣言》 | 结社自由、废除童工和强迫劳动、反歧视、安全健康的工作环境；一般不单独考 | p25 |
-| Recognition | 识别、认可 | 承认集体谈判权；答题「识别危害」写 identify hazards | p26 |
-| Abolition | 废除 | ILO 基本原则：废除童工 | p26 |
+- Audit results must be reported to those responsible for corrective action and discussed with worker representatives to ensure transparency and shared ownership.（p164）
 
 # 1.2 The Financial Costs of Incidents (Insured and Uninsured Costs 隐性成本)（教材 p28–35）
 
@@ -259,25 +166,6 @@
 | 考试里 | 成本题：员工赔偿 | 成本题：第三方索赔 | 1.7 选外部顾问时要查 |
 
 > ⚠️ 罚款不能投保；刑事辩护律师费通常没有保险（教材 p32）。
-
-## ⭐ Indemnity insurance [ɪnˈdemnəti ɪnˈʃʊrəns] [赔偿保险]
-
-> 考试里怎么用：1.7 选外部顾问时：核实资质，并确认对方投保了职业责任险（professional indemnity insurance）。
->
-> English: Before appointing a consultant, the employer should check their competence and that they hold professional indemnity insurance.
-
-> 赔付的对象是：因专业建议有误而受损的客户。在安全健康领域，它通常指职业责任险（professional indemnity insurance，简称 PI）：专业人士（比如顾问）给出的建议有误或存在过失，给客户造成损失，客户索赔时由保险赔付。
-
-- Beyond these criteria, other factors like indemnity insurance and the cost of their services also need consideration.
-
-## ⭐ Have … in place 已经具备、已经落实
-
-> 考试里怎么用： 非常实用的答题表达，几乎每个 Element 都能用。写建议时用 put … in place（建立），描述现状时用 have … in place（已有）。场景里发现某样东西缺失，可以用否定说：There was no … in place（没有建立……）。它能让你的答案读起来更像专业的 HSE 英文。
-
-> English: The organisation should put a permit-to-work system in place for all hot work, as there was no system in place at the time of the incident.
-
-- What insurance do they have in place and how much coverage [保险范围、保额] does it provide.
-- 记法： 把它想成"到位"。put … in place 是"使……到位"，have … in place 是"……已经到位"。
 
 ## Cessation  ⭐⭐Downtime  ⭐⭐ Disruption
 
@@ -316,6 +204,25 @@
 
 - Studybook 原句：The client may use contractual measures, including “entirely halting the work” or terminating the contract for severe breaches.（新版教材 p141）
 
+## ⭐ Indemnity insurance [ɪnˈdemnəti ɪnˈʃʊrəns] [赔偿保险]
+
+> 考试里怎么用：1.7 选外部顾问时：核实资质，并确认对方投保了职业责任险（professional indemnity insurance）。
+>
+> English: Before appointing a consultant, the employer should check their competence and that they hold professional indemnity insurance.
+
+> 赔付的对象是：因专业建议有误而受损的客户。在安全健康领域，它通常指职业责任险（professional indemnity insurance，简称 PI）：专业人士（比如顾问）给出的建议有误或存在过失，给客户造成损失，客户索赔时由保险赔付。
+
+- Beyond these criteria, other factors like indemnity insurance and the cost of their services also need consideration.
+
+## ⭐ Have … in place 已经具备、已经落实
+
+> 考试里怎么用： 非常实用的答题表达，几乎每个 Element 都能用。写建议时用 put … in place（建立），描述现状时用 have … in place（已有）。场景里发现某样东西缺失，可以用否定说：There was no … in place（没有建立……）。它能让你的答案读起来更像专业的 HSE 英文。
+
+> English: The organisation should put a permit-to-work system in place for all hot work, as there was no system in place at the time of the incident.
+
+- What insurance do they have in place and how much coverage [保险范围、保额] does it provide.
+- 记法： 把它想成"到位"。put … in place 是"使……到位"，have … in place 是"……已经到位"。
+
 ## ⭐ A clean-up operation 清理作业
 
 > 考试里怎么用：成本题：清理现场的费用和时间，属于未投保成本。
@@ -331,13 +238,6 @@
 > English: Sick pay for injured workers is usually an uninsured cost.
 
 - The person who was injured may be off sick and being paid sick pay
-
-### 读懂即可（不用于答题表达）
-
-| 词 | 意思 | 考试里怎么理解 | 页码 |
-|---|---|---|---|
-| Crane | 起重机 | 成本题例子：起重机损坏可能有保险，停产损失通常没有 | — |
-| Aftermath | 事故后果 | 成本题：停工、清理、调查、士气低落、丢失客户 | p31 |
 
 # 1.3 What Enforcement Agencies Do and What Happens If You Don’t Comply（教材 p36–45）
 
@@ -360,12 +260,6 @@
 - Conducting active monitoring: Deciding how often monitoring will take place and systematically checking if health and safety rules are being followed through inspections and audits. Shift managers demonstrate highly effective active monitoring when they conduct regular, scheduled site inspections to observe work practices and talk directly with the workforce.（p226）
 - Reviewing reactive data: Examining all incident, accident, and near-miss reports to identify underlying trends and organisational failures.（p226）
 
-## ⭐⭐ Require an area or machine to be left undisturbed 要求将区域或设备保持未动状态
-
-> 考试里怎么用：检查员的 power（不是 action）：要求保持现场不动，保护证据。
->
-> English: The inspector has the power to require an area or machine to be left undisturbed so that evidence is preserved.
-
 ## ⭐⭐⭐ Imminent [ˈɪmɪnənt] 即将发生的，迫在眉睫的
 
 > 考试里怎么用：考试里怎么用： 考试里几乎只会用到 serious and imminent danger 这个固定搭配，记住它和禁止令、工人有权撤离这两个考点连在一起就行。写答案时注意别拼成 eminent。
@@ -374,6 +268,20 @@
 > English: Where there is a risk of serious and imminent danger, the inspector may issue a prohibition notice to stop the work immediately.
 
 - unless for some reason, they think it would be reasonable to do so, such as serious and imminent danger.
+
+## ⭐⭐⭐ Served a notice：正式送达一份法律通知
+
+> 考试里怎么用：场景里出现“检查员送达通知”，要判断是整改令（improvement）还是禁止令（prohibition），并说明理由。
+>
+> English: The inspector served an improvement notice, requiring the organisation to put things right within a set time.
+
+> 常见搭配：serve / issue an improvement / prohibition notice 送达整改通知／禁止令；comply with / appeal against a notice 执行通知／对通知提出申诉
+
+## ⭐⭐ Require an area or machine to be left undisturbed 要求将区域或设备保持未动状态
+
+> 考试里怎么用：检查员的 power（不是 action）：要求保持现场不动，保护证据。
+>
+> English: The inspector has the power to require an area or machine to be left undisturbed so that evidence is preserved.
 
 ## ⭐ Photocopy 复印
 
@@ -393,73 +301,13 @@
 
 - Some countries have a ‘no-fault workers’ compensation’ system. This is like insurance. In this system, workers give up the chance to sue their employer in exchange for a guaranteed payment for work-related injuries. [在这种制度下，工人放弃起诉雇主的机会，换来的是：只要因工受伤，就一定能拿到赔偿。]
 
-## ⭐⭐⭐ Served a notice：正式送达一份法律通知
-
-> 考试里怎么用：场景里出现“检查员送达通知”，要判断是整改令（improvement）还是禁止令（prohibition），并说明理由。
->
-> English: The inspector served an improvement notice, requiring the organisation to put things right within a set time.
-
-> 常见搭配：serve / issue an improvement / prohibition notice 送达整改通知／禁止令；comply with / appeal against a notice 执行通知／对通知提出申诉
-
-### 读懂即可（不用于答题表达）
-
-| 词 | 意思 | 考试里怎么理解 | 页码 |
-|---|---|---|---|
-| Show recommendations to their law-making groups | 向本国立法机构提交建议书 | ILO 建议书要提交本国立法机构，成员国可能要向 ILO 报告 | p37 |
-
 # 1.4 The ILO and Their Conventions/Recommendations（教材 p46–79）
-
-## ⭐⭐ Formulate [ˈfɔːrmjuleɪt] 制定 & ⭐ formalise [ˈfɔːrməlaɪz] 正式化、使成为正式的书面形式
-
-### ⭐⭐ Formulate [ˈfɔːrmjuleɪt] 制定
-
-> 考试里怎么用：读懂即可，答题用 develop / set up / draw up。C155 要求各国与雇主组织、工人组织协商，制定、实施并定期审查国家安全健康政策。
-
-### ⭐ formalise [ˈfɔːrməlaɪz] 正式化、使成为正式的书面形式
-
-> 考试里怎么用： 共用场所（1.8）、承包商管理（1.9）：口头约定容易出现遗漏和推诿 → 建议把各方的职责正式写下来，比如书面协议、合同条款。
-
-> English: The organisations should formalise their arrangements in a written agreement, setting out who is responsible for shared areas and emergency procedures.
-
-## ⭐⭐ Periodically review/Periodic reviews 定期审查
-
-> 考试里怎么用：容易拿分：写到方针、风险评估、程序时，加一句应当定期审查，并且在重大变化后也要审查。
-
-> English: The policy and risk assessments should be reviewed periodically and after any significant change.
-
-> 最常用的完整句型（可以直接套用）：The risk assessment should be reviewed periodically and whenever there is a significant change.[风险评估应当定期审查，并且在出现重大变化时也要审查。]
-
-- each member shall, in the light of national conditions and practice[根据本国的国情和惯例], and in consultation with the most representative organisations of employers and workers[与最有代表性的雇主组织和工人组织协商。政府、雇主、工人三方共同参与，叫三方机制（tripartism，/traɪˈpɑːtɪzəm/），是国际劳工组织运作的核心], formulate[制定], implement[实施] and periodically review[定期审查] a coherent[连贯一致的，各部分协调统一] national policy on occupational safety[职业安全], occupational health[职业健康] and the working environment.[工作环境]”
-
-## ⭐ Office blocks 写字楼、办公楼
-
-> 考试里怎么用：这里的 block 指大楼，比如 a block of flats（一栋公寓楼）共用工作场所最典型的例子。场景设在多租户写字楼里 → 找协调方面的问题：各家一套疏散计划、公共区域没人管、楼梯间被堵 → 建议成立联络小组、统一应急预案、协调消防安全员。
-
-> English: In a shared office block, the tenants and the building manager should agree one emergency plan and coordinate fire warden cover for all floors.
-
-- In buildings with multiple tenants like office blocks, landlords typically handle common areas (stairs, lobbies, elevators, etc. and central services. 
 
 ## ⭐⭐⭐ Liaison group  [liˈeɪzɑːn]联络小组
 
 > 考试里怎么用： 1.8 共用工作场所的核心建议。场景里几家单位共用一栋楼（比如写字楼），各管各的、互不沟通 → 建议成立联络小组，定期开会，统一应急预案、共享安全信息、分工协调。
 
 > English: The organisations sharing the building should set up a liaison group to share safety information, agree a single emergency plan and coordinate their activities.
-
-## ⭐⭐ Particularly with respect to... 特别是在……方面
-
-> 考试里怎么用：R164 雇主责任：工时和休息安排不能影响安全。场景里有长班次、加班、夜班 → 联系疲劳。
->
-> English: Long shifts with few rest breaks can lead to fatigue, so working hours should be reviewed.
-
-- ensure that[确保] work organisation[工作组织方式,班次、工作量、工作节奏、人员配置，以及谁在什么时候做什么], particularly with respect to hours of work[工作时间] and rest breaks[班中和班次之间的休息], does not adversely affect[造成不利影响] occupational safety and health;
-
-## ⭐ Keep abreast of 跟上，及时了解
-
-> 考试里怎么用：R164 雇主责任：跟上新知识。答题可写 keep up to date with guidance and technical knowledge。
->
-> English: The employer should keep up to date with new guidance and technical knowledge.
-
-- undertake studies and research[开展研究] or otherwise[或通过其他方式] keep abreast of the scientific and technical knowledge necessary to comply with[为遵守……所需的] the foregoing clauses[前述各项条款].
 
 ## ⭐⭐⭐ Incident（事件） = Accident（事故，造成了伤害）+ Near miss（未遂，差点造成伤害）
 
@@ -492,98 +340,6 @@
 | 有没有造成伤害或损失 | **有** | **没有**，只是差点 | 两种都包括 |
 | 要不要报告和调查 | 要 | **也要** | 要 |
 | 例子 | 工人被叉车撞伤 | 叉车差点撞到工人 | 以上两种都是 |
-
-## ⭐⭐ Accident statistics [ˈæksɪdənt stəˈtɪstɪks] 事故统计数据
-
-> 考试里怎么用： 1.10 预选承包商时的检查项之一。场景里出现"承包商说自己十年零事故" → 不要当成优点，要指出零事故反而可疑，可能没有事故报告和记录制度，或者在隐瞒，应进一步核实。另外，事故统计也会出现在 1.5（统计数据是国家标准的信息来源之一）和 Element 4（被动监控、绩效衡量）。
-
-> English: The contractor’s claim of zero accidents should be treated with caution, as it may mean they have no system for reporting and recording accidents.
-
-- Ask them for their accident statistics. A complete lack of any accidents is quite suspicious and could mean they have no reporting/recording system in place, or they are being deceitful. Many small construction contractors claim to have zero accidents, which is just not credible.
-- 如实地（transparently）报告和记录所有事故和未遂事件（accidents / near misses） → 形成事故统计（accident statistics） → 用来和同行对标（benchmark）；国家层面的统计数据（statistics） 则是国家标准的信息来源。
-
-## ⭐⭐ Non-conformities /ˌnɒn kənˈfɔːmɪtiz/ 不符合项；不符合要求的情况
-
-> 考试里怎么用：指没有达到相关要求的情况，例如未遵守法律要求，或没有按组织自己的安全安排执行。发现不符合项后，组织应分析原因、采取纠正措施，并检查问题是否解决、是否可能再次发生。
-
-> English: The organisation should identify the root causes of non-conformities and implement corrective actions.
-
-- **Studybook 原句**：Identifying and analysing root causes of any non-conformities or failures — whether related to legal requirements or the organisation’s own safety arrangements.（教材 p167）
-
-### ⭐⭐ Legal compliance records 法律合规记录
-
-> 考试里怎么用：指组织用来记录或证明其遵守相关健康与安全法律要求的资料。若场景提到记录缺失、过期或无法查阅，可以指出组织难以核查合规情况，也可能无法及时发现问题。记录应按适用要求维护和更新。
-
-> English: The organisation should maintain up-to-date records to demonstrate compliance with relevant health and safety legislation.
-
-> ⚠️ 答题提醒：有记录不等于已经实际合规。可以结合场景说明组织还需要落实控制措施、完成必要检查，并处理发现的问题。
-
-- **Studybook 原句与页码**：Legal compliance records;
-
-## ⭐ Speaking up 向主管或经理说出问题，提出顾虑
-
-> 考试里怎么用：工人义务和安全文化：情况变化导致程序不安全时要说出来，联系 Element 3 的变更管理。
->
-> English: Workers should report to their supervisor if a change makes a procedure unsafe.
-
-- follow safety instructions and procedures. This includes speaking up [说出问题，提出顾虑] if a procedure becomes unsafe due to change[因为情况和以前不一样了], like new, heavier materials making a lifting process unsafe[现在货物变重了，照老办法搬可能会受伤].
-
-## ⭐⭐ Safety equipment and devices 安全设备和装置 & ⭐⭐ PPE 个人防护装备
-
-> Safety equipment and devices = PPE + 机器上的安全装置（防护罩、联锁装置、急停按钮）+ 其他安全设备（灭火器、火警、护栏）
-
-> 考试里怎么用： 两个都 ⭐⭐。场景里出现不安全行为时，先判断是哪一类：拆防护罩、绕过联锁、关掉急停 → safety devices；不戴安全帽、不戴护目镜 → PPE。提控制措施时，记住 PPE 是最后一道防线。
-
-English: The guard should be refitted and an interlock installed, as PPE such as gloves would only be a last resort.
-
-### Safety equipment 
-
-> 考试里怎么用：工人义务：正确使用、不得拆除防护装置。场景里拆防护罩、绕过联锁 → 指出违规，再分析原因（生产压力、监督不力）。
->
-> English: Workers must use safety devices correctly and must not remove machine guards.
-
-- 工人既要正确使用 PPE，也不能拆防护罩、不能绕过联锁装置。use safety equipment and devices the right way. Also, avoid disabling or breaking safety devices. For example, workers shouldn’t use tools for the wrong purpose, like using a screwdriver[螺丝刀] as a chisel[凿子], or removing machine guards[机器防护罩].
-
-### [PPE] Personal Protective Equipment
-
-> 考 PPE，最常见的就是一句话：PPE 是最后手段(PPE as a last resort )，而且有很多局限。
-
-#### 1. ⭐⭐⭐ PPE 是"最后一道防线"（控制层级）
-
-> 教材 Element 3.11 会详细讲（p427–448）。场景里只给工人发了 PPE 就算完事 → 指出应该先考虑消除、替代、工程控制和管理控制，PPE 只是最后手段。
-
-> English: PPE should only be used as a last resort, after other controls such as guarding and ventilation have been considered.
-
-#### 2. ⭐⭐⭐ PPE 的局限（为什么排在最后）
-
-> 常考 Explain 题。要点：只保护穿戴的人；不合身或戴错就没用；可能失效而没人发现；不舒服，工人不愿戴；可能带来新问题（比如看不清、听不见）；不消除危害本身。
-
-> English: PPE only protects the wearer, and it may not work if it does not fit properly or is not worn correctly.
-
-## ⭐ Goggles /ˈɡɒɡəlz/ 护目镜
-
-> 考试里怎么用：**Goggles** 是保护眼睛的 PPE。选择时要根据具体危害，不能只笼统写“佩戴 PPE”。例如，承包商处理危险化学品时，应在风险评估中明确需要哪种手套和护目镜。
-
-> English: The risk assessment should specify the type of goggles required for the task and the hazards involved.
-
-- **Studybook 原句**：Non-Compliance: Simply stating that personal protective equipment will be worn on a risk assessment for handling hazardous chemicals, without specifying the necessary type of gloves or goggles.（新版教材 p119）
-
-#### 3. ⭐⭐ 雇主的责任（1.4）
-
-> C155：必要时提供足够的防护服和防护装备；R164：免费提供，工人不承担费用。
-
-> English: The employer must provide suitable PPE free of charge.
-
-### 4. ⭐⭐ 让 PPE 真正起作用
-> 场景里工人不戴 PPE → 不只是"让他们戴上"，还要写：选合适、合身的 PPE(wear suitable PPE)，相互兼容（比如安全帽和耳罩能一起戴）；做好培训；维护、保管和更换；主管监督；让工人参与选择。
-
-> English: Workers should be involved in choosing PPE that is comfortable and fits well, trained in its use, and supervised to make sure it is worn.
-
-### 5. ⭐⭐ 和其他考点连起来
-
-> 工人的义务（1.4）：正确使用 PPE，不得故意损坏
-> 以身作则（1.7）：经理巡查时自己不戴安全帽 → 管理层没有展现承诺
-> 安全文化（Element 3）：大家都不戴，也没人管 → 文化有问题
 
 ## ⭐⭐⭐ Hazards/ Risk/ Dangers
 
@@ -652,6 +408,144 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 | 对应 | 安全 safety | 健康 health |
 | 控制重点 | 防护装置、安全作业制度 | 减少接触、健康监护 |
 
+## ⭐⭐ Formulate [ˈfɔːrmjuleɪt] 制定 & ⭐ formalise [ˈfɔːrməlaɪz] 正式化、使成为正式的书面形式
+
+### ⭐⭐ Formulate [ˈfɔːrmjuleɪt] 制定
+
+> 考试里怎么用：读懂即可，答题用 develop / set up / draw up。C155 要求各国与雇主组织、工人组织协商，制定、实施并定期审查国家安全健康政策。
+
+### ⭐ formalise [ˈfɔːrməlaɪz] 正式化、使成为正式的书面形式
+
+> 考试里怎么用： 共用场所（1.8）、承包商管理（1.9）：口头约定容易出现遗漏和推诿 → 建议把各方的职责正式写下来，比如书面协议、合同条款。
+
+> English: The organisations should formalise their arrangements in a written agreement, setting out who is responsible for shared areas and emergency procedures.
+
+## ⭐⭐ Periodically review/Periodic reviews 定期审查
+
+> 考试里怎么用：容易拿分：写到方针、风险评估、程序时，加一句应当定期审查，并且在重大变化后也要审查。
+
+> English: The policy and risk assessments should be reviewed periodically and after any significant change.
+
+> 最常用的完整句型（可以直接套用）：The risk assessment should be reviewed periodically and whenever there is a significant change.[风险评估应当定期审查，并且在出现重大变化时也要审查。]
+
+- each member shall, in the light of national conditions and practice[根据本国的国情和惯例], and in consultation with the most representative organisations of employers and workers[与最有代表性的雇主组织和工人组织协商。政府、雇主、工人三方共同参与，叫三方机制（tripartism，/traɪˈpɑːtɪzəm/），是国际劳工组织运作的核心], formulate[制定], implement[实施] and periodically review[定期审查] a coherent[连贯一致的，各部分协调统一] national policy on occupational safety[职业安全], occupational health[职业健康] and the working environment.[工作环境]”
+
+## ⭐⭐ Particularly with respect to... 特别是在……方面
+
+> 考试里怎么用：R164 雇主责任：工时和休息安排不能影响安全。场景里有长班次、加班、夜班 → 联系疲劳。
+>
+> English: Long shifts with few rest breaks can lead to fatigue, so working hours should be reviewed.
+
+- ensure that[确保] work organisation[工作组织方式,班次、工作量、工作节奏、人员配置，以及谁在什么时候做什么], particularly with respect to hours of work[工作时间] and rest breaks[班中和班次之间的休息], does not adversely affect[造成不利影响] occupational safety and health;
+
+## ⭐⭐ Accident statistics [ˈæksɪdənt stəˈtɪstɪks] 事故统计数据
+
+> 考试里怎么用： 1.10 预选承包商时的检查项之一。场景里出现"承包商说自己十年零事故" → 不要当成优点，要指出零事故反而可疑，可能没有事故报告和记录制度，或者在隐瞒，应进一步核实。另外，事故统计也会出现在 1.5（统计数据是国家标准的信息来源之一）和 Element 4（被动监控、绩效衡量）。
+
+> English: The contractor’s claim of zero accidents should be treated with caution, as it may mean they have no system for reporting and recording accidents.
+
+- Ask them for their accident statistics. A complete lack of any accidents is quite suspicious and could mean they have no reporting/recording system in place, or they are being deceitful. Many small construction contractors claim to have zero accidents, which is just not credible.
+- 如实地（transparently）报告和记录所有事故和未遂事件（accidents / near misses） → 形成事故统计（accident statistics） → 用来和同行对标（benchmark）；国家层面的统计数据（statistics） 则是国家标准的信息来源。
+
+## ⭐⭐ Non-conformities /ˌnɒn kənˈfɔːmɪtiz/ 不符合项；不符合要求的情况
+
+> 考试里怎么用：指没有达到相关要求的情况，例如未遵守法律要求，或没有按组织自己的安全安排执行。发现不符合项后，组织应分析原因、采取纠正措施，并检查问题是否解决、是否可能再次发生。
+
+> English: The organisation should identify the root causes of non-conformities and implement corrective actions.
+
+- **Studybook 原句**：Identifying and analysing root causes of any non-conformities or failures — whether related to legal requirements or the organisation’s own safety arrangements.（教材 p167）
+
+### ⭐⭐ Legal compliance records 法律合规记录
+
+> 考试里怎么用：指组织用来记录或证明其遵守相关健康与安全法律要求的资料。若场景提到记录缺失、过期或无法查阅，可以指出组织难以核查合规情况，也可能无法及时发现问题。记录应按适用要求维护和更新。
+
+> English: The organisation should maintain up-to-date records to demonstrate compliance with relevant health and safety legislation.
+
+> ⚠️ 答题提醒：有记录不等于已经实际合规。可以结合场景说明组织还需要落实控制措施、完成必要检查，并处理发现的问题。
+
+- **Studybook 原句与页码**：Legal compliance records;
+
+## ⭐⭐ Safety equipment and devices 安全设备和装置 & ⭐⭐ PPE 个人防护装备
+
+> Safety equipment and devices = PPE + 机器上的安全装置（防护罩、联锁装置、急停按钮）+ 其他安全设备（灭火器、火警、护栏）
+
+> 考试里怎么用： 两个都 ⭐⭐。场景里出现不安全行为时，先判断是哪一类：拆防护罩、绕过联锁、关掉急停 → safety devices；不戴安全帽、不戴护目镜 → PPE。提控制措施时，记住 PPE 是最后一道防线。
+
+English: The guard should be refitted and an interlock installed, as PPE such as gloves would only be a last resort.
+
+### Safety equipment 
+
+> 考试里怎么用：工人义务：正确使用、不得拆除防护装置。场景里拆防护罩、绕过联锁 → 指出违规，再分析原因（生产压力、监督不力）。
+>
+> English: Workers must use safety devices correctly and must not remove machine guards.
+
+- 工人既要正确使用 PPE，也不能拆防护罩、不能绕过联锁装置。use safety equipment and devices the right way. Also, avoid disabling or breaking safety devices. For example, workers shouldn’t use tools for the wrong purpose, like using a screwdriver[螺丝刀] as a chisel[凿子], or removing machine guards[机器防护罩].
+
+### [PPE] Personal Protective Equipment
+
+> 考 PPE，最常见的就是一句话：PPE 是最后手段(PPE as a last resort )，而且有很多局限。
+
+#### 1. ⭐⭐⭐ PPE 是"最后一道防线"（控制层级）
+
+> 教材 Element 3.11 会详细讲（p427–448）。场景里只给工人发了 PPE 就算完事 → 指出应该先考虑消除、替代、工程控制和管理控制，PPE 只是最后手段。
+
+> English: PPE should only be used as a last resort, after other controls such as guarding and ventilation have been considered.
+
+#### 2. ⭐⭐⭐ PPE 的局限（为什么排在最后）
+
+> 常考 Explain 题。要点：只保护穿戴的人；不合身或戴错就没用；可能失效而没人发现；不舒服，工人不愿戴；可能带来新问题（比如看不清、听不见）；不消除危害本身。
+
+> English: PPE only protects the wearer, and it may not work if it does not fit properly or is not worn correctly.
+
+## ⭐ Office blocks 写字楼、办公楼
+
+> 考试里怎么用：这里的 block 指大楼，比如 a block of flats（一栋公寓楼）共用工作场所最典型的例子。场景设在多租户写字楼里 → 找协调方面的问题：各家一套疏散计划、公共区域没人管、楼梯间被堵 → 建议成立联络小组、统一应急预案、协调消防安全员。
+
+> English: In a shared office block, the tenants and the building manager should agree one emergency plan and coordinate fire warden cover for all floors.
+
+- In buildings with multiple tenants like office blocks, landlords typically handle common areas (stairs, lobbies, elevators, etc. and central services. 
+
+## ⭐ Keep abreast of 跟上，及时了解
+
+> 考试里怎么用：R164 雇主责任：跟上新知识。答题可写 keep up to date with guidance and technical knowledge。
+>
+> English: The employer should keep up to date with new guidance and technical knowledge.
+
+- undertake studies and research[开展研究] or otherwise[或通过其他方式] keep abreast of the scientific and technical knowledge necessary to comply with[为遵守……所需的] the foregoing clauses[前述各项条款].
+
+## ⭐ Speaking up 向主管或经理说出问题，提出顾虑
+
+> 考试里怎么用：工人义务和安全文化：情况变化导致程序不安全时要说出来，联系 Element 3 的变更管理。
+>
+> English: Workers should report to their supervisor if a change makes a procedure unsafe.
+
+- follow safety instructions and procedures. This includes speaking up [说出问题，提出顾虑] if a procedure becomes unsafe due to change[因为情况和以前不一样了], like new, heavier materials making a lifting process unsafe[现在货物变重了，照老办法搬可能会受伤].
+
+## ⭐ Goggles /ˈɡɒɡəlz/ 护目镜
+
+> 考试里怎么用：**Goggles** 是保护眼睛的 PPE。选择时要根据具体危害，不能只笼统写“佩戴 PPE”。例如，承包商处理危险化学品时，应在风险评估中明确需要哪种手套和护目镜。
+
+> English: The risk assessment should specify the type of goggles required for the task and the hazards involved.
+
+- **Studybook 原句**：Non-Compliance: Simply stating that personal protective equipment will be worn on a risk assessment for handling hazardous chemicals, without specifying the necessary type of gloves or goggles.（新版教材 p119）
+
+#### 3. ⭐⭐ 雇主的责任（1.4）
+
+> C155：必要时提供足够的防护服和防护装备；R164：免费提供，工人不承担费用。
+
+> English: The employer must provide suitable PPE free of charge.
+
+### 4. ⭐⭐ 让 PPE 真正起作用
+> 场景里工人不戴 PPE → 不只是"让他们戴上"，还要写：选合适、合身的 PPE(wear suitable PPE)，相互兼容（比如安全帽和耳罩能一起戴）；做好培训；维护、保管和更换；主管监督；让工人参与选择。
+
+> English: Workers should be involved in choosing PPE that is comfortable and fits well, trained in its use, and supervised to make sure it is worn.
+
+### 5. ⭐⭐ 和其他考点连起来
+
+> 工人的义务（1.4）：正确使用 PPE，不得故意损坏
+> 以身作则（1.7）：经理巡查时自己不戴安全帽 → 管理层没有展现承诺
+> 安全文化（Element 3）：大家都不戴，也没人管 → 文化有问题
+
 ## ⭐ An info sheet[资料说明]
 
 > 考试里怎么用：工人知情权：雇主要提供足够的信息，比如安全方针、资料说明，配合培训。
@@ -668,40 +562,7 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - To talk to their representative groups[代表工人发声的组织], like unions[比如工会、工人协会], about the safety information they get, as long as[前提是] they don’t share any business secrets.
 
-### 读懂即可（不用于答题表达）
-
-| 词 | 意思 | 考试里怎么理解 | 页码 |
-|---|---|---|---|
-| Undertaking | 企业、组织（正式说法） | ILO 条文里的「企业」；答题写 organisation | p65 |
-| Deceitful | 存心隐瞒的 | 承包商声称零事故反而可疑；答题写 may not be accurate / may be under-reporting | p130 |
-| To comply with | 遵守 | C155：工人有义务配合雇主，使雇主能履行安全义务 | — |
-| Compliance in practice | 合规做法 | 新版教材的提示语，后面跟一个做得对的例子 | p111–114 |
-
 # 1.5 Where You Can Find Information on National Standards（教材 p80–83）
-
-## ⭐⭐ Shall / Must 应当,必须
-
-> 考试里怎么用：绝对义务：必须做到，不考虑成本。
->
-> English: This is an absolute duty, so it must be done whatever the cost.
-
-- Here, employers must completely follow the duty, no matter how much it costs or how hard it is. This type of duty is usually written in laws with words like ‘must’ and ‘shall.’ 
-
-## ⭐⭐ So far as is practicable 在可行的范围内
-
-> 考试里怎么用：严格义务：技术上可行就必须做，不考虑成本。
->
-> English: Where a duty is 'so far as is practicable', the measure must be taken if it is technically possible, whatever the cost.
-
-- For this duty, what an employer has to do is based on what’s currently known and possible, not on how much it costs or how hard it is. This is often used for managing high risks where technical solutions might change over time. 
-
-## ⭐ Reasonable 合理的
-
-> 考试里怎么用：工人的“合理注意”义务（reasonable care）：像一个正常、谨慎的人那样做。
->
-> English: Workers must take reasonable care of their own health and safety and that of others.
-
-> This duty is about what’s normally expected from someone who is careful in what they’re doing. It’s often used for workers, making sure they’re involved in health and safety but without as much responsibility as employers. 
 
 ## ⭐⭐⭐ So far as is reasonably practicable 在合理可行的范围内
 
@@ -727,6 +588,22 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 > 绝对义务（absolute）以外的三种都叫 qualified duties（有限定的义务）。
 
+## ⭐⭐ Shall / Must 应当,必须
+
+> 考试里怎么用：绝对义务：必须做到，不考虑成本。
+>
+> English: This is an absolute duty, so it must be done whatever the cost.
+
+- Here, employers must completely follow the duty, no matter how much it costs or how hard it is. This type of duty is usually written in laws with words like ‘must’ and ‘shall.’ 
+
+## ⭐⭐ So far as is practicable 在可行的范围内
+
+> 考试里怎么用：严格义务：技术上可行就必须做，不考虑成本。
+>
+> English: Where a duty is 'so far as is practicable', the measure must be taken if it is technically possible, whatever the cost.
+
+- For this duty, what an employer has to do is based on what’s currently known and possible, not on how much it costs or how hard it is. This is often used for managing high risks where technical solutions might change over time. 
+
 ## ⭐⭐ Without prejudice to 不影响……的适用"或"在不影响……的前提下"
 
 > 考试里怎么用：共用场所（1.8）：几家单位要合作，但不影响各雇主对自己员工的责任，合作不等于免责。
@@ -734,28 +611,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > English: Organisations sharing a workplace must cooperate, but each employer remains responsible for its own workers.
 
 - whenever two or more undertakings[企业] engage in activities simultaneously at one workplace, they should collaborate in applying the provisions regarding occupational safety and health and the working environment, without prejudice to the responsibility of each undertaking for the health and safety of its employees. In appropriate cases, the competent authority or authorities should prescribe general procedures for this collaboration.[应当协作执行职业安全健康的相关规定，但不影响每个企业对其本单位员工安全健康所负的责任]
-
-## ⭐ Acts 法律, Decrees 法令, Regulations 条例、规章, Orders 命令, norms 规范、惯例（不成文的规矩）
-
-> 考试里怎么用： 出现在 1.5"去哪里找国家标准的信息"（p80）。考试不会让你区分这四种文件，只要知道：它们都是有法律效力的国家标准信息来源。题目如果问 Identify sources of information on national standards，可以把"法律法规"写成第一项，再写工作守则、指引、执法机构、法院判例、专业团体等。
->
-> English: Information on national standards can be found in acts, regulations and other legal documents.
-
-> Act（法律）：一般性义务，比如"在合理可行的范围内保障工人安全"
->  ↓ 授权制定
-> Regulations（条例,行政法规和部门规章）：具体要求，比如"噪声超过多少分贝必须配听力保护"
->  ↓ 进一步解释
-> Codes of practice and guidance（实务守则和指南）：说明怎么做才合规，一般没有法律约束力
-
-### ⭐ Norms 不成文的规矩
-
-> 考试里怎么用：和法律没有关系，是一个群体里大家默认的做事方式。两个地方会考：一是 1.9 承包商：承包商有自己公司的做事习惯，可能和发包单位的规范不一样。比如发包单位人人戴安全帽，承包商的工人却习惯不戴。所以要做入职培训、讲清楚现场规则、监督执行。二是 Element 3 安全文化：安全文化就是一个组织里大家共同的态度、价值观和行为规范，也就是"我们这里就是这么做事的"。
-
-> English: Contractors may bring different norms and ways of working, so they should receive a site induction and be supervised to make sure they follow the client’s rules.
-
-> 常见搭配："the way we do things around here" 我们这里的做事方式（安全文化的经典定义）
-
-- This difference in ‘world view’ can result in varied behavioural patterns and approaches to work, which might not align with the employing organisation’s norms.
 
 ## ⭐⭐ Codes of practice 工作守则, Guidance notes 指引, Leaflets 宣传册, and Statistics 统计数据
 
@@ -795,6 +650,36 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 | 法律分量 | **特殊分量** | 无约束力 | 无约束力 | 不是规则 |
 | 给谁看 | 雇主、专业人员 | 雇主、管理者 | 工人、小企业、公众 | 政府、机构、雇主 |
 
+## ⭐ Reasonable 合理的
+
+> 考试里怎么用：工人的“合理注意”义务（reasonable care）：像一个正常、谨慎的人那样做。
+>
+> English: Workers must take reasonable care of their own health and safety and that of others.
+
+> This duty is about what’s normally expected from someone who is careful in what they’re doing. It’s often used for workers, making sure they’re involved in health and safety but without as much responsibility as employers. 
+
+## ⭐ Acts 法律, Decrees 法令, Regulations 条例、规章, Orders 命令, norms 规范、惯例（不成文的规矩）
+
+> 考试里怎么用： 出现在 1.5"去哪里找国家标准的信息"（p80）。考试不会让你区分这四种文件，只要知道：它们都是有法律效力的国家标准信息来源。题目如果问 Identify sources of information on national standards，可以把"法律法规"写成第一项，再写工作守则、指引、执法机构、法院判例、专业团体等。
+>
+> English: Information on national standards can be found in acts, regulations and other legal documents.
+
+> Act（法律）：一般性义务，比如"在合理可行的范围内保障工人安全"
+>  ↓ 授权制定
+> Regulations（条例,行政法规和部门规章）：具体要求，比如"噪声超过多少分贝必须配听力保护"
+>  ↓ 进一步解释
+> Codes of practice and guidance（实务守则和指南）：说明怎么做才合规，一般没有法律约束力
+
+### ⭐ Norms 不成文的规矩
+
+> 考试里怎么用：和法律没有关系，是一个群体里大家默认的做事方式。两个地方会考：一是 1.9 承包商：承包商有自己公司的做事习惯，可能和发包单位的规范不一样。比如发包单位人人戴安全帽，承包商的工人却习惯不戴。所以要做入职培训、讲清楚现场规则、监督执行。二是 Element 3 安全文化：安全文化就是一个组织里大家共同的态度、价值观和行为规范，也就是"我们这里就是这么做事的"。
+
+> English: Contractors may bring different norms and ways of working, so they should receive a site induction and be supervised to make sure they follow the client’s rules.
+
+> 常见搭配："the way we do things around here" 我们这里的做事方式（安全文化的经典定义）
+
+- This difference in ‘world view’ can result in varied behavioural patterns and approaches to work, which might not align with the employing organisation’s norms.
+
 ## ⭐ Follow-up visits 跟进检查、回访
 
 > Follow-up visits（跟进检查、回访） 在考试里不算独立的大考点（⭐），但它连着好几个重要考点，理解"跟进"这个思路比记这个词更重要。
@@ -817,172 +702,7 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 - Enforcement agencies might share information on national standards in several ways:during checks at workplaces or follow-up visits
 - 一句话记： 不管是执法机构还是企业自己，发现问题 → 要求整改 → 回头核实，跟进才算完成闭环。
 
-### 读懂即可（不用于答题表达）
-
-| 词 | 意思 | 考试里怎么理解 | 页码 |
-|---|---|---|---|
-| Shall be required | 应要求 | 公约约束国家，国家再立法要求雇主 | p50 |
-| Lessen | 减少 | 答题写 reduce | p80 |
-
 # 1.6 Roles of Directors, Managers, and Supervisors（教材 p84–88）
-
-## ⭐⭐ The Health and Safety ‘Champion.’ 安全健康倡导者、安全健康牵头人 ⭐⭐ A safety advisor 安全顾问 ⭐ Safety engineers  安全工程师 
-
-> 一句话记： champion 带头，adviser 出主意，engineer 管技术；真正对安全负责的，是管理层和雇主。
-
-### ⭐⭐ The Health and Safety ‘Champion.’ 安全健康倡导者、安全健康牵头人
-
-> 考试里怎么用：H&S champion ⭐⭐： 1.7 最高管理层展现承诺的方法之一。考点是：指定一位董事牵头是好做法，但不能免除其他董事的责任，最终责任始终在雇主。
->
-> English: The board should appoint one director as health and safety champion, but all directors remain responsible.
-
-- While all managers should support good health and safety management, it’s a common best practice for the board to designate[指定、任命] one of their members as the health and safety ‘champion.’ This role doesn’t mean they are the only one accountable — that always remains with the employer. [倡导者负责牵头推动；所有管理者都要支持；法律上的最终责任始终在雇主（组织）身上。]
-
-> 补充（2.6 董事职责，p221）：把安全纳入公司治理（corporate governance）有两种做法，原句用 or 连接，可以各写一个点，也可以同时采用：
->
-> | | 董事会委员会 board sub-committee | 安全牵头人 champion |
-> |---|---|---|
-> | 是什么 | 董事会下的一个小组 | 董事会里的一个人 |
-> | 怎么推动安全 | 在风险、审计等委员会会议上讨论、审议安全问题 | 由这名董事专门负责，在董事会层面代表安全发声 |
-> | 打个比方 | 风控小组 | 分管安全的董事 |
->
-> *Health and safety should be integrated into corporate governance, for example by discussing it at the board risk committee or appointing a director as the health and safety champion.*
-
-- Integrating into corporate governance: Ensuring health and safety is embedded into main governance structures, such as board sub-committees for risk, remuneration, and audit, or by formally naming a specific director as the health and safety 'champion'.（p221）
-
-> - remuneration [rɪˌmjuːnəˈreɪʃn] committee 薪酬委员会（可以把安全表现纳入高管薪酬考核，p203 目标与绩效考核、奖惩挂钩）
-
-### ⭐⭐ A safety advisor 安全顾问
-
-> 考试里怎么用：两个高频考点。一是顾问只提供建议，不对安全负责，责任在直线管理层；二是选顾问要看胜任能力（知识、技能、经验、清楚自己能力的边界、资质、专业会员资格），外部顾问还要看职业责任险和费用。1.7 的案例就是顾问没有资质、给了错误建议。
->
-> English: The health and safety adviser provides advice, but line managers remain responsible for health and safety.
-
-### ⭐ Safety engineers  安全工程师
-
-> 考试里怎么用：⭐： 内部能力不够、遇到技术性问题时（机器防护、新设备调试、工艺安全），建议请安全工程师。
->
-> English: A safety engineer should assess the new machine before it is commissioned.
-
-- Specialists with an engineering background who make sure that machinery, equipment, buildings, processes and systems are designed, built and maintained to be safe.[负责的领域:机械安全、电气安全、压力系统、结构安全、工艺安全]
-
-### 怎么区分：H&S champion / Safety adviser / Safety engineer
-
-| | H&S champion 安全健康倡导者 | Safety adviser 安全顾问 | Safety engineer 安全工程师 |
-|---|---|---|---|
-| 是谁 | **董事会里的一位董事** | 有安全资质的专业人员，内部员工或外部顾问 | 有**工程背景**的技术专家 |
-| 作用 | **牵头推动**：让安全留在董事会议程上，做主要联系人，展现管理层承诺 | **提供建议**：法律要求、风险评估、控制措施、调查、审核、培训 | **技术安全**：机器、电气、压力系统、工艺的设计和检查 |
-| 负不负最终责任 | 不是唯一负责的人，**最终责任在雇主** | **不负责**，责任在直线管理层 | 不负责，只提供技术意见 |
-| 层面 | 战略 | 管理 | 技术 |
-| 教材 | 1.7（p94） | 1.7（p95–97） | 1.6（p84） |
-
-## An occupational health advisor 职业健康顾问 ⭐ Hygienists  [haɪˈdʒiːnɪst] 职业卫生师 ⭐ An Asbestos  [æzˈbestəs] 石棉 Consultant
-
-> 一句话记：职业健康顾问看**人**，职业卫生师看**接触**，石棉顾问看**石棉**。
-
-> 考试里怎么用：三者都属于**外部专家建议**：内部能力不够时，要请**有能力的**专家，并写清楚请谁、为什么。
-> - 专家只**提供建议**，雇主仍然要负责根据建议采取行动。
-> - 职业健康顾问和安全顾问同时存在时，要互相沟通，避免遗漏和重复劳动（p95）。
-> - 石棉：等专家评估期间，要**封闭受影响区域**（p97）。石棉本身的细节属于 GIC2。
-
-### ⭐ An occupational health advisor 职业健康顾问
-
-> 考试里怎么用：健康监护、复工评估、岗位适应性。和安全顾问要沟通，避免遗漏和重复劳动。
->
-> English: An occupational health adviser should carry out health surveillance, such as hearing tests.
-
-- 工人是否健康、能否胜任工作？通常有医学资质，比如职业健康护士或医生，对工人进行健康监护（比如听力检测）、岗位适应性评估、伤病后复工、为有健康问题的工人调整工作、压力和身心健康
-
-### ⭐ Hygienists  [haɪˈdʒiːnɪst] 职业卫生师
-
-> 考试里怎么用：外部专家：场景里有粉尘、烟尘、噪声、化学品，内部又缺乏能力 → 建议请职业卫生师测量接触水平。
->
-> English: An occupational hygienist should be appointed to measure workers' exposure to dust and fumes.
-
-- 工人接触了什么、接触了多少？In HSE, a hygienist usually means an occupational hygienist: a specialist who identifies, measures and controls health hazards in the workplace, especially those that cause ill-health rather than injury.[负责的危害：化学的：粉尘、烟尘、蒸气、溶剂;物理因素：噪声、振动、高温、辐射;生物因素：细菌、霉菌;人因工效：不良姿势、重复性工作]
-
-### ⭐ An asbestos  [æzˈbestəs] 石棉 consultant
-
-> 考试里怎么用：外部专家建议：内部能力不足时请有能力的专家，写清楚请谁、为什么。雇主仍然要负责。
->
-> English: The employer should appoint a competent asbestos consultant to survey the storeroom, as the panels may contain asbestos.
-
-- At times, it becomes necessary to[有时候，就有必要……] seek additional professional advice, especially in specialised areas. For instance, hiring a noise consultant might be appropriate if there are complaints about a low-frequency hum [低频嗡嗡声] from a factory or an asbestos consultant might be needed to assess a storeroom [储藏室] in a woodwork shop [木工车间] made of potentially crumbling asbestos cement panels[可能正在碎裂的石棉水泥板].
-
-### 怎么区分：Occupational health adviser / Occupational hygienist / Asbestos consultant
-
-| | Occupational health adviser 职业健康顾问 | Occupational hygienist 职业卫生师 | Asbestos consultant 石棉顾问 |
-|---|---|---|---|
-| 关注什么 | **工人本人**：健康吗？能胜任工作吗？ | **工作环境**：工人接触了什么、接触了多少？ | **石棉**这一种特定危害 |
-| 是谁 | 通常有**医学资质**，比如职业健康护士或医生 | 测量和控制健康危害的专家 | 石棉方面的专家 |
-| 做什么 | 健康监护（比如听力检测）、岗位适应性评估、伤病后复工、为有健康问题的工人调整工作 | 采样测量粉尘、烟尘、噪声、化学品，对比接触限值，提出控制措施（比如通风） | 勘察建筑、评估石棉风险、编写管理计划；**不负责动手拆除** |
-| 典型场景 | 员工长期病假、伤后复工、需要健康检查 | 有粉尘、烟尘、噪声、化学品，又不知道严重程度 | 老建筑翻新或拆除前，或发现可能碎裂的石棉板 |
-| 教材 | 1.6（p84）、1.7（p95） | 1.6（p84） | 1.7（p97） |
-
-## ⭐⭐ Fire wardens [ˈfaɪər ˌwɔːrdnz]/Fire marshals 消防安全员、消防员（企业内部的）
-
-> 考试里怎么用：应急安排：场景里疏散慢或混乱 → 指派并培训足够的消防安全员，覆盖每层楼、每个班次。
->
-> English: The organisation should appoint enough trained fire wardens to cover every floor and every shift.
-
-- This involves defining health and safety roles for top officials, directors, managers, supervisors, worker representatives, and specific health and safety positions like health and safety professionals, occupational health workers, occupational hygienists, safety engineers, fire wardens, and first-aiders. 
-- For instance, businesses sharing space might work together with the landlord on fire safety measures or coordinate among themselves for first-aid and firewarden provisions. 
-
-## ⭐⭐ Fire escape routes 疏散通道 / 逃生通道 / Evacuation routes / Emergency routes
-
-> 考试里怎么用： ⭐⭐ 场景题里很常见，看到就要找这几类问题：
-> -通道被堵： 走廊、楼梯间堆了箱子、设备、承包商的材料或垃圾（1.10 教材专门提到要给承包商留存放地方，别堵疏散通道，p134）
-> -防火门被顶开： 烟会进入楼梯间，楼梯间就不能用了
-> -出口锁着，或者从里面打不开
-> -标识不清、没有应急照明
-> -共用楼宇各管各的：疏散路线不统一（1.8）
-> 对策：保持畅通、定期检查、标识清楚、防火门保持关闭、指派消防安全员、定期演练、共用楼宇统一疏散方案。
-
-> English: Escape routes must be kept clear at all times, clearly signed and checked during regular inspections.
-
-- 一句话记： 看到疏散通道，就想 "畅通、标识、门、人"：通道要畅通，标识要清楚，防火门要关好，楼里的人要都撤出来。
-
-## ⭐ Egress [ˈiːɡres] 离开、出去；出口通行
-
-> 考试里怎么用：egress 是离开某处、出去的意思，常与 access（进入、通行）成对出现。在承包商管理中，control access and egress 指管理人员进出现场，例如要求承包商签到和签退，以便知道谁在现场、在哪里、正在做什么。它在其他语境中也可以指离开建筑物的通道；要根据上下文判断，这里不一定专指消防逃生。
->
-> English: Contractors should sign in and out so the client can keep track of access to and egress from the site.
-
-- Studybook 原句：Control Access and Egress: Each individual contractor must sign in and out so the client knows exactly who is on site, where they are, and what they are doing at all times.（新版教材 p134）
-
-## ⭐ Corridor [ˈkɔːrɪdɔːr] 走廊
-
-> 考试里怎么用：疏散通道的一部分。场景里走廊堆放纸箱等可燃物、被设备挡住 → 指出疏散通道被堵、可能助燃，建议保持畅通并定期检查。
-> English: Storage of combustible materials in the corridor could block the escape route and help a fire spread, so corridors must be kept clear.
-
-- 找危害：Storage of combustible materials in the corridor could block the escape route and spread fire.
-- 提控制措施：Corridors and stairwells should be kept clear at all times and checked during regular inspections.Fire doors to the stairwell must be kept closed so that it stays free of smoke.
-
-## ⭐ Stairwell [ˈsterwel] 楼梯间
-
-> 考试里怎么用： 楼梯间是疏散通道的一部分，多层建筑着火时，人主要靠它逃生。场景里常见的问题：楼梯间堆放杂物、通往楼梯间的防火门被顶开（烟会进来，楼梯间就不能用了）、照明不足。在共用的写字楼里，楼梯间属于公共区域，要通过联络小组或联合检查明确由谁负责。
-
-> English: Fire doors to the stairwell must be kept closed and the stairwell kept clear, so that it can be used as a safe escape route.
-
-- Landlords and tenants can inspect common areas together, such as stairwell [楼梯井], loading bays[装卸区], or shared plant rooms.
-
-## ⭐ Occupants [ˈɑːkjəpənts] 楼内人员
-
->  occupants：某一时刻在建筑物或场所里的人，不管是在这里工作、居住，还是来访。都包括谁： 员工、承包商、访客、顾客；如果是住宅，还包括住户。
-
-> 考试里怎么用：场景常见：找出通道堵塞的问题；疏散时要确认所有楼内人员（包括访客、承包商）都已撤离。
-
-> English: Fire wardens should check that all occupants, including visitors and contractors, have left the building.
-
-- 应急安排：Fire wardens should check that all occupants, including visitors and contractors, have left the building.The occupants of the shared building should agree one evacuation plan through a liaison group.
-
-## ⭐ Organisational charts 组织架构图
-
-> 考试里怎么用：方针的“组织”部分。场景里职责不清 → 建议明确各层级职责，画组织架构图。
->
-> English: An organisational chart should show who is responsible for health and safety at each level.
-
-- for example, through policy documents, training for new employees, and organisational charts.
 
 ## ⭐⭐⭐ Responsibility 职责、责任  Accountability 问责、最终责任
 
@@ -1146,6 +866,79 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - ⭐⭐⭐ Tick-box mentality（2.4）：检查流于形式
 > - ⭐⭐ Apprentice（新员工、学徒要监督得更紧）
 
+## ⭐⭐ The Health and Safety ‘Champion.’ 安全健康倡导者、安全健康牵头人 ⭐⭐ A safety advisor 安全顾问 ⭐ Safety engineers  安全工程师 
+
+> 一句话记： champion 带头，adviser 出主意，engineer 管技术；真正对安全负责的，是管理层和雇主。
+
+### ⭐⭐ The Health and Safety ‘Champion.’ 安全健康倡导者、安全健康牵头人
+
+> 考试里怎么用：H&S champion ⭐⭐： 1.7 最高管理层展现承诺的方法之一。考点是：指定一位董事牵头是好做法，但不能免除其他董事的责任，最终责任始终在雇主。
+>
+> English: The board should appoint one director as health and safety champion, but all directors remain responsible.
+
+- While all managers should support good health and safety management, it’s a common best practice for the board to designate[指定、任命] one of their members as the health and safety ‘champion.’ This role doesn’t mean they are the only one accountable — that always remains with the employer. [倡导者负责牵头推动；所有管理者都要支持；法律上的最终责任始终在雇主（组织）身上。]
+
+> 补充（2.6 董事职责，p221）：把安全纳入公司治理（corporate governance）有两种做法，原句用 or 连接，可以各写一个点，也可以同时采用：
+>
+> | | 董事会委员会 board sub-committee | 安全牵头人 champion |
+> |---|---|---|
+> | 是什么 | 董事会下的一个小组 | 董事会里的一个人 |
+> | 怎么推动安全 | 在风险、审计等委员会会议上讨论、审议安全问题 | 由这名董事专门负责，在董事会层面代表安全发声 |
+> | 打个比方 | 风控小组 | 分管安全的董事 |
+>
+> *Health and safety should be integrated into corporate governance, for example by discussing it at the board risk committee or appointing a director as the health and safety champion.*
+
+- Integrating into corporate governance: Ensuring health and safety is embedded into main governance structures, such as board sub-committees for risk, remuneration, and audit, or by formally naming a specific director as the health and safety 'champion'.（p221）
+
+> - remuneration [rɪˌmjuːnəˈreɪʃn] committee 薪酬委员会（可以把安全表现纳入高管薪酬考核，p203 目标与绩效考核、奖惩挂钩）
+
+### ⭐⭐ A safety advisor 安全顾问
+
+> 考试里怎么用：两个高频考点。一是顾问只提供建议，不对安全负责，责任在直线管理层；二是选顾问要看胜任能力（知识、技能、经验、清楚自己能力的边界、资质、专业会员资格），外部顾问还要看职业责任险和费用。1.7 的案例就是顾问没有资质、给了错误建议。
+>
+> English: The health and safety adviser provides advice, but line managers remain responsible for health and safety.
+
+### ⭐ Safety engineers  安全工程师
+
+> 考试里怎么用：⭐： 内部能力不够、遇到技术性问题时（机器防护、新设备调试、工艺安全），建议请安全工程师。
+>
+> English: A safety engineer should assess the new machine before it is commissioned.
+
+- Specialists with an engineering background who make sure that machinery, equipment, buildings, processes and systems are designed, built and maintained to be safe.[负责的领域:机械安全、电气安全、压力系统、结构安全、工艺安全]
+
+### 怎么区分：H&S champion / Safety adviser / Safety engineer
+
+| | H&S champion 安全健康倡导者 | Safety adviser 安全顾问 | Safety engineer 安全工程师 |
+|---|---|---|---|
+| 是谁 | **董事会里的一位董事** | 有安全资质的专业人员，内部员工或外部顾问 | 有**工程背景**的技术专家 |
+| 作用 | **牵头推动**：让安全留在董事会议程上，做主要联系人，展现管理层承诺 | **提供建议**：法律要求、风险评估、控制措施、调查、审核、培训 | **技术安全**：机器、电气、压力系统、工艺的设计和检查 |
+| 负不负最终责任 | 不是唯一负责的人，**最终责任在雇主** | **不负责**，责任在直线管理层 | 不负责，只提供技术意见 |
+| 层面 | 战略 | 管理 | 技术 |
+| 教材 | 1.7（p94） | 1.7（p95–97） | 1.6（p84） |
+
+## ⭐⭐ Fire wardens [ˈfaɪər ˌwɔːrdnz]/Fire marshals 消防安全员、消防员（企业内部的）
+
+> 考试里怎么用：应急安排：场景里疏散慢或混乱 → 指派并培训足够的消防安全员，覆盖每层楼、每个班次。
+>
+> English: The organisation should appoint enough trained fire wardens to cover every floor and every shift.
+
+- This involves defining health and safety roles for top officials, directors, managers, supervisors, worker representatives, and specific health and safety positions like health and safety professionals, occupational health workers, occupational hygienists, safety engineers, fire wardens, and first-aiders. 
+- For instance, businesses sharing space might work together with the landlord on fire safety measures or coordinate among themselves for first-aid and firewarden provisions. 
+
+## ⭐⭐ Fire escape routes 疏散通道 / 逃生通道 / Evacuation routes / Emergency routes
+
+> 考试里怎么用： ⭐⭐ 场景题里很常见，看到就要找这几类问题：
+> -通道被堵： 走廊、楼梯间堆了箱子、设备、承包商的材料或垃圾（1.10 教材专门提到要给承包商留存放地方，别堵疏散通道，p134）
+> -防火门被顶开： 烟会进入楼梯间，楼梯间就不能用了
+> -出口锁着，或者从里面打不开
+> -标识不清、没有应急照明
+> -共用楼宇各管各的：疏散路线不统一（1.8）
+> 对策：保持畅通、定期检查、标识清楚、防火门保持关闭、指派消防安全员、定期演练、共用楼宇统一疏散方案。
+
+> English: Escape routes must be kept clear at all times, clearly signed and checked during regular inspections.
+
+- 一句话记： 看到疏散通道，就想 "畅通、标识、门、人"：通道要畅通，标识要清楚，防火门要关好，楼里的人要都撤出来。
+
 ## ⭐⭐ Joint inspections 联合检查
 
 > 考试里怎么用：1.8 共用场所、1.9 承包商的好建议（p106）。各家单位各查各的，容易出现遗漏（公共区域没人查），也会重复劳动 → 建议定期进行联合检查，尤其是楼梯间、疏散通道、消防设备这些公共区域。联合检查还能让各方互相了解对方的危害，比如 1.8 案例里的印刷厂和金属加工车间。
@@ -1163,59 +956,92 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - Joint inspections are another practical tool for coordination and cooperation. They demonstrate a shared commitment to safety and help maintain consistent standards throughout the building or site.（p106）
 
+## An occupational health advisor 职业健康顾问 ⭐ Hygienists  [haɪˈdʒiːnɪst] 职业卫生师 ⭐ An Asbestos  [æzˈbestəs] 石棉 Consultant
+
+> 一句话记：职业健康顾问看**人**，职业卫生师看**接触**，石棉顾问看**石棉**。
+
+> 考试里怎么用：三者都属于**外部专家建议**：内部能力不够时，要请**有能力的**专家，并写清楚请谁、为什么。
+> - 专家只**提供建议**，雇主仍然要负责根据建议采取行动。
+> - 职业健康顾问和安全顾问同时存在时，要互相沟通，避免遗漏和重复劳动（p95）。
+> - 石棉：等专家评估期间，要**封闭受影响区域**（p97）。石棉本身的细节属于 GIC2。
+
+### ⭐ An occupational health advisor 职业健康顾问
+
+> 考试里怎么用：健康监护、复工评估、岗位适应性。和安全顾问要沟通，避免遗漏和重复劳动。
+>
+> English: An occupational health adviser should carry out health surveillance, such as hearing tests.
+
+- 工人是否健康、能否胜任工作？通常有医学资质，比如职业健康护士或医生，对工人进行健康监护（比如听力检测）、岗位适应性评估、伤病后复工、为有健康问题的工人调整工作、压力和身心健康
+
+### ⭐ Hygienists  [haɪˈdʒiːnɪst] 职业卫生师
+
+> 考试里怎么用：外部专家：场景里有粉尘、烟尘、噪声、化学品，内部又缺乏能力 → 建议请职业卫生师测量接触水平。
+>
+> English: An occupational hygienist should be appointed to measure workers' exposure to dust and fumes.
+
+- 工人接触了什么、接触了多少？In HSE, a hygienist usually means an occupational hygienist: a specialist who identifies, measures and controls health hazards in the workplace, especially those that cause ill-health rather than injury.[负责的危害：化学的：粉尘、烟尘、蒸气、溶剂;物理因素：噪声、振动、高温、辐射;生物因素：细菌、霉菌;人因工效：不良姿势、重复性工作]
+
+### ⭐ An asbestos  [æzˈbestəs] 石棉 consultant
+
+> 考试里怎么用：外部专家建议：内部能力不足时请有能力的专家，写清楚请谁、为什么。雇主仍然要负责。
+>
+> English: The employer should appoint a competent asbestos consultant to survey the storeroom, as the panels may contain asbestos.
+
+- At times, it becomes necessary to[有时候，就有必要……] seek additional professional advice, especially in specialised areas. For instance, hiring a noise consultant might be appropriate if there are complaints about a low-frequency hum [低频嗡嗡声] from a factory or an asbestos consultant might be needed to assess a storeroom [储藏室] in a woodwork shop [木工车间] made of potentially crumbling asbestos cement panels[可能正在碎裂的石棉水泥板].
+
+### 怎么区分：Occupational health adviser / Occupational hygienist / Asbestos consultant
+
+| | Occupational health adviser 职业健康顾问 | Occupational hygienist 职业卫生师 | Asbestos consultant 石棉顾问 |
+|---|---|---|---|
+| 关注什么 | **工人本人**：健康吗？能胜任工作吗？ | **工作环境**：工人接触了什么、接触了多少？ | **石棉**这一种特定危害 |
+| 是谁 | 通常有**医学资质**，比如职业健康护士或医生 | 测量和控制健康危害的专家 | 石棉方面的专家 |
+| 做什么 | 健康监护（比如听力检测）、岗位适应性评估、伤病后复工、为有健康问题的工人调整工作 | 采样测量粉尘、烟尘、噪声、化学品，对比接触限值，提出控制措施（比如通风） | 勘察建筑、评估石棉风险、编写管理计划；**不负责动手拆除** |
+| 典型场景 | 员工长期病假、伤后复工、需要健康检查 | 有粉尘、烟尘、噪声、化学品，又不知道严重程度 | 老建筑翻新或拆除前，或发现可能碎裂的石棉板 |
+| 教材 | 1.6（p84）、1.7（p95） | 1.6（p84） | 1.7（p97） |
+
+## ⭐ Egress [ˈiːɡres] 离开、出去；出口通行
+
+> 考试里怎么用：egress 是离开某处、出去的意思，常与 access（进入、通行）成对出现。在承包商管理中，control access and egress 指管理人员进出现场，例如要求承包商签到和签退，以便知道谁在现场、在哪里、正在做什么。它在其他语境中也可以指离开建筑物的通道；要根据上下文判断，这里不一定专指消防逃生。
+>
+> English: Contractors should sign in and out so the client can keep track of access to and egress from the site.
+
+- Studybook 原句：Control Access and Egress: Each individual contractor must sign in and out so the client knows exactly who is on site, where they are, and what they are doing at all times.（新版教材 p134）
+
+## ⭐ Corridor [ˈkɔːrɪdɔːr] 走廊
+
+> 考试里怎么用：疏散通道的一部分。场景里走廊堆放纸箱等可燃物、被设备挡住 → 指出疏散通道被堵、可能助燃，建议保持畅通并定期检查。
+> English: Storage of combustible materials in the corridor could block the escape route and help a fire spread, so corridors must be kept clear.
+
+- 找危害：Storage of combustible materials in the corridor could block the escape route and spread fire.
+- 提控制措施：Corridors and stairwells should be kept clear at all times and checked during regular inspections.Fire doors to the stairwell must be kept closed so that it stays free of smoke.
+
+## ⭐ Stairwell [ˈsterwel] 楼梯间
+
+> 考试里怎么用： 楼梯间是疏散通道的一部分，多层建筑着火时，人主要靠它逃生。场景里常见的问题：楼梯间堆放杂物、通往楼梯间的防火门被顶开（烟会进来，楼梯间就不能用了）、照明不足。在共用的写字楼里，楼梯间属于公共区域，要通过联络小组或联合检查明确由谁负责。
+
+> English: Fire doors to the stairwell must be kept closed and the stairwell kept clear, so that it can be used as a safe escape route.
+
+- Landlords and tenants can inspect common areas together, such as stairwell [楼梯井], loading bays[装卸区], or shared plant rooms.
+
+## ⭐ Occupants [ˈɑːkjəpənts] 楼内人员
+
+>  occupants：某一时刻在建筑物或场所里的人，不管是在这里工作、居住，还是来访。都包括谁： 员工、承包商、访客、顾客；如果是住宅，还包括住户。
+
+> 考试里怎么用：场景常见：找出通道堵塞的问题；疏散时要确认所有楼内人员（包括访客、承包商）都已撤离。
+
+> English: Fire wardens should check that all occupants, including visitors and contractors, have left the building.
+
+- 应急安排：Fire wardens should check that all occupants, including visitors and contractors, have left the building.The occupants of the shared building should agree one evacuation plan through a liaison group.
+
+## ⭐ Organisational charts 组织架构图
+
+> 考试里怎么用：方针的“组织”部分。场景里职责不清 → 建议明确各层级职责，画组织架构图。
+>
+> English: An organisational chart should show who is responsible for health and safety at each level.
+
+- for example, through policy documents, training for new employees, and organisational charts.
+
 # 1.7 How Top Management Can Demonstrate Commitment（教材 p89–99）
-
-## ⭐ Incorporating [ɪnˈkɔːrpəreɪtɪŋ] 纳入、融入、把……包含进去
-
-> 考试里怎么用：最高管理层的承诺：把安全纳入经营决策、预算和绩效考核。
->
-> English: Top management should incorporate health and safety into business decisions and managers' performance appraisals.
-
-- incorporating the requirements of the occupational health and safety management system into the organisation’s business operations.
-
-## ⭐⭐ Collective 集体责任, Individual responsibilities 个人责任
-
-### ⭐⭐ Collective responsibility 集体责任
-
-> 考试里怎么用：董事会**作为一个整体**的责任：一起定方针、做决定、审查绩效。个说法通常用在董事会上：安全健康既是董事会作为一个整体的责任，也是每一位董事本人的责任。
->
-> English: The board has collective responsibility for setting the health and safety policy.
->
-> 常见搭配：the board as a whole 整个董事会；collective decisions 集体决策
-
-- The top senior manager is ultimately responsible for health and safety, but this duty is also shared with the senior management team. They all have both collective and individual responsibilities. 
-
-### Individual responsibility 个人责任
-
-> 考试里怎么用：**每位董事本人**的责任：自己的决定和行为要考虑安全。不能躲在集体后面。
->
-> English: Each director must consider the health and safety effects of their own decisions.
->
-> 常见搭配：each director 每位董事；personal responsibility 个人责任；acts or omissions 作为或不作为
-
-### 怎么区分
-
-|  | Collective 集体 | Individual 个人 |
-|---|---|---|
-| 谁 | 整个董事会 | 每位董事 |
-| 例子 | 董事会通过方针和预算 | 生产总监加快产线前评估安全影响 |
-| 注意 | 指定 champion 不免除集体责任 | 不能说"那是董事会决定的" |
-
-## ⭐⭐ Visible Advocates [ˈvɪzəbl ˈædvəkəts] 看得见的倡导者、公开的支持者
-
-> 考试里怎么用：4P 里的 Practise：管理层看得见地支持安全，比如安全巡查、以身作则。
->
-> English: Senior managers should be visible advocates for health and safety, for example by carrying out safety tours.
-
-- They also need to be involved in spreading the message about safety and act as visible advocates for health and safety.
-
-## ⭐⭐ Practise what they preach 以身作则
-
-> 考试里怎么用： ⭐ 1.7 高频！属于 4P 里的 Practise（做榜样）。题目问"最高管理层如何展现承诺"时，这是最常写的一点：管理层自己遵守规则，比如进车间戴 PPE、走人行通道、不在禁烟区抽烟。场景里出现经理自己不守规矩，比如巡查时不戴安全帽、为了赶进度让大家走捷径 → 指出这会破坏安全文化，因为工人会模仿领导的做法。
-
-> English: Managers should practise what they preach by following all site rules themselves, such as wearing PPE on the shop floor, because workers copy what their leaders do.
-
-> 常见搭配：lead by example 以身作则（答题更常用）；set a good example 树立好榜样
 
 ## ⭐⭐⭐ Safety policies, ⭐Goals, ⭐⭐⭐Objectives, ⭐⭐Plans
 
@@ -1261,6 +1087,50 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 | 具体程度 | 最宏观 | 宏观 | **具体、可衡量** | 最详细 |
 | 例子 | 我们重视安全 | 减少叉车事故 | 2027 年 12 月前减少 30% | 铺人行通道、培训司机 |
 
+## ⭐⭐ Collective 集体责任, Individual responsibilities 个人责任
+
+### ⭐⭐ Collective responsibility 集体责任
+
+> 考试里怎么用：董事会**作为一个整体**的责任：一起定方针、做决定、审查绩效。个说法通常用在董事会上：安全健康既是董事会作为一个整体的责任，也是每一位董事本人的责任。
+>
+> English: The board has collective responsibility for setting the health and safety policy.
+>
+> 常见搭配：the board as a whole 整个董事会；collective decisions 集体决策
+
+- The top senior manager is ultimately responsible for health and safety, but this duty is also shared with the senior management team. They all have both collective and individual responsibilities. 
+
+### Individual responsibility 个人责任
+
+> 考试里怎么用：**每位董事本人**的责任：自己的决定和行为要考虑安全。不能躲在集体后面。
+>
+> English: Each director must consider the health and safety effects of their own decisions.
+>
+> 常见搭配：each director 每位董事；personal responsibility 个人责任；acts or omissions 作为或不作为
+
+### 怎么区分
+
+|  | Collective 集体 | Individual 个人 |
+|---|---|---|
+| 谁 | 整个董事会 | 每位董事 |
+| 例子 | 董事会通过方针和预算 | 生产总监加快产线前评估安全影响 |
+| 注意 | 指定 champion 不免除集体责任 | 不能说"那是董事会决定的" |
+
+## ⭐⭐ Visible Advocates [ˈvɪzəbl ˈædvəkəts] 看得见的倡导者、公开的支持者
+
+> 考试里怎么用：4P 里的 Practise：管理层看得见地支持安全，比如安全巡查、以身作则。
+>
+> English: Senior managers should be visible advocates for health and safety, for example by carrying out safety tours.
+
+- They also need to be involved in spreading the message about safety and act as visible advocates for health and safety.
+
+## ⭐⭐ Practise what they preach 以身作则
+
+> 考试里怎么用： ⭐ 1.7 高频！属于 4P 里的 Practise（做榜样）。题目问"最高管理层如何展现承诺"时，这是最常写的一点：管理层自己遵守规则，比如进车间戴 PPE、走人行通道、不在禁烟区抽烟。场景里出现经理自己不守规矩，比如巡查时不戴安全帽、为了赶进度让大家走捷径 → 指出这会破坏安全文化，因为工人会模仿领导的做法。
+
+> English: Managers should practise what they preach by following all site rules themselves, such as wearing PPE on the shop floor, because workers copy what their leaders do.
+
+> 常见搭配：lead by example 以身作则（答题更常用）；set a good example 树立好榜样
+
 ## ⭐⭐ Voluntary commitments 自愿承诺；组织主动承担的要求
 
 > **考试里怎么用**
@@ -1280,6 +1150,29 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > | **Voluntary commitment** 自愿承诺 | 来源是组织主动作出的承诺。答题时可以评价组织是否兑现。 | 公司承诺让董事定期参与现场安全巡查。 |
 > | **Practical target** 具体可行的目标 | 把承诺写成可执行、可检查的结果。 | 每月由一名董事带队完成一次巡查，并记录发现的问题。 |
 
+## ⭐⭐ Hot work [动火作业]
+
+> 考试里怎么用：作业许可（permit-to-work）的经典例子，也常和承包商管理一起考。控制：许可证、清除可燃物、灭火器、动火监护。动火作业必须办理动火作业许可证[Permit-to-work]
+>
+> English: Hot work should only be carried out under a permit-to-work, with combustible materials removed and a fire watch in place.
+
+> 常见搭配：
+> - a hot work permit 动火作业许可证
+> - a permit-to-work system 作业许可制度
+> - remove combustible materials 清除可燃物
+> - a fire watch 动火监护
+> - fire-fighting equipment 灭火设备
+
+- Common examples of hot work include:Welding [ˈweldɪŋ] [焊接]，Flame cutting[火焰切割] / Grinding[打磨] (especially with angle grinders [角磨机])，Brazing [ˈbreɪzɪŋ] [钎焊] or soldering  [ˈsɑːdərɪŋ][锡焊]，Using a blowtorch [ˈbloʊtɔːrtʃ][喷灯].
+
+## ⭐ Incorporating [ɪnˈkɔːrpəreɪtɪŋ] 纳入、融入、把……包含进去
+
+> 考试里怎么用：最高管理层的承诺：把安全纳入经营决策、预算和绩效考核。
+>
+> English: Top management should incorporate health and safety into business decisions and managers' performance appraisals.
+
+- incorporating the requirements of the occupational health and safety management system into the organisation’s business operations.
+
 ## ⭐ Oversight 遗漏
 
 > 考试里怎么用：多个顾问或共用场所的几家单位要沟通协调，避免遗漏（oversight）和重复劳动（duplication of efforts）。
@@ -1298,21 +1191,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - An independent health and safety consultant provided substandard advice to a client regarding risks associated with hand-arm vibration and the use of paints containing isocyanates. The advice given did not meet the expected level of a ‘competent person.’    
 
-## ⭐⭐ Hot work [动火作业]
-
-> 考试里怎么用：作业许可（permit-to-work）的经典例子，也常和承包商管理一起考。控制：许可证、清除可燃物、灭火器、动火监护。动火作业必须办理动火作业许可证[Permit-to-work]
->
-> English: Hot work should only be carried out under a permit-to-work, with combustible materials removed and a fire watch in place.
-
-> 常见搭配：
-> - a hot work permit 动火作业许可证
-> - a permit-to-work system 作业许可制度
-> - remove combustible materials 清除可燃物
-> - a fire watch 动火监护
-> - fire-fighting equipment 灭火设备
-
-- Common examples of hot work include:Welding [ˈweldɪŋ] [焊接]，Flame cutting[火焰切割] / Grinding[打磨] (especially with angle grinders [角磨机])，Brazing [ˈbreɪzɪŋ] [钎焊] or soldering  [ˈsɑːdərɪŋ][锡焊]，Using a blowtorch [ˈbloʊtɔːrtʃ][喷灯].
-
 ## ⭐ Ignite [ɪɡˈnaɪt] 点火、着火
 
 > 考试里怎么用：写动火作业或火灾时用：火花可能 ignite 可燃物；ignition source（点火源）。控制：清除可燃物，把点火源和可燃物分开。
@@ -1329,21 +1207,7 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - sharing and emphasising the significance of effective occupational health and safety management, and the importance of adhering to the requirements of the management system
 
-### 读懂即可（不用于答题表达）
-
-| 词 | 意思 | 考试里怎么理解 | 页码 |
-|---|---|---|---|
-| Boot boy | 最基层的岗位 | 比喻：每个岗位都要有合适技能的人 | p92 |
-| Extensive | 广泛的、大量的 | extensive damage → 未投保成本高；extensive experience → 有能力 | p95 |
-| Interact | 互动、交流 | 管理层巡查时和员工交流；高层也要和执法机构等相关方打交道 | p95 |
-
 # 1.8 Organisations Who Share Workplaces（教材 p100–107）
-
-## ⭐ The duplication of efforts [djuːplɪˈkeɪʃn] 重复劳动、工作重复
-
-> 考试： 场景题如果问"共用工作场所的单位应该怎么合作"，除了说安全上的好处（避免遗漏、统一疏散计划），还可以加一句效率上的好处：Sharing resources such as fire wardens and first-aiders can reduce costs and avoid duplication of efforts.
-
-- From an efficiency standpoint[从效率的角度看], joint occupants can benefit by sharing resources. This approach not only helps in reducing costs but also minimises the duplication of efforts. 
 
 ## ⭐⭐⭐ Consultation [ˌkɑːnslˈteɪʃn] 协商、征求意见 ⭐⭐ Be part of discussions [被征求意见] ⭐⭐⭐ communication 沟通, coordination 协调 collaboration 协作
 
@@ -1410,6 +1274,29 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - **consultation vs communication**：communication 可以只是"告诉"（从周一开始换班）；consultation 必须"先问再决定"（我们打算换班，大家怎么看？）。Element 3.5 有专门一节讲（p339）。
 > - **consultation vs be part of discussions**：同一件事，答题时用 consultation 更专业。
 > - 三个 C 的顺序：先沟通 → 再协调 → 实现协作。
+
+## Escalator [ˈeskəleɪtə] 自动扶梯 / ⭐⭐ Escalate [ˈeskəleɪt] 升级、恶化；上报
+
+> 考试里怎么用：escalator 读懂即可，只在场景里出现（商场、车站的设施），涉及维护保养、公众安全、共用场所的责任分工（公共区域通常由业主负责）。更有用的是同源词 escalate：
+> - 情况 escalate = 恶化、扩大（p581 火灾 the situation escalated rapidly；p691 险兆不处理会升级成严重事故）
+> - 问题 escalate = 上报给更高一级（p715 检查员要知道紧急问题的上报程序；p759 审核员要知道向谁上报严重危险）
+> - escalation procedure 上报／升级程序（p489 独自作业人员没按时报到时启动）
+>
+> *Workers should know how to escalate safety concerns to their line manager.*
+> *Near misses should be investigated before they escalate into serious accidents.*
+
+> 笔记关联：
+> - 1.8 共用场所：公共区域（楼梯、电梯）通常由业主负责
+> - ⭐⭐ Lone worker（2.5）：missed check-in escalation procedure
+
+- Missed Check-In Escalation Procedures: A documented, step-by-step emergency protocol must define the exact actions to take if a worker fails to check in.（p489）
+- Know the escalation procedure for urgent issues.（p715）
+
+## ⭐ The duplication of efforts [djuːplɪˈkeɪʃn] 重复劳动、工作重复
+
+> 考试： 场景题如果问"共用工作场所的单位应该怎么合作"，除了说安全上的好处（避免遗漏、统一疏散计划），还可以加一句效率上的好处：Sharing resources such as fire wardens and first-aiders can reduce costs and avoid duplication of efforts.
+
+- From an efficiency standpoint[从效率的角度看], joint occupants can benefit by sharing resources. This approach not only helps in reducing costs but also minimises the duplication of efforts. 
 
 ## ⭐ Preventive [prɪˈventɪv] 预防性的
 
@@ -1484,50 +1371,7 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 > English: At the loading bay, pedestrians and vehicles should be separated, for example with marked walkways and barriers.
 
-## Escalator [ˈeskəleɪtə] 自动扶梯 / ⭐⭐ Escalate [ˈeskəleɪt] 升级、恶化；上报
-
-> 考试里怎么用：escalator 读懂即可，只在场景里出现（商场、车站的设施），涉及维护保养、公众安全、共用场所的责任分工（公共区域通常由业主负责）。更有用的是同源词 escalate：
-> - 情况 escalate = 恶化、扩大（p581 火灾 the situation escalated rapidly；p691 险兆不处理会升级成严重事故）
-> - 问题 escalate = 上报给更高一级（p715 检查员要知道紧急问题的上报程序；p759 审核员要知道向谁上报严重危险）
-> - escalation procedure 上报／升级程序（p489 独自作业人员没按时报到时启动）
->
-> *Workers should know how to escalate safety concerns to their line manager.*
-> *Near misses should be investigated before they escalate into serious accidents.*
-
-> 笔记关联：
-> - 1.8 共用场所：公共区域（楼梯、电梯）通常由业主负责
-> - ⭐⭐ Lone worker（2.5）：missed check-in escalation procedure
-
-- Missed Check-In Escalation Procedures: A documented, step-by-step emergency protocol must define the exact actions to take if a worker fails to check in.（p489）
-- Know the escalation procedure for urgent issues.（p715）
-
-### 读懂即可（不用于答题表达）
-
-| 词 | 意思 | 考试里怎么理解 | 页码 |
-|---|---|---|---|
-| Fabrication workshop | 金属加工车间 | 场景里想到典型危害：动火、打磨振动和噪声、焊接烟尘、搬运、运动机器 | p101 |
-| Plant rooms | 设备间、机房 | 容易被忽视的公共区域：杂物、电气危害；限制进入，疏散时要清查 | p104 |
-| Vigilant | 警觉的 | 不能只靠人保持警觉，要和工程、管理控制一起写；答题写 be aware of hazards | p75 |
-
 # 1.9 How Clients and Contractors Should Work Together（教材 p108–124）
-
-## ⭐ Commissioning new equipment [kəˈmɪʃənɪŋ njuː ɪˈkwɪpmənt] 新设备调试／投用前测试
-
-> 考试里怎么用：新版教材 1.09 How Clients and Contractors Should Work Together 把 commissioning new equipment（新设备调试）列为一种可能带来较高风险的承包工作。它指设备正式投入日常使用前，对设备进行安装后的检查、测试和调试，确认能安全运行。答题时要根据场景考虑谁来调试、如何控制人员接触设备，以及怎样确认安全后再移交使用。
->
-> English: A competent contractor should commission the new equipment and check that its safety devices work before it is handed over to employees.
->
-> 笔记关联：1.9 的 **Demolition** 词条引用的是同一句教材原文（拆除、维修、调试都是高风险承包工作）；变更管理（2.2 Management of change）也要求新设备投用前先评估。
-
-- Studybook 原句：Activities with Higher Risks: Contract work often involves tasks outside the usual scope of the organisation's activities, many of which could present higher levels of risk. Examples include demolition, repair work, or commissioning new equipment.（新版教材 p110）
-
-## ⭐ Occupational Health Services (OHS) 职业健康服务
-
-> 考试里怎么用： 1.9 里，职业健康服务常作为外包服务的一个例子，和清洁、保安、IT 支持并列。要注意两点：一是外包的服务人员在你的场所工作，他们也是承包商，同样要管理他们的安全；二是职业健康服务本身就是帮组织保护员工健康的，比如健康监护、复工评估。另外，OHS 这个缩写容易混淆：它有时也指 Occupational Health and Safety（职业健康与安全），要看上下文判断。
-
-> English: The organisation uses contracted occupational health services to carry out health surveillance and fitness-for-work assessments.
-
-- various contracted services, such as occupational health services, cleaning, security, and IT support
 
 ## ⭐⭐ Outsourcing [ˈaʊtsɔːrsɪŋ] 外包
 
@@ -1545,23 +1389,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 > 常见搭配：cut corners on safety 在安全上偷工减料；unrealistic deadlines 不切实际的工期；make provision for the cost of safety 在报价里留出安全费用
 - means taking shortcuts, breaking safety rules, or ignoring established procedures to save time, money, or effort.
-
-## ⭐ Thorough [ˈθɜːroʊ] 彻底的、全面细致的
-
-> 考试里怎么用： 用来强调某件事要做全、做细，不能走过场。最常见的搭配是 thorough contractor management（彻底的承包商管理，1.9）、thorough investigation（彻底的调查，Element 4）、thorough risk assessment（全面的风险评估）。场景里出现"只看报价就选承包商"”调查只找了个人责任就结束" → 指出做得不够彻底。
-
-> English: A thorough investigation should look beyond the immediate causes and identify the root causes, such as poor supervision or lack of training.
-
-- These issues highlight the importance of thorough contractor management to ensure health and safety standards are maintained consistently.
-
-## ⭐ Heightened [ˈhaɪtnd] 增加的、升高的、加剧的
-
-> 考试里怎么用： 用来描述风险变大了，通常跟着一个原因。1.9 的典型说法：客户提出不切实际的要求（工期太紧、价格太低）→ 承包商走捷径 → heightened risks。其他场景也能用：夜班、疲劳、新员工、恶劣天气、情况变化，都会带来更高的风险。
-
-> English: Unrealistic deadlines set by the client can lead to heightened risks, as contractors may cut corners to finish on time.
-
-- Clients might impose unrealistic demands on contractors, which can lead to heightened risks.
-- 答题时更简单的说法： increased risk 或 higher risk，意思一样，写起来不会出错。
 
 ## ⭐⭐ Self-electrocution 自身操作不当而触电（身亡）
 
@@ -1582,23 +1409,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 > 常见搭配：invite / submit tenders 招标／投标；award the contract 授予合同；make provision for the cost of safety 在报价里留出安全费用
 - require those submitting tenders to make provision for the cost of safety and health measures during the construction process.
-
-## ⭐ Scaffolding  [ˈskæfəldɪŋ] Scaffolding 一般指整套脚手架材料，不可数；A Scaffold 指一个具体的脚手架。
-
-> 考试里怎么用： 场景题里很常见的设备，主要和高处作业有关。1.9 的经典例子：承包商为了省钱省时间，不搭脚手架，直接站在梯子上刷漆（cutting corners），坠落风险大大增加。看到脚手架，要联想到这些问题：由谁搭建（必须是有能力的人）、使用前和定期要检查、有没有护栏和踢脚板、会不会有东西掉下来砸到下面的人、恶劣天气后要再检查。你在 imminent 那里学过的例子也是它：脚手架在晃，下面还有人干活 → 禁止令。
-
-> English: The contractor should use scaffolding rather than ladders for the painting work, and the scaffold should be erected and inspected by a competent person.
-
-> 常见搭配：erect / dismantle / inspect scaffolding 搭建／拆除／检查脚手架；guard rails and toe boards 护栏和踢脚板
-- painting from ladders instead of scaffolding
-
-## ⭐ Mobile elevating work platform (MEWP) 移动式升降工作平台
-
-> 考试里怎么用：MEWP 是一种可移动、可升高作业平台，常用于高处作业。使用时要确认设备和作业安排安全，并由受过训练的人员操作。新版 Studybook 的承包商场景中，客户代表看到工人在 MEWP 上作业却没有穿安全带，便要求降下平台并暂停作业，直到安全带配齐并正确佩戴。
-
-> English: The worker was operating a mobile elevating work platform (MEWP) without a harness.
-
-- **Studybook 原句**：A client representative observes a contractor's worker operating a mobile elevating work platform (MEWP) without a harness.（新版教材 p115）
 
 ## ⭐⭐ Interface 交界面、交叉点，⭐⭐ Interact / Interaction 相互影响
 
@@ -1642,32 +1452,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 | 失误说法 | Failure to Identify Interface Points | Failure to Manage Interactions |
 | 教材 | 1.10（p133）、1.8（p106） | 1.10（p134–135） |
 
-## ⭐ Bypassing safety 绕过安全措施；规避安全保护
-
-> 考试里怎么用：指为了省时间或方便，故意不使用安全保护、跳过安全步骤，或使安全装置失效。承包商作业时，如果工人绕过设备上的安全继电器（**safety relays**），属于承包商自身作业方法造成的风险；答题时可指出需要停止危险作业、恢复安全功能并查明原因。
-
-> English: The contractor bypassed the safety relays on their equipment, creating a risk of electrocution.
-
-- **Studybook 原句**：The company is responsible for the general safety of the contractor on-site, but not for incidents that occur solely due to the contractor's own poor working methods, such as electrocution due to bypassing safety relays on their own equipment.（新版教材 p111）
-
-## ⭐ “Fire and forget” approach 签完合同就撒手不管
-
-> 考试里怎么用：形容发包方把工作交给承包商后，就不再检查或监控，直到项目快结束才过问。它不是说真的“放火然后忘记”，而是批评缺少持续监督。场景题可建议客户定期抽查承包商的作业和安全安排，及时发现问题并跟进整改。
-
-> English: The client should monitor the contractor’s work regularly and follow up any safety issues rather than taking a “fire and forget” approach.
-
-- **Studybook 原句**：A “fire and forget” approach where the client signs the contract, hands over the keys, and never checks the site again until the project is supposedly finished.（新版教材 p114）
-
-## ⭐ Unvetted /ʌnˈvetɪd/ 未经审查的；未经审核的
-
-> 考试里怎么用：指某人或某组织尚未经过必要的背景、能力或资质检查。承包商语境中，**unvetted contractor** 是尚未完成适当审查的承包商。场景若说客户仅凭朋友推荐就雇用承包商，可指出客户没有核实其注册资质、能力或安全记录。
-
-> English: The client should not hire an unvetted contractor without checking their competence, registration and safety record.
-
-> **笔记关联**：⭐⭐ Vetting 审查（紧接在下面，同一个词族）；1.10 Pre-selection and Management of Contractors 整课（预选阶段的审查）；⭐⭐ Procurement 采购（2.3，p185 without vetting their safety credentials）。
-
-- **Studybook 原句**：The client hires an unvetted, unregistered local builder to perform complex structural alterations simply because they were recommended by a friend.（新版教材 p114）
-
 ## ⭐⭐ Vetting [ˈvetɪŋ] 审查、资格审核
 
 > 考试里怎么用：在选用之前仔细核查对方（多用于承包商）是否胜任、可靠。查的内容：安全方针、风险评估、事故记录、资质、保险、过往业绩（p128）。教材 Element 1–4 反复出现。
@@ -1695,6 +1479,84 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 - Clients must vet contractors before awarding a contract.（p128）
 - Hiring the cheapest contractors without vetting their safety credentials or delivering site inductions bypassed safe procurement controls.（p185）
 
+## ⭐ Commissioning new equipment [kəˈmɪʃənɪŋ njuː ɪˈkwɪpmənt] 新设备调试／投用前测试
+
+> 考试里怎么用：新版教材 1.09 How Clients and Contractors Should Work Together 把 commissioning new equipment（新设备调试）列为一种可能带来较高风险的承包工作。它指设备正式投入日常使用前，对设备进行安装后的检查、测试和调试，确认能安全运行。答题时要根据场景考虑谁来调试、如何控制人员接触设备，以及怎样确认安全后再移交使用。
+>
+> English: A competent contractor should commission the new equipment and check that its safety devices work before it is handed over to employees.
+>
+> 笔记关联：1.9 的 **Demolition** 词条引用的是同一句教材原文（拆除、维修、调试都是高风险承包工作）；变更管理（2.2 Management of change）也要求新设备投用前先评估。
+
+- Studybook 原句：Activities with Higher Risks: Contract work often involves tasks outside the usual scope of the organisation's activities, many of which could present higher levels of risk. Examples include demolition, repair work, or commissioning new equipment.（新版教材 p110）
+
+## ⭐ Occupational Health Services (OHS) 职业健康服务
+
+> 考试里怎么用： 1.9 里，职业健康服务常作为外包服务的一个例子，和清洁、保安、IT 支持并列。要注意两点：一是外包的服务人员在你的场所工作，他们也是承包商，同样要管理他们的安全；二是职业健康服务本身就是帮组织保护员工健康的，比如健康监护、复工评估。另外，OHS 这个缩写容易混淆：它有时也指 Occupational Health and Safety（职业健康与安全），要看上下文判断。
+
+> English: The organisation uses contracted occupational health services to carry out health surveillance and fitness-for-work assessments.
+
+- various contracted services, such as occupational health services, cleaning, security, and IT support
+
+## ⭐ Thorough [ˈθɜːroʊ] 彻底的、全面细致的
+
+> 考试里怎么用： 用来强调某件事要做全、做细，不能走过场。最常见的搭配是 thorough contractor management（彻底的承包商管理，1.9）、thorough investigation（彻底的调查，Element 4）、thorough risk assessment（全面的风险评估）。场景里出现"只看报价就选承包商"”调查只找了个人责任就结束" → 指出做得不够彻底。
+
+> English: A thorough investigation should look beyond the immediate causes and identify the root causes, such as poor supervision or lack of training.
+
+- These issues highlight the importance of thorough contractor management to ensure health and safety standards are maintained consistently.
+
+## ⭐ Heightened [ˈhaɪtnd] 增加的、升高的、加剧的
+
+> 考试里怎么用： 用来描述风险变大了，通常跟着一个原因。1.9 的典型说法：客户提出不切实际的要求（工期太紧、价格太低）→ 承包商走捷径 → heightened risks。其他场景也能用：夜班、疲劳、新员工、恶劣天气、情况变化，都会带来更高的风险。
+
+> English: Unrealistic deadlines set by the client can lead to heightened risks, as contractors may cut corners to finish on time.
+
+- Clients might impose unrealistic demands on contractors, which can lead to heightened risks.
+- 答题时更简单的说法： increased risk 或 higher risk，意思一样，写起来不会出错。
+
+## ⭐ Scaffolding  [ˈskæfəldɪŋ] Scaffolding 一般指整套脚手架材料，不可数；A Scaffold 指一个具体的脚手架。
+
+> 考试里怎么用： 场景题里很常见的设备，主要和高处作业有关。1.9 的经典例子：承包商为了省钱省时间，不搭脚手架，直接站在梯子上刷漆（cutting corners），坠落风险大大增加。看到脚手架，要联想到这些问题：由谁搭建（必须是有能力的人）、使用前和定期要检查、有没有护栏和踢脚板、会不会有东西掉下来砸到下面的人、恶劣天气后要再检查。你在 imminent 那里学过的例子也是它：脚手架在晃，下面还有人干活 → 禁止令。
+
+> English: The contractor should use scaffolding rather than ladders for the painting work, and the scaffold should be erected and inspected by a competent person.
+
+> 常见搭配：erect / dismantle / inspect scaffolding 搭建／拆除／检查脚手架；guard rails and toe boards 护栏和踢脚板
+- painting from ladders instead of scaffolding
+
+## ⭐ Mobile elevating work platform (MEWP) 移动式升降工作平台
+
+> 考试里怎么用：MEWP 是一种可移动、可升高作业平台，常用于高处作业。使用时要确认设备和作业安排安全，并由受过训练的人员操作。新版 Studybook 的承包商场景中，客户代表看到工人在 MEWP 上作业却没有穿安全带，便要求降下平台并暂停作业，直到安全带配齐并正确佩戴。
+
+> English: The worker was operating a mobile elevating work platform (MEWP) without a harness.
+
+- **Studybook 原句**：A client representative observes a contractor's worker operating a mobile elevating work platform (MEWP) without a harness.（新版教材 p115）
+
+## ⭐ Bypassing safety 绕过安全措施；规避安全保护
+
+> 考试里怎么用：指为了省时间或方便，故意不使用安全保护、跳过安全步骤，或使安全装置失效。承包商作业时，如果工人绕过设备上的安全继电器（**safety relays**），属于承包商自身作业方法造成的风险；答题时可指出需要停止危险作业、恢复安全功能并查明原因。
+
+> English: The contractor bypassed the safety relays on their equipment, creating a risk of electrocution.
+
+- **Studybook 原句**：The company is responsible for the general safety of the contractor on-site, but not for incidents that occur solely due to the contractor's own poor working methods, such as electrocution due to bypassing safety relays on their own equipment.（新版教材 p111）
+
+## ⭐ “Fire and forget” approach 签完合同就撒手不管
+
+> 考试里怎么用：形容发包方把工作交给承包商后，就不再检查或监控，直到项目快结束才过问。它不是说真的“放火然后忘记”，而是批评缺少持续监督。场景题可建议客户定期抽查承包商的作业和安全安排，及时发现问题并跟进整改。
+
+> English: The client should monitor the contractor’s work regularly and follow up any safety issues rather than taking a “fire and forget” approach.
+
+- **Studybook 原句**：A “fire and forget” approach where the client signs the contract, hands over the keys, and never checks the site again until the project is supposedly finished.（新版教材 p114）
+
+## ⭐ Unvetted /ʌnˈvetɪd/ 未经审查的；未经审核的
+
+> 考试里怎么用：指某人或某组织尚未经过必要的背景、能力或资质检查。承包商语境中，**unvetted contractor** 是尚未完成适当审查的承包商。场景若说客户仅凭朋友推荐就雇用承包商，可指出客户没有核实其注册资质、能力或安全记录。
+
+> English: The client should not hire an unvetted contractor without checking their competence, registration and safety record.
+
+> **笔记关联**：⭐⭐ Vetting 审查（紧接在下面，同一个词族）；1.10 Pre-selection and Management of Contractors 整课（预选阶段的审查）；⭐⭐ Procurement 采购（2.3，p185 without vetting their safety credentials）。
+
+- **Studybook 原句**：The client hires an unvetted, unregistered local builder to perform complex structural alterations simply because they were recommended by a friend.（新版教材 p114）
+
 ## ⭐ Sanctions /ˈsæŋkʃənz/ 制裁；处罚措施
 
 > 考试里怎么用：在合同语境中，**sanctions** 指承包商不遵守安全要求时，合同规定可以采取的处罚或后果，例如暂停作业、由承包商承担相关费用，或多次违规后终止合同。答题时可以建议在合同中预先写清安全要求及违规后果。
@@ -1702,16 +1564,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > English: The contract should specify the sanctions that will apply if the contractor fails to comply with health and safety requirements.
 
 - **Studybook 原句**：Clients must ensure that contracts explicitly specify safety and health requirements, as well as the sanctions and penalties that will apply in the event of non-compliance.（新版教材 p114）
-
-### 读懂即可（不用于答题表达）
-
-| 词 | 意思 | 考试里怎么理解 | 页码 |
-|---|---|---|---|
-| Workforce | 全体员工 | 比 workers 范围更全，包括临时工和承包商；engage / consult the workforce | — |
-| Peripheral | 外围的、辅助性的 | 清洁、保安、IT 等外包的辅助工作；答题写 non-core activities | p109 |
-| Request for Proposal (RFP) | 提案请求书 | 客户在 RFP 里要求投标方提交安全记录和高风险作业方案 | p111 |
-| Problematic | 有问题的 | 客户要求又快又便宜 → 承包商走捷径 → 风险增加 | p123 |
-| Safe erection and dismantling of complex scaffolding systems | 安全搭建和拆除复杂脚手架 | 客户排工期要留足时间，避免赶工 | p113 |
 
 # 1.10 Pre-selection and Management of Contractors（教材 p125–145）
 
@@ -1728,16 +1580,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > ⚠️ 易混：**Risk Assessment** 主要回答“有哪些危害和风险、怎样控制”；**Method Statement** 主要回答“具体按什么顺序和方法安全地做”。两者互相配合，但不是同一份内容的两个名字。
 
 - **Studybook 原句**：The contractor must assess the risks of their specific tasks and provide a written method statement detailing how the job will be done safely.（新版教材 p127）
-
-## ⭐ Project-specific safety and health management plan 针对具体项目的安全与健康管理计划
-
-> 考试里怎么用：指承包商为**当前这个项目**编制的安全计划，而不是照搬其他项目的通用模板。计划要符合客户现场的安全管理体系，并结合本项目的风险、规则和应急安排；开工前应提交客户审查并获得批准。
-
-> English: The contractor must create a project-specific safety and health management plan that aligns with the client’s site OSH system and obtain approval before work begins.
-
-> ⚠️ 易混：**RAMS** 是针对具体任务的风险评估和施工方案；**project-specific safety and health management plan** 是针对整个项目的安全健康管理计划，范围通常更广，需与客户的现场体系衔接。
-
-- **Studybook 原句**：The Contractor will create a project-specific safety and health management plan that aligns with the client's overall site OSH system, and secure the client's approval before beginning any work.（新版教材 p118）
 
 ## ⭐⭐ Pre-approved list of contractors 预先批准的承包商名单
 
@@ -1838,6 +1680,16 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - Clients should nominate a point of contact for contractors to liaise with during the work. This person is responsible for looking after them, supervising them, answering any questions, and giving any necessary work authorisations.（旧版教材）
 
+## ⭐ Project-specific safety and health management plan 针对具体项目的安全与健康管理计划
+
+> 考试里怎么用：指承包商为**当前这个项目**编制的安全计划，而不是照搬其他项目的通用模板。计划要符合客户现场的安全管理体系，并结合本项目的风险、规则和应急安排；开工前应提交客户审查并获得批准。
+
+> English: The contractor must create a project-specific safety and health management plan that aligns with the client’s site OSH system and obtain approval before work begins.
+
+> ⚠️ 易混：**RAMS** 是针对具体任务的风险评估和施工方案；**project-specific safety and health management plan** 是针对整个项目的安全健康管理计划，范围通常更广，需与客户的现场体系衔接。
+
+- **Studybook 原句**：The Contractor will create a project-specific safety and health management plan that aligns with the client's overall site OSH system, and secure the client's approval before beginning any work.（新版教材 p118）
+
 ## ⭐ A site visit 现场查看
 
 > 考试里怎么用：承包商开工前的准备：承包商代表先到现场，弄清要做什么、现场条件和限制，据此编制风险评估和施工方案。场景里承包商不熟悉现场就开工 → 指出没有开工前的现场查看。注意和开工后对承包商的检查、监督区分。
@@ -1860,38 +1712,7 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - Studybook 原句：Clients must offer practical assistance by designating secure storage and waste facilities to prevent excessive congestion, trip hazards, or blocked fire escape routes.（新版教材 p133）
 
-### 读懂即可（不用于答题表达）
-
-| 词 | 意思 | 考试里怎么理解 | 页码 |
-|---|---|---|---|
-| Robust systems | 完善可靠的管理安排 | 雇用承包商要有可靠的管理安排；答题写出具体安排 | p132 |
-| Scrutinised | 仔细审查过 | 预选时仔细审查承包商的风险评估和安全作业制度是否充分、相关 | p130 |
-| Showcase / Portfolio | 展示／业绩汇总 | 承包商提供类似工作的业绩；答题写 evidence of similar work | p130 |
-| Reassurance | 让人放心的依据 | 客户要确认主承包商会认真挑选和管理分包商 | p131 |
-| A conveyor system | 输送系统 | 维修客户的机器前，客户要协调设备隔离（上锁挂牌） | p134 |
-| Groundworks / Excavation contractor / Excavator / High-voltage cables / Buried service line | 开挖类词汇 | 客户开工前提供地下管线图；承包商开挖穿过已知管线前告知客户、商定隔离 | p112、p117 |
-| Vibratory plate compactor / Building footprint | 振动平板夯／建筑占地范围 | p136 案例：压实振动振倒旁边未支撑的钢柱 → 相邻作业的影响没评估、区域没隔离 | p136 |
-| Junction box | 接线盒 | 破损或带电部件外露 → 由有资质的人隔离电源后检修 | — |
-| Mezzanine | 夹层 | 夹层焊接、楼下用易燃溶剂，两方没沟通 → 客户没有协调作业 | p113 |
-| Curing time | 固化时间 | 客户排工期要留足混凝土固化时间 | p113 |
-| Site-wide speed limit | 全场统一限速 | 承包商要遵守客户的现场交通规则 | p117 |
-| Stray (into) | 误入 | 用屏障和标牌控制进入作业区 | p134 |
-
 # 2.1 The Basics of Management Systems（教材 p146–148）
-
-## ⭐⭐ Interrelated [ˌɪntərɪˈleɪtɪd] 相互关联的
-
-> 考试里怎么用：管理体系的定义（p146）：组织管理业务中**相互关联的各部分**，以达到目标。场景里只订了一条规则，不管培训、监督和资源 → 各部分没有一起管，体系不完整。
-> *A management system is the way an organisation manages the interrelated parts of its business in order to achieve its objectives.*
-
-- A management system is the way in which an organisation manages the interrelated parts of its business in order to achieve its objectives.（p146）
-
-## ⭐ Bureaucratic [ˌbjʊərəˈkrætɪk] 官僚式的、手续繁琐的
-
-> 考试里怎么用：认证体系的局限之一（2.3 p171、2.4 p191）：HSE 提醒 ISO 45001 的做法可能过于官僚，对某些组织不相称、过于复杂；有证书也不等于守法。答题写：体系要与风险相称，小型、低风险的组织可以用简单的体系，有效管理比堆文件重要。
-> *An overly bureaucratic approach may be disproportionate and overly complex for a small, low-risk organisation.*
-
-- The HSE do caution against its bureaucratic approach, which may be disproportionate and overly complex for some organisations.（p171）
 
 ## ⭐⭐⭐ PDCA / Deming cycle [ˈdemɪŋ ˈsaɪkl] 计划—实施—检查—改进循环（戴明循环）
 
@@ -1937,19 +1758,44 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - Inherent in this PDCA model is the notion of Continuous Improvement.（教材 p146）
 
-## ⭐ Inherent [ɪnˈhɪərənt] 内在的、固有的、自带的
+## ⭐⭐⭐ Guidelines / Standard [ˈɡaɪdlaɪnz] [ˈstændəd] 指南／标准
 
-> 考试里怎么用：读懂教材用，答题可用 built into 代替。2.1 说 PDCA 里"自带"两样东西：持续改进，和领导定目标、给资源。另外 Element 3 会遇到 inherent hazard（固有危害）。
+> 考试里怎么用：ILO-OSH 2001 = guidelines（指南，不能认证）；ISO 45001 = standard（标准，可以认证）。题目问两者区别、或场景里公司想"拿证赢合同" → 应选 ISO 45001。
 >
-> English: Inherent in the PDCA model is the need for a leader to decide on the objectives and to provide resources to make the system work.
+> English: ILO-OSH 2001 is a set of guidelines that cannot be certified, whereas ISO 45001 is an international standard to which organisations can become certified.
 
-## ⭐ Standalone [ˈstændəˌləʊn] 独立的、孤立的
+### 分开记
 
-> 考试里怎么用：教材观点：管理体系不应被看成一个孤立的东西，用 PDCA 本身就是好的管理（good management）。答题可写：安全管理要融入日常业务管理，而不是另起一套。
->
-> English: You should not look at management systems as a standalone system; adopting a PDCA approach is simply good management.
+- **Guidelines 指南**
+  - 考：ILO-OSH 2001；国际劳工组织（ILO）出；不具约束力、不取代国家法律；给实用建议；**不能认证**。
+  - English: ILO-OSH 2001 provides practical recommendations and does not offer certification.
+  - 搭配：ILO guidelines, practical recommendations, not binding
+- **Standard 标准**
+  - 考：ISO 45001:2018；国际标准化组织（ISO）出；可由外部认证机构审核，**可以拿证**。
+  - English: Organisations can become certified to ISO 45001 with the help of external certification bodies.
+  - 搭配：international standard, certified to, certification body
 
-- You should not look at management systems as a standalone system. Adopting a PDCA approach is simply good management.（p146）
+### 怎么区分
+
+| | ILO-OSH 2001 | ISO 45001:2018 |
+|---|---|---|
+| 性质 | Guidelines 指南 | Standard 标准 |
+| 谁出的 | ILO 国际劳工组织 | ISO 国际标准化组织 |
+| 约束力 | 不具约束力，不取代国家法律 | 自愿采用，非法定义务 |
+| 能否认证 | **不能** | **能**（外部认证机构） |
+| 结构 | 5 要素：Policy / Organising / Planning & implementation / Evaluation / Action for improvement，中心是 Audit | 按 PDCA，条款 4–10 |
+| 共同点 | 都遵循 PDCA | 都遵循 PDCA |
+| 教材 | 2.2（p149–168） | 2.3（p169–186） |
+
+- ILO-OSH 2001: The ILO developed its guidelines … These guidelines are not binding … They provide practical recommendations.（教材 p147）
+- ISO45001:2018: The international standard for H&S management systems … You can become certified to this standard.（教材 p147）
+
+## ⭐⭐ Interrelated [ˌɪntərɪˈleɪtɪd] 相互关联的
+
+> 考试里怎么用：管理体系的定义（p146）：组织管理业务中**相互关联的各部分**，以达到目标。场景里只订了一条规则，不管培训、监督和资源 → 各部分没有一起管，体系不完整。
+> *A management system is the way an organisation manages the interrelated parts of its business in order to achieve its objectives.*
+
+- A management system is the way in which an organisation manages the interrelated parts of its business in order to achieve its objectives.（p146）
 
 ## ⭐⭐ Certification / Accredited / Externally audited 认证／经认可的／外部审核
 
@@ -1996,39 +1842,165 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - These guidelines are not binding, nor do they replace international laws. They provide practical recommendations.（教材 p147）
 
-## ⭐⭐⭐ Guidelines / Standard [ˈɡaɪdlaɪnz] [ˈstændəd] 指南／标准
+## ⭐ Bureaucratic [ˌbjʊərəˈkrætɪk] 官僚式的、手续繁琐的
 
-> 考试里怎么用：ILO-OSH 2001 = guidelines（指南，不能认证）；ISO 45001 = standard（标准，可以认证）。题目问两者区别、或场景里公司想"拿证赢合同" → 应选 ISO 45001。
+> 考试里怎么用：认证体系的局限之一（2.3 p171、2.4 p191）：HSE 提醒 ISO 45001 的做法可能过于官僚，对某些组织不相称、过于复杂；有证书也不等于守法。答题写：体系要与风险相称，小型、低风险的组织可以用简单的体系，有效管理比堆文件重要。
+> *An overly bureaucratic approach may be disproportionate and overly complex for a small, low-risk organisation.*
+
+- The HSE do caution against its bureaucratic approach, which may be disproportionate and overly complex for some organisations.（p171）
+
+## ⭐ Inherent [ɪnˈhɪərənt] 内在的、固有的、自带的
+
+> 考试里怎么用：读懂教材用，答题可用 built into 代替。2.1 说 PDCA 里"自带"两样东西：持续改进，和领导定目标、给资源。另外 Element 3 会遇到 inherent hazard（固有危害）。
 >
-> English: ILO-OSH 2001 is a set of guidelines that cannot be certified, whereas ISO 45001 is an international standard to which organisations can become certified.
+> English: Inherent in the PDCA model is the need for a leader to decide on the objectives and to provide resources to make the system work.
 
-### 分开记
+## ⭐ Standalone [ˈstændəˌləʊn] 独立的、孤立的
 
-- **Guidelines 指南**
-  - 考：ILO-OSH 2001；国际劳工组织（ILO）出；不具约束力、不取代国家法律；给实用建议；**不能认证**。
-  - English: ILO-OSH 2001 provides practical recommendations and does not offer certification.
-  - 搭配：ILO guidelines, practical recommendations, not binding
-- **Standard 标准**
-  - 考：ISO 45001:2018；国际标准化组织（ISO）出；可由外部认证机构审核，**可以拿证**。
-  - English: Organisations can become certified to ISO 45001 with the help of external certification bodies.
-  - 搭配：international standard, certified to, certification body
+> 考试里怎么用：教材观点：管理体系不应被看成一个孤立的东西，用 PDCA 本身就是好的管理（good management）。答题可写：安全管理要融入日常业务管理，而不是另起一套。
+>
+> English: You should not look at management systems as a standalone system; adopting a PDCA approach is simply good management.
 
-### 怎么区分
-
-| | ILO-OSH 2001 | ISO 45001:2018 |
-|---|---|---|
-| 性质 | Guidelines 指南 | Standard 标准 |
-| 谁出的 | ILO 国际劳工组织 | ISO 国际标准化组织 |
-| 约束力 | 不具约束力，不取代国家法律 | 自愿采用，非法定义务 |
-| 能否认证 | **不能** | **能**（外部认证机构） |
-| 结构 | 5 要素：Policy / Organising / Planning & implementation / Evaluation / Action for improvement，中心是 Audit | 按 PDCA，条款 4–10 |
-| 共同点 | 都遵循 PDCA | 都遵循 PDCA |
-| 教材 | 2.2（p149–168） | 2.3（p169–186） |
-
-- ILO-OSH 2001: The ILO developed its guidelines … These guidelines are not binding … They provide practical recommendations.（教材 p147）
-- ISO45001:2018: The international standard for H&S management systems … You can become certified to this standard.（教材 p147）
+- You should not look at management systems as a standalone system. Adopting a PDCA approach is simply good management.（p146）
 
 # 2.2 ILO-OSH 2001（教材 p149–168）
+
+## ⭐⭐⭐ Corrective actions 纠正措施，⭐⭐ Preventive actions 预防措施
+
+### ⭐⭐⭐ Corrective actions /kəˈrektɪv ˈækʃənz/ 纠正措施
+
+> 考试里怎么用：针对检查、审核或事故调查发现的问题，采取措施消除问题或其原因，避免问题再次发生。情景题中应把措施对应到具体发现，并说明由谁负责、何时完成，以及如何确认措施有效。
+
+> English: Corrective actions should address the causes of identified problems and help prevent them from happening again.
+
+> ⚠️ 答题提醒：纠正措施要针对查明的问题或原因；只写“采取措施”太笼统。应结合场景说明改什么、谁负责，以及如何跟进。
+
+- **Studybook 原句**：Audit results must be reported to those responsible for corrective action and discussed with worker representatives to ensure transparency and shared ownership.（教材 p164）
+
+### ⭐⭐ Preventive actions /prɪˈventɪv ˈækʃənz/ 预防措施
+
+> 考试里怎么用：问题**还没发生**时，针对潜在问题提前采取措施。来源可以是主动监测、风险评估、员工建议、其他部门的事故教训。场景里一个部门出了事、其他部门有同样的风险却没动 → 建议采取预防措施，把教训推广到其他部门。
+>
+> English: Preventive actions should be taken to deal with potential problems before they occur, for example by sharing lessons from incidents across all departments.
+
+> 常见搭配：
+> - prevent potential problems 防止潜在问题
+> - share lessons learned across departments and sites 在各部门、各场所分享教训
+
+- Planning and implementing preventive actions, i.e. measures to prevent potential problems before they occur.（教材 p167）
+
+### 怎么区分：Corrective / Preventive
+
+| | Corrective action 纠正措施 | Preventive action 预防措施 |
+|---|---|---|
+| 针对 | **已经发生**的问题、不符合项 | **可能发生**的问题 |
+| 目的 | 消除原因，防止**再次**发生 | 防止**第一次**发生 |
+| 来源 | 事故调查、审核发现、检查发现 | 风险评估、主动监测、员工建议、别处的教训 |
+| 例子 | 叉车撞人后，设置人车分离通道 | 新设备投用前先做风险评估 |
+| 共同点 | 都要找根本原因、按控制层级排优先、指定负责人和期限、检查有效性、记录 | 同左 |
+| 教材 | 2.2（p163、p166） | 2.2（p166） |
+
+- 易混：corrective = 事后「改」；preventive = 事前「防」。
+- 易混：两者都按 hierarchy of control 排优先：先消除危害，PPE 和程序控制放最后（教材 p167）。
+- Planning and implementing corrective actions, i.e. steps to remove the causes of existing non-conformities or hazards.（教材 p167）
+
+## ⭐⭐⭐ Hierarchy of control [ˈhaɪərɑːki] 控制层级
+
+> 考试里怎么用：选控制措施的优先顺序，从最有效到最弱：**消除 → 从源头控制（工程／组织措施） → 用安全作业制度和行政措施减少 → 最后才是 PPE**。场景里公司一上来就只发 PPE → 指出 PPE 是最后手段，应先考虑消除或工程控制。PPE 要免费提供，并培训正确使用和保养。Element 3 还会细讲。
+>
+> English: Control measures should follow the hierarchy of control, starting with elimination; PPE should only be used as a last resort and provided free of charge with training.
+
+> 常见搭配：
+> - follow the hierarchy of control 遵循控制层级
+> - eliminate the hazard 消除危害
+> - control at source 从源头控制
+> - engineering controls 工程控制
+> - safe systems of work 安全作业制度
+> - administrative controls 行政管理措施
+> - PPE as a last resort PPE 作为最后手段
+> - residual risk 残余风险
+
+- Eliminate the hazard completely. Control at source using engineering or organisational measures. Minimise through safe systems of work and administrative controls. Provide PPE where residual risks remain — at no cost to workers and with training on its correct use and maintenance.（教材 p160）
+
+## ⭐⭐⭐ Audit 审核，⭐⭐⭐ Management review 管理评审
+
+### ⭐⭐⭐ Audit 审核
+
+> 考试里怎么用：对整个体系的**正式、独立**检查，看体系是否到位、是否充分、是否有效。审核方案要规定：频率和范围、审核员的能力和独立性、方法（查文件、访谈、现场观察）、报告和跟进安排。结果要报告给负责整改的人，并与员工代表讨论。ILO-OSH 图的中心就是 Audit。
+>
+> English: An audit provides a formal and independent check on whether the OSH management system is in place, adequate and effective.
+
+> 常见搭配：
+> - carry out / conduct an audit 开展审核
+> - an audit programme 审核方案
+> - auditor competence and independence 审核员的能力和独立性
+> - document review, interviews and workplace observation 查文件、访谈、现场观察
+> - audit findings 审核发现
+
+- Auditing provides a formal and independent check on how well the OSH management system is functioning.（教材 p164）
+
+### ⭐⭐⭐ Management review 管理评审
+
+> 考试里怎么用：PDCA 收尾的**战略**评估，由**最高负责人**按计划的间隔进行。输入：监测、调查、审核结果；事故和健康趋势；法律、技术、组织变化；员工、安全委员会、外部的反馈。输出：目标是否达成、体系是否仍适用、需要哪些整改、下一步优先事项。结果要正式记录，并告知员工和员工代表。
+>
+> English: The most senior accountable person should carry out management reviews at planned intervals to decide whether the OSH strategy is still effective.
+
+> 常见搭配：
+> - conduct a management review 进行管理评审
+> - at planned intervals 按计划的间隔
+> - the most senior accountable person 最高负责人
+> - close the loop 形成闭环
+> - priorities for future planning 下一步规划的优先事项
+
+- The most senior accountable person should conduct reviews at planned intervals.（教材 p165）
+
+> **考试里怎么区分**
+>
+> | 判断点 | Audit 审核 | Management review 管理评审 |
+> |---|---|---|
+> | 谁来做？ | 有能力、能独立评价被审核工作的审核员 | 最高管理层 |
+> | 回答什么问题？ | 对照要求，有什么证据说明体系已落实、运行有效或存在缺口？ | 综合审核、监测和事故趋势等信息，体系是否仍然合适、有效？需要作什么决定？ |
+> | 夜班演练的例子 | 查记录、访谈员工，发现夜班没有按程序参加演练，形成审核发现。 | 根据审核发现和排班情况，决定调整演练安排、提供资源，并跟进效果。 |
+>
+> **两者的联系**　*Audit findings are an input to management review.* 审核发现是管理评审的一项依据。审核员也可以提出改进建议；最高管理层则要决定组织如何改进、由谁负责、需要哪些资源。
+
+> 补充（2.6 董事的职责，p223）：a formal boardroom review 董事会层面的正式评审，就是董事会层面的管理评审：至少每年一次，确认风险管理体系有效运作，并考虑在年报里向相关方公开安全表现。同一段的其他董事职责：确保独立审核、董事会能直接接触审核员；对标同行业；确保险兆得到及时调查。
+>
+> **题型：评价董事或高层是否履行职责**
+> 场景：董事会两年没讨论过安全，只看产量和利润报表。
+> 逻辑：董事会没有正式评审 → 不知道体系是否有效 → 问题得不到高层的资源和关注。
+> *The board has not carried out a formal review of health and safety performance for two years, so it cannot verify that the risk management system is working.*
+>
+> 常见搭配：
+> - a formal boardroom review 董事会层面的正式评审
+> - at least once a year / annually 至少每年一次
+> - publish performance in annual reports 在年报中公开安全表现
+
+- Undertaking an annual formal review: Conducting a formal boardroom review of health and safety performance at least once a year to verify that risk management systems are working, and considering publishing this performance in annual reports to stakeholders.（p223）
+
+## ⭐⭐⭐ Root causes 根本原因
+
+> **考试里怎么用**
+>
+> 假设员工在通道的一摊油上滑倒。调查发现，机器已经漏油数周，员工多次报告，却一直没有人负责安排维修。用这一个场景可以区分三个层次：
+>
+> | 原因层次 | 要回答的问题 | 场景证据 |
+> |---|---|---|
+> | **Immediate cause 直接原因** | 当时是什么直接导致员工滑倒？ | 通道地面有油，员工踩上去滑倒。 |
+> | **Underlying cause 深层原因／间接原因** | 为什么通道上会持续出现油污？ | 机器持续漏油数周，一直未得到维修。 |
+> | **Root cause 根本原因** | 为什么已知故障长期得不到处理？ | 故障报告流程没有明确由谁安排维修，导致员工多次报告后仍无人采取行动。 |
+>
+> **审题提醒**　如果题干只写“员工踩到油污后滑倒”，就有证据指出直接原因；要写“维修职责不清”这一根本原因，还需要报告记录、人员访谈或职责安排等证据。答题时，把具体的管理缺陷和它造成的后果连起来。
+>
+> **场景答题句**　*No one had been assigned responsibility for acting on defect reports. As a result, the leak remained unrepaired despite repeated reports from workers.*
+
+- “Identifying and analysing root causes of any non-conformities or failures — whether related to legal requirements or the organisation’s own safety arrangements.”
+
+> **常见搭配**
+>
+> - **identify the root causes of an incident** 查明事件的根本原因
+> - **address the root causes** 针对根本原因采取行动
+> - **prevent recurrence** 防止同类事件再次发生
 
 ## In the realm of 在……领域（读懂即可），⭐⭐ Compatible with, or integrated into 与……兼容，或融入……
 
@@ -2153,44 +2125,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - **Studybook 原句**：Defined performance criteria to measure progress and verify achievement.（教材 p159）
 
-## ⭐ Practical targets 实际目标；具体可行的目标
-
-> 考试里怎么用：这里的 **practical targets** 指把方针承诺转化为组织可以落实的具体目标。目标应结合组织的活动，具体、可实现，并能推动持续改进。Studybook 用它来解释 **OSH objectives**。
-
-> English: OSH objectives translate the policy commitments into practical targets.
-
-> 常见搭配：
-> - **set practical targets** 制定实际目标
-> - **translate commitments into targets** 将承诺转化为目标
-> - **measurable targets** 可衡量的目标
-
-> ⚠️ 答题提醒：这里的 *practical* 不是“实践课”的意思，而是“实际可行、能落实”。可以把它和 **OSH objectives** 一起理解：objective 是目标，practical targets 强调这些目标应具体而可执行。
-
-- **Studybook 原句**：OSH objectives translate the policy commitments into practical targets.（教材 p159）
-
-## ⭐ Natural disaster 自然灾害
-
-> 考试里怎么用：在应急准备（**emergency preparedness**）中，组织应考虑可能发生、并影响工作场所的紧急情况，例如火灾、化学品泄漏、爆炸或自然灾害。答题时可联系场景说明相应的预防、沟通、急救、消防、疏散、培训和演练安排。
-
-> English: Organisations must plan for foreseeable emergencies such as fire, chemical release, explosion, or natural disaster.
-
--  **Studybook 原句**：Organisations must plan for foreseeable emergencies such as fire, chemical release, explosion, or natural disaster.（教材 p160）
-
-## ⭐ Drill / Practical drills 演练
-
-> 考试里怎么用：应急准备要有定期培训和实操演练（ILO-OSH，p160）。场景里从没做过消防演练 → 建议定期演练。注意看上下文：electric drill 是电钻（手传振动的来源），drill a hole 是钻孔。
-> *The organisation should carry out regular fire drills so that workers know the evacuation routes and assembly points.*
-
-- Regular training and practical drills for all staff.（p160）
-
-## ⭐ Abrasive wheel cutting /əˈbreɪsɪv/ 使用砂轮切割
-
-> 考试里怎么用：指用砂轮片切割材料。切割时可能产生火花和高温，因此在易燃物附近作业前，应告知客户，并按现场要求申请 **hot work permit（动火作业许可证）**，同时采取适当防火措施。
-
-> ⚠️ 答题提醒：Studybook 用这个例子说明承包商应在开工前沟通作业危害、协调控制措施。若题目有易燃物、火花或高温作业线索，可考虑动火许可和防火控制。
-
-- **Studybook 原句**：Non-Compliance: Beginning abrasive wheel cutting near a flammable storage area without informing the client or requesting a hot work permit.（新版教材 p117）
-
 ## ⭐⭐ Qualitative indicators 定性指标，⭐⭐ Quantitative indicators 定量指标
 
 > 考试里怎么用：组织衡量健康与安全绩效时，应同时使用**定性指标**和**定量指标**。定性指标帮助了解人们的看法、经验或管理质量；定量指标用数字表示情况。两类指标结合起来，能更全面地判断管理安排是否有效。
@@ -2233,73 +2167,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - 易混：考试要求**两种都用**（use both），只用一种不全面。
 
-## ⭐ Ergonomic /ˌɜːɡəˈnɒmɪk/ conditions 人体工学条件；工效学状况
-
-> 考试里怎么用：指工作环境和工作安排是否适合人的身体特点与能力，例如工作站布局、座椅和显示器设置、操作姿势、重复动作和搬运方式。进行主动监控时，组织可检查这些条件，及早发现可能导致肌肉骨骼不适或损伤的问题。
-> **审题提醒**　题目问 **monitoring** 时，写怎样观察和检查；问 **control measures** 时，再写怎样调整台面高度、把常用物料移到容易够到的位置。
-> ⚠️ 答题提醒：这里的 **ergonomic** 不是只指“椅子舒不舒服”，还涉及工作任务、工具、工作站和人的适配。答题时结合场景指出具体问题，再说明如何调整或控制。
-
-- English: Active monitoring should include monitoring of environmental and ergonomic conditions.
-
-- **Studybook 原句**：Monitoring of environmental and ergonomic conditions.（教材 p163）
-
-## ⭐⭐⭐ Corrective actions 纠正措施，⭐⭐ Preventive actions 预防措施
-
-### ⭐⭐⭐ Corrective actions /kəˈrektɪv ˈækʃənz/ 纠正措施
-
-> 考试里怎么用：针对检查、审核或事故调查发现的问题，采取措施消除问题或其原因，避免问题再次发生。情景题中应把措施对应到具体发现，并说明由谁负责、何时完成，以及如何确认措施有效。
-
-> English: Corrective actions should address the causes of identified problems and help prevent them from happening again.
-
-> ⚠️ 答题提醒：纠正措施要针对查明的问题或原因；只写“采取措施”太笼统。应结合场景说明改什么、谁负责，以及如何跟进。
-
-- **Studybook 原句**：Audit results must be reported to those responsible for corrective action and discussed with worker representatives to ensure transparency and shared ownership.（教材 p164）
-
-### ⭐⭐ Preventive actions /prɪˈventɪv ˈækʃənz/ 预防措施
-
-> 考试里怎么用：问题**还没发生**时，针对潜在问题提前采取措施。来源可以是主动监测、风险评估、员工建议、其他部门的事故教训。场景里一个部门出了事、其他部门有同样的风险却没动 → 建议采取预防措施，把教训推广到其他部门。
->
-> English: Preventive actions should be taken to deal with potential problems before they occur, for example by sharing lessons from incidents across all departments.
-
-> 常见搭配：
-> - prevent potential problems 防止潜在问题
-> - share lessons learned across departments and sites 在各部门、各场所分享教训
-
-- Planning and implementing preventive actions, i.e. measures to prevent potential problems before they occur.（教材 p167）
-
-### 怎么区分：Corrective / Preventive
-
-| | Corrective action 纠正措施 | Preventive action 预防措施 |
-|---|---|---|
-| 针对 | **已经发生**的问题、不符合项 | **可能发生**的问题 |
-| 目的 | 消除原因，防止**再次**发生 | 防止**第一次**发生 |
-| 来源 | 事故调查、审核发现、检查发现 | 风险评估、主动监测、员工建议、别处的教训 |
-| 例子 | 叉车撞人后，设置人车分离通道 | 新设备投用前先做风险评估 |
-| 共同点 | 都要找根本原因、按控制层级排优先、指定负责人和期限、检查有效性、记录 | 同左 |
-| 教材 | 2.2（p163、p166） | 2.2（p166） |
-
-- 易混：corrective = 事后「改」；preventive = 事前「防」。
-- 易混：两者都按 hierarchy of control 排优先：先消除危害，PPE 和程序控制放最后（教材 p167）。
-- Planning and implementing corrective actions, i.e. steps to remove the causes of existing non-conformities or hazards.（教材 p167）
-
-## ⭐⭐⭐ Hierarchy of control [ˈhaɪərɑːki] 控制层级
-
-> 考试里怎么用：选控制措施的优先顺序，从最有效到最弱：**消除 → 从源头控制（工程／组织措施） → 用安全作业制度和行政措施减少 → 最后才是 PPE**。场景里公司一上来就只发 PPE → 指出 PPE 是最后手段，应先考虑消除或工程控制。PPE 要免费提供，并培训正确使用和保养。Element 3 还会细讲。
->
-> English: Control measures should follow the hierarchy of control, starting with elimination; PPE should only be used as a last resort and provided free of charge with training.
-
-> 常见搭配：
-> - follow the hierarchy of control 遵循控制层级
-> - eliminate the hazard 消除危害
-> - control at source 从源头控制
-> - engineering controls 工程控制
-> - safe systems of work 安全作业制度
-> - administrative controls 行政管理措施
-> - PPE as a last resort PPE 作为最后手段
-> - residual risk 残余风险
-
-- Eliminate the hazard completely. Control at source using engineering or organisational measures. Minimise through safe systems of work and administrative controls. Provide PPE where residual risks remain — at no cost to workers and with training on its correct use and maintenance.（教材 p160）
-
 ## ⭐⭐ Management of change 变更管理
 
 > 考试里怎么用：引入新设备、新材料、新流程或人员变动时，要在**实施前**评估对安全的影响；与员工和安全委员会协商做风险评估；所有受影响的人都要被告知并接受培训。场景里公司换了新机器或改了班次，却没评估、没培训 → 指出缺少变更管理。
@@ -2313,87 +2180,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - inform and train those affected 告知并培训受影响的人
 
 - When changes occur — such as new equipment, materials, processes, or staffing — their impact on health and safety must be assessed before implementation.（教材 p160）
-
-## ⭐⭐⭐ Audit 审核，⭐⭐⭐ Management review 管理评审
-
-### ⭐⭐⭐ Audit 审核
-
-> 考试里怎么用：对整个体系的**正式、独立**检查，看体系是否到位、是否充分、是否有效。审核方案要规定：频率和范围、审核员的能力和独立性、方法（查文件、访谈、现场观察）、报告和跟进安排。结果要报告给负责整改的人，并与员工代表讨论。ILO-OSH 图的中心就是 Audit。
->
-> English: An audit provides a formal and independent check on whether the OSH management system is in place, adequate and effective.
-
-> 常见搭配：
-> - carry out / conduct an audit 开展审核
-> - an audit programme 审核方案
-> - auditor competence and independence 审核员的能力和独立性
-> - document review, interviews and workplace observation 查文件、访谈、现场观察
-> - audit findings 审核发现
-
-- Auditing provides a formal and independent check on how well the OSH management system is functioning.（教材 p164）
-
-### ⭐⭐⭐ Management review 管理评审
-
-> 考试里怎么用：PDCA 收尾的**战略**评估，由**最高负责人**按计划的间隔进行。输入：监测、调查、审核结果；事故和健康趋势；法律、技术、组织变化；员工、安全委员会、外部的反馈。输出：目标是否达成、体系是否仍适用、需要哪些整改、下一步优先事项。结果要正式记录，并告知员工和员工代表。
->
-> English: The most senior accountable person should carry out management reviews at planned intervals to decide whether the OSH strategy is still effective.
-
-> 常见搭配：
-> - conduct a management review 进行管理评审
-> - at planned intervals 按计划的间隔
-> - the most senior accountable person 最高负责人
-> - close the loop 形成闭环
-> - priorities for future planning 下一步规划的优先事项
-
-- The most senior accountable person should conduct reviews at planned intervals.（教材 p165）
-
-> **考试里怎么区分**
->
-> | 判断点 | Audit 审核 | Management review 管理评审 |
-> |---|---|---|
-> | 谁来做？ | 有能力、能独立评价被审核工作的审核员 | 最高管理层 |
-> | 回答什么问题？ | 对照要求，有什么证据说明体系已落实、运行有效或存在缺口？ | 综合审核、监测和事故趋势等信息，体系是否仍然合适、有效？需要作什么决定？ |
-> | 夜班演练的例子 | 查记录、访谈员工，发现夜班没有按程序参加演练，形成审核发现。 | 根据审核发现和排班情况，决定调整演练安排、提供资源，并跟进效果。 |
->
-> **两者的联系**　*Audit findings are an input to management review.* 审核发现是管理评审的一项依据。审核员也可以提出改进建议；最高管理层则要决定组织如何改进、由谁负责、需要哪些资源。
-
-> 补充（2.6 董事的职责，p223）：a formal boardroom review 董事会层面的正式评审，就是董事会层面的管理评审：至少每年一次，确认风险管理体系有效运作，并考虑在年报里向相关方公开安全表现。同一段的其他董事职责：确保独立审核、董事会能直接接触审核员；对标同行业；确保险兆得到及时调查。
->
-> **题型：评价董事或高层是否履行职责**
-> 场景：董事会两年没讨论过安全，只看产量和利润报表。
-> 逻辑：董事会没有正式评审 → 不知道体系是否有效 → 问题得不到高层的资源和关注。
-> *The board has not carried out a formal review of health and safety performance for two years, so it cannot verify that the risk management system is working.*
->
-> 常见搭配：
-> - a formal boardroom review 董事会层面的正式评审
-> - at least once a year / annually 至少每年一次
-> - publish performance in annual reports 在年报中公开安全表现
-
-- Undertaking an annual formal review: Conducting a formal boardroom review of health and safety performance at least once a year to verify that risk management systems are working, and considering publishing this performance in annual reports to stakeholders.（p223）
-
-## ⭐ Complementary [ˌkɒmplɪˈmentəri] 互补的；相辅相成的
-
-> **考试里怎么用** ：当题目要求解释两种管理活动怎样共同发挥作用时，可以用 **complementary**，然后写清楚各自贡献了什么。例如，审核发现夜班员工漏掉了消防演练，最高管理层在管理评审时据此决定调整排班并安排演练资源。
->
-> **场景答题句**　*Audits and management reviews play complementary roles. Audits identify gaps in the system, and senior management uses the findings to decide what needs to change.*
-
-## ⭐ Isolation training [ˌaɪsəˈleɪʃən ˈtreɪnɪŋ] 能源隔离培训
-
-> **考试里怎么用**
->
-> - 题干说「维修人员只按了停止按钮就开始清理传送带」→ 能直接指出的是**设备未被安全隔离**。按停后机器虽然不动，仍可能被他人重新启动。
-> - 题干进一步说「维修人员不知道隔离开关在哪里，也没人教过他怎样使用」→ 有证据写 **training in safe isolation**。说明谁需要培训、要掌握什么操作，以及这能防止谁受伤。
-
-> **易混词｜同一个维修场景，题目问什么就答什么**
->
-> | 易混词 | 考试里怎么区分 |
-> |---|---|
-> | **Stopping 停机 / Isolation 能源隔离** | **Stopping** 使机器停止运转。**Isolation** 将设备与危险能源隔开。看到 *pressed the stop button*，只能确认工人按了停机按钮。 |
-> | **Training 培训 / Competence 胜任能力** | 培训记录说明员工接受过培训。若题目问雇主如何确认员工能安全作业，可以写：让员工在监督下演示如何隔离这台设备，并验证隔离有效。 |
-> | **Safe system of work 安全作业制度 / Permit to work 作业许可证** | **SSoW** 说明这项工作怎样安全完成，包括谁负责隔离、怎样核实、何时可以复机。**PTW** 用于正式授权指定人员在规定条件和时限内开展特定高风险作业。许可证上签了字，仍需现场核实隔离措施已经落实。 |
-
-> **笔记关联**
->
-> - ⭐⭐ Lockout/Tagout (LOTO) 上锁挂牌（1.10）：题目问「维修人员需要学会什么」时写 **training in safe isolation**；问「隔离后怎样防止他人重新接通能源」时，写 **lock off the isolator and attach a warning tag**。
 
 ## ⭐⭐ Preparedness [prɪˈpeərɪdnəs] 准备就绪的状态；应急准备
 
@@ -2424,6 +2210,79 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - **assess emergency preparedness** 评估应急准备情况
 > - **test emergency arrangements through drills** 通过演练检验应急安排
 
+## ⭐ Practical targets 实际目标；具体可行的目标
+
+> 考试里怎么用：这里的 **practical targets** 指把方针承诺转化为组织可以落实的具体目标。目标应结合组织的活动，具体、可实现，并能推动持续改进。Studybook 用它来解释 **OSH objectives**。
+
+> English: OSH objectives translate the policy commitments into practical targets.
+
+> 常见搭配：
+> - **set practical targets** 制定实际目标
+> - **translate commitments into targets** 将承诺转化为目标
+> - **measurable targets** 可衡量的目标
+
+> ⚠️ 答题提醒：这里的 *practical* 不是“实践课”的意思，而是“实际可行、能落实”。可以把它和 **OSH objectives** 一起理解：objective 是目标，practical targets 强调这些目标应具体而可执行。
+
+- **Studybook 原句**：OSH objectives translate the policy commitments into practical targets.（教材 p159）
+
+## ⭐ Natural disaster 自然灾害
+
+> 考试里怎么用：在应急准备（**emergency preparedness**）中，组织应考虑可能发生、并影响工作场所的紧急情况，例如火灾、化学品泄漏、爆炸或自然灾害。答题时可联系场景说明相应的预防、沟通、急救、消防、疏散、培训和演练安排。
+
+> English: Organisations must plan for foreseeable emergencies such as fire, chemical release, explosion, or natural disaster.
+
+-  **Studybook 原句**：Organisations must plan for foreseeable emergencies such as fire, chemical release, explosion, or natural disaster.（教材 p160）
+
+## ⭐ Drill / Practical drills 演练
+
+> 考试里怎么用：应急准备要有定期培训和实操演练（ILO-OSH，p160）。场景里从没做过消防演练 → 建议定期演练。注意看上下文：electric drill 是电钻（手传振动的来源），drill a hole 是钻孔。
+> *The organisation should carry out regular fire drills so that workers know the evacuation routes and assembly points.*
+
+- Regular training and practical drills for all staff.（p160）
+
+## ⭐ Abrasive wheel cutting /əˈbreɪsɪv/ 使用砂轮切割
+
+> 考试里怎么用：指用砂轮片切割材料。切割时可能产生火花和高温，因此在易燃物附近作业前，应告知客户，并按现场要求申请 **hot work permit（动火作业许可证）**，同时采取适当防火措施。
+
+> ⚠️ 答题提醒：Studybook 用这个例子说明承包商应在开工前沟通作业危害、协调控制措施。若题目有易燃物、火花或高温作业线索，可考虑动火许可和防火控制。
+
+- **Studybook 原句**：Non-Compliance: Beginning abrasive wheel cutting near a flammable storage area without informing the client or requesting a hot work permit.（新版教材 p117）
+
+## ⭐ Ergonomic /ˌɜːɡəˈnɒmɪk/ conditions 人体工学条件；工效学状况
+
+> 考试里怎么用：指工作环境和工作安排是否适合人的身体特点与能力，例如工作站布局、座椅和显示器设置、操作姿势、重复动作和搬运方式。进行主动监控时，组织可检查这些条件，及早发现可能导致肌肉骨骼不适或损伤的问题。
+> **审题提醒**　题目问 **monitoring** 时，写怎样观察和检查；问 **control measures** 时，再写怎样调整台面高度、把常用物料移到容易够到的位置。
+> ⚠️ 答题提醒：这里的 **ergonomic** 不是只指“椅子舒不舒服”，还涉及工作任务、工具、工作站和人的适配。答题时结合场景指出具体问题，再说明如何调整或控制。
+
+- English: Active monitoring should include monitoring of environmental and ergonomic conditions.
+
+- **Studybook 原句**：Monitoring of environmental and ergonomic conditions.（教材 p163）
+
+## ⭐ Complementary [ˌkɒmplɪˈmentəri] 互补的；相辅相成的
+
+> **考试里怎么用** ：当题目要求解释两种管理活动怎样共同发挥作用时，可以用 **complementary**，然后写清楚各自贡献了什么。例如，审核发现夜班员工漏掉了消防演练，最高管理层在管理评审时据此决定调整排班并安排演练资源。
+>
+> **场景答题句**　*Audits and management reviews play complementary roles. Audits identify gaps in the system, and senior management uses the findings to decide what needs to change.*
+
+## ⭐ Isolation training [ˌaɪsəˈleɪʃən ˈtreɪnɪŋ] 能源隔离培训
+
+> **考试里怎么用**
+>
+> - 题干说「维修人员只按了停止按钮就开始清理传送带」→ 能直接指出的是**设备未被安全隔离**。按停后机器虽然不动，仍可能被他人重新启动。
+> - 题干进一步说「维修人员不知道隔离开关在哪里，也没人教过他怎样使用」→ 有证据写 **training in safe isolation**。说明谁需要培训、要掌握什么操作，以及这能防止谁受伤。
+
+> **易混词｜同一个维修场景，题目问什么就答什么**
+>
+> | 易混词 | 考试里怎么区分 |
+> |---|---|
+> | **Stopping 停机 / Isolation 能源隔离** | **Stopping** 使机器停止运转。**Isolation** 将设备与危险能源隔开。看到 *pressed the stop button*，只能确认工人按了停机按钮。 |
+> | **Training 培训 / Competence 胜任能力** | 培训记录说明员工接受过培训。若题目问雇主如何确认员工能安全作业，可以写：让员工在监督下演示如何隔离这台设备，并验证隔离有效。 |
+> | **Safe system of work 安全作业制度 / Permit to work 作业许可证** | **SSoW** 说明这项工作怎样安全完成，包括谁负责隔离、怎样核实、何时可以复机。**PTW** 用于正式授权指定人员在规定条件和时限内开展特定高风险作业。许可证上签了字，仍需现场核实隔离措施已经落实。 |
+
+> **笔记关联**
+>
+> - ⭐⭐ Lockout/Tagout (LOTO) 上锁挂牌（1.10）：题目问「维修人员需要学会什么」时写 **training in safe isolation**；问「隔离后怎样防止他人重新接通能源」时，写 **lock off the isolator and attach a warning tag**。
+
 ## ⭐ Practical drills [ˈpræktɪkəl drɪlz] 实操演练
 
 > **考试里怎么用**
@@ -2441,38 +2300,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 >
 > - ⭐⭐ Preparedness 应急准备（2.2）：*Practical drills help test emergency preparedness.*
 > - ⭐⭐ Fire escape routes 疏散通道（1.6）：疏散演练能暴露员工不熟悉逃生路线、出口受阻等问题。
-
-## ⭐⭐⭐ Root causes 根本原因
-
-> **考试里怎么用**
->
-> 假设员工在通道的一摊油上滑倒。调查发现，机器已经漏油数周，员工多次报告，却一直没有人负责安排维修。用这一个场景可以区分三个层次：
->
-> | 原因层次 | 要回答的问题 | 场景证据 |
-> |---|---|---|
-> | **Immediate cause 直接原因** | 当时是什么直接导致员工滑倒？ | 通道地面有油，员工踩上去滑倒。 |
-> | **Underlying cause 深层原因／间接原因** | 为什么通道上会持续出现油污？ | 机器持续漏油数周，一直未得到维修。 |
-> | **Root cause 根本原因** | 为什么已知故障长期得不到处理？ | 故障报告流程没有明确由谁安排维修，导致员工多次报告后仍无人采取行动。 |
->
-> **审题提醒**　如果题干只写“员工踩到油污后滑倒”，就有证据指出直接原因；要写“维修职责不清”这一根本原因，还需要报告记录、人员访谈或职责安排等证据。答题时，把具体的管理缺陷和它造成的后果连起来。
->
-> **场景答题句**　*No one had been assigned responsibility for acting on defect reports. As a result, the leak remained unrepaired despite repeated reports from workers.*
-
-- “Identifying and analysing root causes of any non-conformities or failures — whether related to legal requirements or the organisation’s own safety arrangements.”
-
-> **常见搭配**
->
-> - **identify the root causes of an incident** 查明事件的根本原因
-> - **address the root causes** 针对根本原因采取行动
-> - **prevent recurrence** 防止同类事件再次发生
-
-### 读懂即可（不用于答题表达）
-
-| 词 | 意思 | 考试里怎么理解 | 页码 |
-|---|---|---|---|
-| Cash-strapped | 资金紧张的 | 缺钱不能免责；Hull 案例为省 $6 不买防滑靴，罚款 $234,000 | p153 |
-| A groin injury | 腹股沟受伤 | Hull 案例：同类事故反复发生却没有采取预防措施 | p154 |
-| In essence | 本质上、简而言之 | 答题写 in short | p162 |
 
 # 2.3 ISO45001 - An International H&S Management System Standard（教材 p169–186）
 
@@ -2547,87 +2374,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 # 2.4 Benefits/Limitations of Certified/Informal H&S Management Systems（教材 p187–194）
 
-## ⭐⭐ An accredited auditor [əˈkredɪtɪd] 经认可的审核员、认证审核机构
-
-> 考试里怎么用：一般不单独考，而是当作「理由」，解释为什么认证体系有用、非正式体系有缺陷。accredited auditor = 独立、有资质的外部审核员。注意：审核员被 accredited，企业被 certified；内部审核不能发证。
->
-> **题型 1：说服管理层申请 ISO 45001 认证（p190 例题）**
-> 场景：公司想投标大客户的项目，客户要求供应商有安全管理认证。
-> 逻辑：有资质的第三方审核过 → 客户信得过 → 能投标、拿项目。
-> *Certification means the system is checked by an accredited auditor, an independent third party. This gives the client confidence that the company manages safety properly, which helps it win the tender.*
->
-> **题型 2：评价非正式体系的局限**
-> 场景：小公司靠老板的经验管安全，从来没有外部人员检查过。
-> 逻辑：没有外部审核员 → 问题没人发现（p194 lack of independent oversight）。
-> *The system has never been checked by an independent auditor, so weaknesses may go unnoticed.*
->
-> **题型 3：认证体系的局限**
-> 场景：公司有 ISO 45001 证书，但现场照样有人拆防护罩。
-> 逻辑：审核员发了证 ≠ 现场真的安全（p191 tick-box mentality、false sense of security）。
-> *Although an accredited auditor certified the system, certification does not guarantee that risks are controlled in practice. The company may focus on passing the audit rather than real improvement.*
->
-> 一句话：写好处时，它带来外部认可和信任；写局限时，没有它就没人独立检查，有它也只是纸面合格，不等于现场安全。
-
-> 常见搭配：
-> - accredited auditor / certification body 经认可的审核员／认证机构
-> - external / third-party audit 外部审核／第三方审核
-> - internal audit 内部审核（ISO 45001 条款 9.2，组织自己做，不能发证）
-> - gain / achieve / maintain certification 获得／取得／保持认证
-> - be re-audited annually 每年重新审核（p191）
-
-- To get a system certified, an organisation must work with an accredited auditor.（p188）
-- …which follow a structured, standardised framework and are verified by accredited auditors.（p187）
-
-## ⭐ Hurdles [ˈhɜːdlz] 障碍、难关
-
-> 考试里怎么用：出现在「说服管理层」的语境里：先承认有困难，再说好处更大。考官喜欢看到你权衡两面，而不是只说好话。
->
-> **题型 1：说服管理层申请 ISO 45001 认证**
-> 场景：总经理担心认证太贵、太费时间。
-> 逻辑：承认困难（成本、时间）→ 但好处更大（投标、降低成本）→ 管理层更容易接受。
-> *Although gaining certification involves initial hurdles such as cost and management time, these are outweighed by the long-term benefits, such as winning tenders and reducing accident costs.*
->
-> **题型 2：评价认证体系的局限**
-> hurdles 本身就是局限的一部分，可以和 p191 的成本、时间、官僚作风连起来写。
-> *The initial hurdles of cost, time and paperwork may be too high for a small, low-risk business.*
-
-> 常见搭配：
-> - initial hurdles 起步时的困难
-> - outweigh 大于、超过（the benefits outweigh the costs）
-
-- The process of gaining certification takes time, effort, and financial investment. Introducing and adapting to this new system can be a challenge for many businesses. However, the benefits of implementing a formal system far outweigh the initial hurdles.（p188）
-
-## ⭐⭐ It embeds compliance checks 把合规检查嵌入（日常工作）
-
-> 考试里怎么用：注意断句是 embeds compliance checks（把合规检查固定为体系里的环节），不是偶尔查一次。用于说明认证体系能让安全作业制度在一线真正得到执行。compliance checks 属于 PDCA 的 Check，执行安全作业制度属于 Do。
->
-> **题型 1：说服管理层申请认证**
-> 场景：工人常为了赶产量拆防护罩，主管睁一只眼闭一只眼。
-> 逻辑：体系里有固定的检查 → 现场真的按制度做 → 减少走捷径。
-> *A certified system embeds compliance checks, so supervisors would routinely confirm that machine guards are in place and workers would be less likely to take unsafe shortcuts.*
->
-> **题型 2：按 PDCA 评价体系**
-> 2.3 的 Northwood 案例（p184–185）正好相反：操作工拆防护罩、主管默许、月检取消，就是没有嵌入合规检查的后果。
->
-> **题型 3：认证体系的局限**
-> 检查流于形式（tick-box，p191）。
-> *Compliance checks may become a tick-box exercise if supervisors sign forms without looking at how the work is actually done.*
-
-> 常见搭配：
-> - embed something into the system / culture 把……融入体系／文化
-> - compliance checks / compliance monitoring 合规检查／合规监测
-> - on the shop floor 在一线现场
-> - take shortcuts / cut corners 走捷径、偷工减料
-> - enforce safe working 确保安全作业得到执行
-
-> 笔记关联：
-> - ⭐⭐ Cutting corners 走捷径（1.9）：和原句的 unsafe shortcuts 同义
-> - ⭐⭐⭐ Monitoring / Supervision / Inspection / Audit（1.6）：compliance checks 在现场的具体做法
-> - Compliance in practice 合规做法（1.4）
-> - ⭐⭐ Practise what they preach 以身作则（1.7）：也用到 shop floor
-
-- Enforces Safe Working: It embeds compliance checks to ensure that Safe Systems of Work are actually followed on the shop floor, preventing unsafe shortcuts.（p189）
-
 ## ⭐⭐⭐ Tick-box mentality 打勾心态、走过场
 
 > 考试里怎么用：只求表格打满勾、审核过关，不关心现场是否真的安全。是「评价有效性」类题目的关键词：表格合格 ≠ 现场合格。教材在每个 Element 都出现：p21（1.1 道德缺失）、p137（1.10 RAMS 只收不看）、p191（2.4 认证体系的局限）、p708、p719（Element 4 检查表习惯性打勾）。
@@ -2663,6 +2409,68 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 - Tick-box mentality: Organisations may focus on "passing the audit" rather than achieving genuine improvements in health and safety. Organisations may even seek to manipulate the audit scores by having pre-audit cleans and updates to documentation.（p191）
 - The client treated the collection of Risk Assessments and Method Statements as a purely administrative tick-box exercise.（p137）
 - A list of tick boxes can lead to people ticking them off habitually without properly checking.（p719）
+
+## ⭐⭐ An accredited auditor [əˈkredɪtɪd] 经认可的审核员、认证审核机构
+
+> 考试里怎么用：一般不单独考，而是当作「理由」，解释为什么认证体系有用、非正式体系有缺陷。accredited auditor = 独立、有资质的外部审核员。注意：审核员被 accredited，企业被 certified；内部审核不能发证。
+>
+> **题型 1：说服管理层申请 ISO 45001 认证（p190 例题）**
+> 场景：公司想投标大客户的项目，客户要求供应商有安全管理认证。
+> 逻辑：有资质的第三方审核过 → 客户信得过 → 能投标、拿项目。
+> *Certification means the system is checked by an accredited auditor, an independent third party. This gives the client confidence that the company manages safety properly, which helps it win the tender.*
+>
+> **题型 2：评价非正式体系的局限**
+> 场景：小公司靠老板的经验管安全，从来没有外部人员检查过。
+> 逻辑：没有外部审核员 → 问题没人发现（p194 lack of independent oversight）。
+> *The system has never been checked by an independent auditor, so weaknesses may go unnoticed.*
+>
+> **题型 3：认证体系的局限**
+> 场景：公司有 ISO 45001 证书，但现场照样有人拆防护罩。
+> 逻辑：审核员发了证 ≠ 现场真的安全（p191 tick-box mentality、false sense of security）。
+> *Although an accredited auditor certified the system, certification does not guarantee that risks are controlled in practice. The company may focus on passing the audit rather than real improvement.*
+>
+> 一句话：写好处时，它带来外部认可和信任；写局限时，没有它就没人独立检查，有它也只是纸面合格，不等于现场安全。
+
+> 常见搭配：
+> - accredited auditor / certification body 经认可的审核员／认证机构
+> - external / third-party audit 外部审核／第三方审核
+> - internal audit 内部审核（ISO 45001 条款 9.2，组织自己做，不能发证）
+> - gain / achieve / maintain certification 获得／取得／保持认证
+> - be re-audited annually 每年重新审核（p191）
+
+- To get a system certified, an organisation must work with an accredited auditor.（p188）
+- …which follow a structured, standardised framework and are verified by accredited auditors.（p187）
+
+## ⭐⭐ It embeds compliance checks 把合规检查嵌入（日常工作）
+
+> 考试里怎么用：注意断句是 embeds compliance checks（把合规检查固定为体系里的环节），不是偶尔查一次。用于说明认证体系能让安全作业制度在一线真正得到执行。compliance checks 属于 PDCA 的 Check，执行安全作业制度属于 Do。
+>
+> **题型 1：说服管理层申请认证**
+> 场景：工人常为了赶产量拆防护罩，主管睁一只眼闭一只眼。
+> 逻辑：体系里有固定的检查 → 现场真的按制度做 → 减少走捷径。
+> *A certified system embeds compliance checks, so supervisors would routinely confirm that machine guards are in place and workers would be less likely to take unsafe shortcuts.*
+>
+> **题型 2：按 PDCA 评价体系**
+> 2.3 的 Northwood 案例（p184–185）正好相反：操作工拆防护罩、主管默许、月检取消，就是没有嵌入合规检查的后果。
+>
+> **题型 3：认证体系的局限**
+> 检查流于形式（tick-box，p191）。
+> *Compliance checks may become a tick-box exercise if supervisors sign forms without looking at how the work is actually done.*
+
+> 常见搭配：
+> - embed something into the system / culture 把……融入体系／文化
+> - compliance checks / compliance monitoring 合规检查／合规监测
+> - on the shop floor 在一线现场
+> - take shortcuts / cut corners 走捷径、偷工减料
+> - enforce safe working 确保安全作业得到执行
+
+> 笔记关联：
+> - ⭐⭐ Cutting corners 走捷径（1.9）：和原句的 unsafe shortcuts 同义
+> - ⭐⭐⭐ Monitoring / Supervision / Inspection / Audit（1.6）：compliance checks 在现场的具体做法
+> - Compliance in practice 合规做法（1.4）
+> - ⭐⭐ Practise what they preach 以身作则（1.7）：也用到 shop floor
+
+- Enforces Safe Working: It embeds compliance checks to ensure that Safe Systems of Work are actually followed on the shop floor, preventing unsafe shortcuts.（p189）
 
 ## ⭐⭐ False sense of security 虚假的安全感
 
@@ -2735,92 +2543,26 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - Lack of independent oversight: Without external audits or certification, weaknesses may go unnoticed and the system may not be objectively tested.（p194）
 
+## ⭐ Hurdles [ˈhɜːdlz] 障碍、难关
+
+> 考试里怎么用：出现在「说服管理层」的语境里：先承认有困难，再说好处更大。考官喜欢看到你权衡两面，而不是只说好话。
+>
+> **题型 1：说服管理层申请 ISO 45001 认证**
+> 场景：总经理担心认证太贵、太费时间。
+> 逻辑：承认困难（成本、时间）→ 但好处更大（投标、降低成本）→ 管理层更容易接受。
+> *Although gaining certification involves initial hurdles such as cost and management time, these are outweighed by the long-term benefits, such as winning tenders and reducing accident costs.*
+>
+> **题型 2：评价认证体系的局限**
+> hurdles 本身就是局限的一部分，可以和 p191 的成本、时间、官僚作风连起来写。
+> *The initial hurdles of cost, time and paperwork may be too high for a small, low-risk business.*
+
+> 常见搭配：
+> - initial hurdles 起步时的困难
+> - outweigh 大于、超过（the benefits outweigh the costs）
+
+- The process of gaining certification takes time, effort, and financial investment. Introducing and adapting to this new system can be a challenge for many businesses. However, the benefits of implementing a formal system far outweigh the initial hurdles.（p188）
+
 # 2.5 The General Statement of Policy（教材 p195–210）
-
-## ⭐⭐ Cascade / Cascaded [kæˈskeɪd] 逐级传达、层层分解
-
-> 考试里怎么用：从高层开始一层一层往下传（信息）或往下分解（目标）。答题时用来指出「高层做了，但没传到一线」的问题。
->
-> **题型 1：方针和目标（2.5）**
-> 场景：董事会定了「减少 30% 事故」的目标，但车间主管根本不知道这个目标。
-> 逻辑：高层定了目标 → 没有分解到部门和个人 → 一线不知道要做什么。
-> *The board's objective of reducing accidents by 30% was not cascaded down to supervisors, so they did not know what was expected of their teams.*
->
-> **题型 2：沟通和职责（2.6，p226）**
-> 场景：新的风险评估结果只发给了经理，承包商和一线员工都没收到。
-> *The risk assessment findings should be cascaded to all workers, including contractors, through toolbox talks and briefings.*
-
-> 常见搭配：
-> - cascade objectives / information down 把目标／信息往下分解、传达
-> - cascaded throughout the organisation 在全组织逐级传达
-
-> 笔记关联：
-> - ⭐⭐ Line manager 直线经理（2.2）：搭配 chain of command，cascade 就是沿着指挥链往下传
-
-- Cascading information: Formulating plans to ensure health and safety policies, risk assessment findings, and safe systems of work are effectively communicated to all workers, including contractors.（p226）
-- Once senior management agrees on the high-level review outputs, these must be broken down and cascaded downwards through the hierarchy of the organisation so that every level has a clear action and development plan.（p782）
-
-## ⭐ Rationed [ˈræʃnd] 限量供应的、定量配给的
-
-> 考试里怎么用：教材 p199 用它举例说明「方针承诺和实际行动之间的差距」：方针说提供充足资源，实际却为了省钱限量发放 PPE、推迟维修。
-> - 看到什么要想到它：场景里有「每人只发一副」「领用要审批」「库存不够」「为节省成本」之类的描述。
-> - 怎么写成得分点：方针承诺 → 场景里 PPE 被限量发放 → 承诺没兑现 → 员工可能戴破损的手套或者不戴。
->
-> **题型 1：评价方针的落实（官方样卷 Task 3 这类）**
-> *The policy commits to providing adequate resources, but PPE is rationed to save money, so workers may use damaged gloves, which shows a clear gap between commitment and action.*
->
-> **题型 2：R164 雇主义务（Element 1）**
-> R164 para 10(e)（p65）要求雇主免费提供必要的防护装备。限量发放导致不够用，就可能违反这一条。
-
-> 常见搭配：
-> - PPE is rationed 防护用品限量发放
-> - maintenance is delayed to save money 为省钱推迟维修
-> - a gap between commitment and action 承诺和行动之间的差距
-
-> 笔记关联：
-> - Cash-strapped 资金紧张的（2.2）：限量供应往往是因为缺钱
-> - ⭐⭐ Benchmark 对标（1.1）：同一段教材，方针是衡量实际表现的标尺
-
-- If the statement says the company is committed to providing adequate resources for health and safety, but in practice PPE is rationed or maintenance is delayed to save money, then there is a clear gap between commitment and action.（p199）
-
-## ⭐⭐ One-off 一次性的、只做一次的
-
-> 考试里怎么用：做完一次就结束、不需要重复。教材在三个地方用它，答题时都是在提醒「一次不够」：
->
-> **用法 1：方针里的两类目标（2.5，p200）**
->
-> | | 一次性目标 one-off objective | 持续目标 ongoing objective |
-> |---|---|---|
-> | 特点 | 做完一次就结束 | 每年重复设定、持续保持 |
-> | 教材例子 | 12 个月内升级所有联锁防护装置 | 100% 的承包商进场前做入职培训；95% 的安全措施按期完成 |
-> | 像什么 | 一个项目 | 一个长期指标 |
->
-> 场景：方针里只有「今年装好新护栏」这一个目标，护栏装完以后就没有目标可追了。
-> 逻辑：只有一次性目标 → 完成后没有持续的指标 → 绩效无法保持和改进。
-> *The policy only sets one-off objectives, with no ongoing targets to maintain performance.*
->
-> **用法 2：培训不是一次性的（3.03 p286，3.21 p554）**
-> 场景：员工只在入职时培训过一次，五年没有复训，程序早就更新了。
-> *Training should not be a one-off event; refresher training should be provided, especially when procedures change.*
->
-> **用法 3：事故调查要分清偶然还是习惯（4.04，p642）**
-> 调查时要问「平时是不是也这么做」，分清是一次性的失误，还是员工长期习惯违规（custom and practice）。两者的整改方向不同：前者针对个人，后者要查管理和监督。
-> *The investigator should establish whether this was a one-off mistake or a routine practice where the rules are regularly ignored.*
-
-> 常见搭配：
-> - a one-off objective / event / mistake 一次性目标／事件／失误
-> - ongoing and repeated annually 持续进行、每年重复
-> - not a one-off event 不是一次性的事
-> - refresher training 复训
-> - custom and practice 长期习惯做法
-
-> 笔记关联：
-> - ⭐⭐⭐ Safety policies / Goals / Objectives / Plans（1.7）：目标的两种类型可以补到这里
-> - ⭐⭐⭐ Continual / Continuous improvement 持续改进（2.1）：对应持续目标
-
-- A one-off objective to achieve a specific improvement e.g., upgrade the technology on all interlocked guards within the next 12 months. An objective is ongoing and repeated annually e.g., ensure 100% of all contractors are inducted before entering the site, or completing 95% of safety actions before their deadline.（p200）
-- Importantly, training is not a one-off event at induction, but an ongoing process that adapts to changes in the workplace, technology, and legislation.（p286）
-- This helps you distinguish between a one-off mistake and a deeply ingrained 'custom and practice' where the written rules are routinely ignored.（p642）
 
 ## ⭐⭐⭐ Guard 防护罩，⭐⭐ Interlocked guard 联锁防护罩，⭐⭐ Fixed guard 固定防护罩，⭐⭐ Guard rail 护栏
 
@@ -2888,6 +2630,68 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 | Fixed guard 固定防护罩 | 要工具才能拆 | 不需要经常打开的地方 |
 | Interlocked guard 联锁防护罩 | 打开就停机 | 需要经常打开的地方 |
 | Guard rail 护栏 | 防坠落 | 高处、平台、通道 |
+
+## ⭐⭐ Cascade / Cascaded [kæˈskeɪd] 逐级传达、层层分解
+
+> 考试里怎么用：从高层开始一层一层往下传（信息）或往下分解（目标）。答题时用来指出「高层做了，但没传到一线」的问题。
+>
+> **题型 1：方针和目标（2.5）**
+> 场景：董事会定了「减少 30% 事故」的目标，但车间主管根本不知道这个目标。
+> 逻辑：高层定了目标 → 没有分解到部门和个人 → 一线不知道要做什么。
+> *The board's objective of reducing accidents by 30% was not cascaded down to supervisors, so they did not know what was expected of their teams.*
+>
+> **题型 2：沟通和职责（2.6，p226）**
+> 场景：新的风险评估结果只发给了经理，承包商和一线员工都没收到。
+> *The risk assessment findings should be cascaded to all workers, including contractors, through toolbox talks and briefings.*
+
+> 常见搭配：
+> - cascade objectives / information down 把目标／信息往下分解、传达
+> - cascaded throughout the organisation 在全组织逐级传达
+
+> 笔记关联：
+> - ⭐⭐ Line manager 直线经理（2.2）：搭配 chain of command，cascade 就是沿着指挥链往下传
+
+- Cascading information: Formulating plans to ensure health and safety policies, risk assessment findings, and safe systems of work are effectively communicated to all workers, including contractors.（p226）
+- Once senior management agrees on the high-level review outputs, these must be broken down and cascaded downwards through the hierarchy of the organisation so that every level has a clear action and development plan.（p782）
+
+## ⭐⭐ One-off 一次性的、只做一次的
+
+> 考试里怎么用：做完一次就结束、不需要重复。教材在三个地方用它，答题时都是在提醒「一次不够」：
+>
+> **用法 1：方针里的两类目标（2.5，p200）**
+>
+> | | 一次性目标 one-off objective | 持续目标 ongoing objective |
+> |---|---|---|
+> | 特点 | 做完一次就结束 | 每年重复设定、持续保持 |
+> | 教材例子 | 12 个月内升级所有联锁防护装置 | 100% 的承包商进场前做入职培训；95% 的安全措施按期完成 |
+> | 像什么 | 一个项目 | 一个长期指标 |
+>
+> 场景：方针里只有「今年装好新护栏」这一个目标，护栏装完以后就没有目标可追了。
+> 逻辑：只有一次性目标 → 完成后没有持续的指标 → 绩效无法保持和改进。
+> *The policy only sets one-off objectives, with no ongoing targets to maintain performance.*
+>
+> **用法 2：培训不是一次性的（3.03 p286，3.21 p554）**
+> 场景：员工只在入职时培训过一次，五年没有复训，程序早就更新了。
+> *Training should not be a one-off event; refresher training should be provided, especially when procedures change.*
+>
+> **用法 3：事故调查要分清偶然还是习惯（4.04，p642）**
+> 调查时要问「平时是不是也这么做」，分清是一次性的失误，还是员工长期习惯违规（custom and practice）。两者的整改方向不同：前者针对个人，后者要查管理和监督。
+> *The investigator should establish whether this was a one-off mistake or a routine practice where the rules are regularly ignored.*
+
+> 常见搭配：
+> - a one-off objective / event / mistake 一次性目标／事件／失误
+> - ongoing and repeated annually 持续进行、每年重复
+> - not a one-off event 不是一次性的事
+> - refresher training 复训
+> - custom and practice 长期习惯做法
+
+> 笔记关联：
+> - ⭐⭐⭐ Safety policies / Goals / Objectives / Plans（1.7）：目标的两种类型可以补到这里
+> - ⭐⭐⭐ Continual / Continuous improvement 持续改进（2.1）：对应持续目标
+
+- A one-off objective to achieve a specific improvement e.g., upgrade the technology on all interlocked guards within the next 12 months. An objective is ongoing and repeated annually e.g., ensure 100% of all contractors are inducted before entering the site, or completing 95% of safety actions before their deadline.（p200）
+- Importantly, training is not a one-off event at induction, but an ongoing process that adapts to changes in the workplace, technology, and legislation.（p286）
+- This helps you distinguish between a one-off mistake and a deeply ingrained 'custom and practice' where the written rules are routinely ignored.（p642）
 
 ## ⭐⭐ Quick wins 见效快、成本低的改进
 
@@ -3090,17 +2894,34 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - The policy should commit to keeping up-to-date with technology. As technology improves, so do our options to keep people safe.（p204）
 
+## ⭐ Rationed [ˈræʃnd] 限量供应的、定量配给的
+
+> 考试里怎么用：教材 p199 用它举例说明「方针承诺和实际行动之间的差距」：方针说提供充足资源，实际却为了省钱限量发放 PPE、推迟维修。
+> - 看到什么要想到它：场景里有「每人只发一副」「领用要审批」「库存不够」「为节省成本」之类的描述。
+> - 怎么写成得分点：方针承诺 → 场景里 PPE 被限量发放 → 承诺没兑现 → 员工可能戴破损的手套或者不戴。
+>
+> **题型 1：评价方针的落实（官方样卷 Task 3 这类）**
+> *The policy commits to providing adequate resources, but PPE is rationed to save money, so workers may use damaged gloves, which shows a clear gap between commitment and action.*
+>
+> **题型 2：R164 雇主义务（Element 1）**
+> R164 para 10(e)（p65）要求雇主免费提供必要的防护装备。限量发放导致不够用，就可能违反这一条。
+
+> 常见搭配：
+> - PPE is rationed 防护用品限量发放
+> - maintenance is delayed to save money 为省钱推迟维修
+> - a gap between commitment and action 承诺和行动之间的差距
+
+> 笔记关联：
+> - Cash-strapped 资金紧张的（2.2）：限量供应往往是因为缺钱
+> - ⭐⭐ Benchmark 对标（1.1）：同一段教材，方针是衡量实际表现的标尺
+
+- If the statement says the company is committed to providing adequate resources for health and safety, but in practice PPE is rationed or maintenance is delayed to save money, then there is a clear gap between commitment and action.（p199）
+
 ## ⭐ Gathers dust 束之高阁、被闲置
 
 > 考试里怎么用：读懂即可。教材用它形容写完就放着、没人看、不更新的方针。答题时可写 the policy is not reviewed or used in practice。场景里出现「方针五年前签的，只放在前台和内网，员工都说不知道写了什么」（2.5 视频 Oakridge）→ 方针被闲置。
 
 - This process keeps the policy alive, rather than a static document that gathers dust.（p199）
-
-### 读懂即可（不用于答题表达）
-
-| 词 | 意思 | 考试里怎么理解 | 页码 |
-|---|---|---|---|
-| Tweak / Tweaked | 微调 | 答题写 revise / update；方针只是小修小补、没反映新风险 | p732 |
 
 # 2.6 Roles and Responsibilities of People Within the Organisation（教材 p211–247）
 
@@ -3197,13 +3018,58 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 - Understanding Site Rules: Familiarising themselves with the client's site-specific hazards (e.g., reviewing the site asbestos register, underground service plans, or traffic management routes).（p234）
 - Passing on Information: Ensuring that all site rules, client requirements, and hazard information are explicitly passed down to every tier of the supply chain.（p236）
 
-### 读懂即可（不用于答题表达）
+# 读懂即可的词（不用于答题表达）
 
-| 词 | 意思 | 考试里怎么理解 | 页码 |
-|---|---|---|---|
-| Patronising | 居高临下的 | 态度居高临下 → 员工不愿说出问题 | p759 |
-| Discharge one's duties | 履行职责 | 答题写 carry out / fulfil；履行职责要有时间、资源、培训和权限 | p242–244 |
-| Consent, connivance or neglect | 同意、纵容或疏忽 | 英国法条不考；原则：董事可以委派任务，不能委派问责 | p220 |
-| Corporate manslaughter | 企业过失致人死亡 | 英国法条不考；可用于 Element 1：组织被起诉、无上限罚款、声誉受损 | p220 |
-| Overarching | 总体的 | 答题写 overall；董事签署总方针声明 | p221 |
-| Erect / Erecting / Erection | 搭建、竖起 | 承包商要搭建围挡，把施工区和公众、客户区域隔开 | p235 |
+> 读教材遇到只需读懂、答题不用的词，加到这张表里，「课」写所在课号。
+
+| 课 | 词 | 意思 | 考试里怎么理解 | 页码 |
+|---|---|---|---|---|
+| 1.1 | Underpin | 支持、是……的基础 | 道德理由：重视生命是一切安全管理的基础 | p12 |
+| 1.1 | Compassion | 关怀、同情 | 道德理由：出事后诚实、尊重地对待工人和家属 | p13 |
+| 1.1 | Societal | 社会的 | 道德理由：社会不接受把利润放在安全之上；答题写 society expects employers to… | p13 |
+| 1.1 | Shared ownership | 共同承担、共同参与 | 审核结果和员工代表讨论 → 大家共同参与改进（ILO-OSH） | p164 |
+| 1.1 | The ILO Declaration on Fundamental Principles and Rights at Work | ILO《工作中的基本原则和权利宣言》 | 结社自由、废除童工和强迫劳动、反歧视、安全健康的工作环境；一般不单独考 | p25 |
+| 1.1 | Recognition | 识别、认可 | 承认集体谈判权；答题「识别危害」写 identify hazards | p26 |
+| 1.1 | Abolition | 废除 | ILO 基本原则：废除童工 | p26 |
+| 1.2 | Crane | 起重机 | 成本题例子：起重机损坏可能有保险，停产损失通常没有 | — |
+| 1.2 | Aftermath | 事故后果 | 成本题：停工、清理、调查、士气低落、丢失客户 | p31 |
+| 1.3 | Show recommendations to their law-making groups | 向本国立法机构提交建议书 | ILO 建议书要提交本国立法机构，成员国可能要向 ILO 报告 | p37 |
+| 1.4 | Undertaking | 企业、组织（正式说法） | ILO 条文里的「企业」；答题写 organisation | p65 |
+| 1.4 | Deceitful | 存心隐瞒的 | 承包商声称零事故反而可疑；答题写 may not be accurate / may be under-reporting | p130 |
+| 1.4 | To comply with | 遵守 | C155：工人有义务配合雇主，使雇主能履行安全义务 | — |
+| 1.4 | Compliance in practice | 合规做法 | 新版教材的提示语，后面跟一个做得对的例子 | p111–114 |
+| 1.5 | Shall be required | 应要求 | 公约约束国家，国家再立法要求雇主 | p50 |
+| 1.5 | Lessen | 减少 | 答题写 reduce | p80 |
+| 1.7 | Boot boy | 最基层的岗位 | 比喻：每个岗位都要有合适技能的人 | p92 |
+| 1.7 | Extensive | 广泛的、大量的 | extensive damage → 未投保成本高；extensive experience → 有能力 | p95 |
+| 1.7 | Interact | 互动、交流 | 管理层巡查时和员工交流；高层也要和执法机构等相关方打交道 | p95 |
+| 1.8 | Fabrication workshop | 金属加工车间 | 场景里想到典型危害：动火、打磨振动和噪声、焊接烟尘、搬运、运动机器 | p101 |
+| 1.8 | Plant rooms | 设备间、机房 | 容易被忽视的公共区域：杂物、电气危害；限制进入，疏散时要清查 | p104 |
+| 1.8 | Vigilant | 警觉的 | 不能只靠人保持警觉，要和工程、管理控制一起写；答题写 be aware of hazards | p75 |
+| 1.9 | Workforce | 全体员工 | 比 workers 范围更全，包括临时工和承包商；engage / consult the workforce | — |
+| 1.9 | Peripheral | 外围的、辅助性的 | 清洁、保安、IT 等外包的辅助工作；答题写 non-core activities | p109 |
+| 1.9 | Request for Proposal (RFP) | 提案请求书 | 客户在 RFP 里要求投标方提交安全记录和高风险作业方案 | p111 |
+| 1.9 | Problematic | 有问题的 | 客户要求又快又便宜 → 承包商走捷径 → 风险增加 | p123 |
+| 1.9 | Safe erection and dismantling of complex scaffolding systems | 安全搭建和拆除复杂脚手架 | 客户排工期要留足时间，避免赶工 | p113 |
+| 1.10 | Robust systems | 完善可靠的管理安排 | 雇用承包商要有可靠的管理安排；答题写出具体安排 | p132 |
+| 1.10 | Scrutinised | 仔细审查过 | 预选时仔细审查承包商的风险评估和安全作业制度是否充分、相关 | p130 |
+| 1.10 | Showcase / Portfolio | 展示／业绩汇总 | 承包商提供类似工作的业绩；答题写 evidence of similar work | p130 |
+| 1.10 | Reassurance | 让人放心的依据 | 客户要确认主承包商会认真挑选和管理分包商 | p131 |
+| 1.10 | A conveyor system | 输送系统 | 维修客户的机器前，客户要协调设备隔离（上锁挂牌） | p134 |
+| 1.10 | Groundworks / Excavation contractor / Excavator / High-voltage cables / Buried service line | 开挖类词汇 | 客户开工前提供地下管线图；承包商开挖穿过已知管线前告知客户、商定隔离 | p112、p117 |
+| 1.10 | Vibratory plate compactor / Building footprint | 振动平板夯／建筑占地范围 | p136 案例：压实振动振倒旁边未支撑的钢柱 → 相邻作业的影响没评估、区域没隔离 | p136 |
+| 1.10 | Junction box | 接线盒 | 破损或带电部件外露 → 由有资质的人隔离电源后检修 | — |
+| 1.10 | Mezzanine | 夹层 | 夹层焊接、楼下用易燃溶剂，两方没沟通 → 客户没有协调作业 | p113 |
+| 1.10 | Curing time | 固化时间 | 客户排工期要留足混凝土固化时间 | p113 |
+| 1.10 | Site-wide speed limit | 全场统一限速 | 承包商要遵守客户的现场交通规则 | p117 |
+| 1.10 | Stray (into) | 误入 | 用屏障和标牌控制进入作业区 | p134 |
+| 2.2 | Cash-strapped | 资金紧张的 | 缺钱不能免责；Hull 案例为省 $6 不买防滑靴，罚款 $234,000 | p153 |
+| 2.2 | A groin injury | 腹股沟受伤 | Hull 案例：同类事故反复发生却没有采取预防措施 | p154 |
+| 2.2 | In essence | 本质上、简而言之 | 答题写 in short | p162 |
+| 2.5 | Tweak / Tweaked | 微调 | 答题写 revise / update；方针只是小修小补、没反映新风险 | p732 |
+| 2.6 | Patronising | 居高临下的 | 态度居高临下 → 员工不愿说出问题 | p759 |
+| 2.6 | Discharge one's duties | 履行职责 | 答题写 carry out / fulfil；履行职责要有时间、资源、培训和权限 | p242–244 |
+| 2.6 | Consent, connivance or neglect | 同意、纵容或疏忽 | 英国法条不考；原则：董事可以委派任务，不能委派问责 | p220 |
+| 2.6 | Corporate manslaughter | 企业过失致人死亡 | 英国法条不考；可用于 Element 1：组织被起诉、无上限罚款、声誉受损 | p220 |
+| 2.6 | Overarching | 总体的 | 答题写 overall；董事签署总方针声明 | p221 |
+| 2.6 | Erect / Erecting / Erection | 搭建、竖起 | 承包商要搭建围挡，把施工区和公众、客户区域隔开 | p235 |

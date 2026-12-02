@@ -2,87 +2,125 @@ QA.md
 
 # 题型速查（Element 1–2，考试时先查这里）
 
-> 用法：看题目的问法 → 在下面找到题型 → 按「得分点」列提纲（点数比分数多）→ 每点按 P.E.E. 写 → 去「查」后面的地方找页码和表达。
-> 答题步骤、时间、扣分点见 mock_exams.md；句型见 HSE_eng.md 最上面的「答题表达库」。
+> 用法：① 用题目里的词在第一张表找到第几条 → ② 用第二张表看动词决定怎么写 → ③ 按那一条的「得分点」列提纲（点数比分数多），每点按 P.E.E. 写，去「查」后面的地方找页码和表达。
+> 答题方法、句型（答题表达库）、扣分点见 mock_exams.md。
 > 先看清两件事：① **based on the scenario only**（只用场景，不加理论）还是 **support your answer using the scenario**（理论 + 场景）；② 题目后面的 **Note**（不要写什么）。
 
-## 1. 评价组织的道德／是否关心员工（1.1）
+> 来源图标：📋 大纲评估标准 ｜ 🧪 官方样卷 ｜ 📣 官方考试反馈 ｜ 📖 教材给的可能考题 ｜ ✏️ 我做过的 mock。官方明确考过的（🧪 📣）先复习。
+
+### 第一步：从题目里的词找到第几条
+
+| 题目里出现 | 看第几条 |
+|---|---|
+| morals / care / attitude / moral reasons | 1 |
+| costs / insured / uninsured / financial | 2 |
+| justify / persuade / convince / arguments | 3（再配 2 或 14） |
+| inspector / enforcement / powers / notice | 4 |
+| breach / C155 / R164 / duties of the employer / workers | 5 |
+| reasonably practicable / national standards / sources of information | 6 |
+| roles and responsibilities / directors / managers / supervisors | 7 |
+| commitment / top management / leadership | 8 |
+| shared workplace / other employers / landlord / tenants | 9 |
+| contractor / select / competent / client | 10 |
+| PDCA / Plan-Do-Check-Act / management system improved | 11 |
+| ILO-OSH / policy, organising, planning, evaluation | 12 |
+| near miss / investigate / investigation | 13 |
+| ISO 45001 / certified / certification / informal system | 14 |
+| policy / objectives / targets / sign the policy | 15 |
+| how effectively the policy has been implemented | 16 |
+
+### 第二步：看问法的动词，决定怎么写
+
+| 问法 | 要写什么 |
+|---|---|
+| **comment on the effectiveness / how effectively** | 评价：做到没有、做得好不好，正反两面都写，每点落到场景里的一件事 |
+| **comment on the positive aspects** | 只写做得好的，每点说明为什么好 |
+| **explain how … could improve** | 建议：每点写一个具体做法，再写为什么能改善 |
+| **identify / comment on breaches** | 找违反：义务的主体 → 场景里的事实 → 危及谁 |
+| **justify / persuade / what arguments** | 说服：先写预防和合理性，再列成本或好处，最后回到建议 |
+| **explain why** | 给理由：每点写原因和后果 |
+| **outline / describe** | 写要点：outline 每点一两句，describe 写得更详细 |
+| **based on the scenario only** | 只写场景事实 + 一句说明它的作用，不写理论 |
+
+### 第三步：按题型列提纲
+
+## 1. 评价组织的道德／是否关心员工（1.1） 📋 📖
 - 问法：*Comment on the organisation's health and safety morals / attitude*
 - 得分点：从**行动**推断态度，正反两面都写。好：风险评估落实、投入时间和钱、培训、领导露面、事后跟进伤者、鼓励报告。差：为赶工吼人、出事怪员工、坏设备照用、新人无人监督、忽视险兆（p16–22）
 - 写法：*The organisation appears to care about …, as shown by … / Management do not appear to value …, as …*
 - ⚠️ 只是守法 ≠ 关心（p18–19）；道德题不要写成本和罚款
 - 查：QA 1.1；HSE ⭐⭐⭐ Inference
 
-## 2. 事故成本（1.2）
+## 2. 事故成本（1.2） 📋 ✏️
 - 问法：*What are the possible costs / uninsured costs …? (10/20)*
 - 得分点：先分 **insured / uninsured**，再写具体项。未投保：罚款（不能投保）、辩护律师费、停工、病假工资、调查时间、管理层时间、免赔额以下的维修、临时工和培训、加班、丢订单、声誉、士气、保费上涨。投保：员工赔偿（ELI）、公众索赔（PLI）、财产损坏（p28–35）
 - 写法：每个成本连到场景里的一件事
 - ⚠️ 罚款不是投保成本；几分写几点以上
 - 查：QA 1.2；HSE ⭐⭐⭐ ELI / PLI、⭐⭐ Downtime
 
-## 3. 说服管理层投入（财务和法律理由）（1.2–1.3）
+## 3. 说服管理层投入（财务和法律理由）（1.2–1.3） 📋 ✏️
 - 问法：*Justify / persuade management to implement …*
 - 得分点：**先写预防和合理性**（建议能避免成本、合理可行、不作为代价更大、对投诉不作为会加重罚款），**再列成本**，每项回到 *This can be avoided if the proposals are implemented.*
-- 查：mock_exams.md 第二部分第 6 条；Mock 1 Task 2
+- 查：mock_exams.md 答题规则第 6 条；Mock 1 Task 2
 
-## 4. 执法机构：powers vs actions（1.3）
+## 4. 执法机构：powers vs actions（1.3） 📋
 - 问法：*Comment on the application of powers by the inspector / What actions could the inspector take?*
 - 得分点：powers = 进入、检查、取样拍照、保持现场不动、询问、查阅复印文件、要求清除危险物品；actions = 整改通知（违法不紧急）、禁止令（严重且迫在眉睫的危险）、起诉
 - ⚠️ 两类写反不得分；based on the scenario only 时只写场景里实际出现的
 - 查：QA 1.3；HSE ⭐⭐⭐ Imminent、⭐⭐⭐ Served a notice
 
-## 5. 找雇主和工人违反了哪些义务（C155 / R164）（1.4）
+## 5. 找雇主和工人违反了哪些义务（C155 / R164）（1.4） 📋 ✏️
 - 问法：*Identify / comment on breaches of the employer's and workers' duties*
 - 得分点：雇主（C155 第 16–21 条、R164 第 10 段）：设备和场所安全、PPE 免费且合适、指示和培训、**充分监督**、工时和休息、消除疲劳、应急和急救；工人（R164 第 16 段）：照顾**自己** / 照顾**他人**（拆成两点）、遵守程序、正确使用安全装置和 PPE、报告危险、报告事故
 - 写法：义务主体写雇主 → 场景里谁、哪件事没做到 → 危及谁
 - 查：QA 1.4；Mock 1 Task 1（17/20）
 
-## 6. 义务等级、国家标准信息来源（1.5）
+## 6. 义务等级、国家标准信息来源（1.5） 📋
 - 得分点：absolute / practicable / reasonably practicable（权衡风险和成本）/ reasonable care；信息来源：法律法规、工作守则、指引、执法机构、法院判例、专业团体和保险公司（p80–83）
 - 查：QA 1.5；HSE ⭐⭐⭐ So far as is reasonably practicable
 
-## 7. 评价职责分配是否有效（1.6、2.6）⭐⭐⭐
+## 7. 评价职责分配是否有效（1.6、2.6）⭐⭐⭐ 📋 📣
 - 问法：*Comment on the effectiveness of roles and responsibilities …*（官方考试反馈 Task 2，咖啡馆，10 分）
 - 得分点：**按角色逐个评价**，每个角色写做到的和没做到的：董事（资源、方针、以身作则、问责）、经理（风险评估更新、监督、培训、反馈）、主管（现场检查、纠正）、工人（合理注意、报告）、承包商、安全顾问（只提建议）（p220–237）
 - ⚠️ 考官扣分最多的：只列「应该负责什么」、只写理想做法、没写 effectiveness、违反 Note 去写体系或法律
 - 查：QA 2.6 速查表；HSE ⭐⭐⭐ Responsibility / Accountability、⭐⭐⭐ Lines of communication / Feedback loop
 
-## 8. 高层怎样展现承诺（1.7）
+## 8. 高层怎样展现承诺（1.7） 📋
 - 得分点：教材 5 个方法（p89）：给资源、明确职责、指定 champion 并以身作则、任命有能力的安全团队、参与绩效审查；可用 4P 展开（Policy / Provide / Practise / Performance）
 - 查：QA 1.7；HSE ⭐⭐ Practise what they preach、⭐⭐ Visible advocates
 
-## 9. 共用场所怎样合作（1.8）
+## 9. 共用场所怎样合作（1.8） 📋
 - 得分点：三个 C（communicate / coordinate / collaborate）→ 联络小组、书面协议、统一应急预案和消防安全员、联合检查、联合入职培训、共享资源、指定联系人；合作不免除各自对员工的责任（p103–107）
 - 查：QA 1.8；HSE ⭐⭐⭐ Liaison group、⭐⭐ Joint inspections
 
-## 10. 承包商：选择和管理是否有效（1.9–1.10）
+## 10. 承包商：选择和管理是否有效（1.9–1.10） 📋 📖
 - 问法：*Comment on the effectiveness of the process for selecting competent contractors / Comment on the positive aspects of the management of the contractor*
 - 得分点：按阶段写：**预选**（方针、风险评估、事故统计、资质、保险、业绩、分包商管理）→ **计划**（RAMS、现场危害信息、交叉作业点）→ **入场**（入职培训、签到）→ **施工中**（监督、叫停、范围变化要重评）→ **完工评价**（记入合格名单）（p125–142）
 - 查：QA 1.10；HSE ⭐⭐⭐ RAMS、⭐⭐ Vetting、⭐⭐ Scope creep、⭐⭐ Site rules
 
-## 11. 按 PDCA 评价一个管理体系／归类（2.1、2.3）
+## 11. 按 PDCA 评价一个管理体系／归类（2.1、2.3） 📋 ✏️
 - 问法：*Using PDCA, comment on … / Which part of PDCA is …?*
 - 得分点：Plan（风险评估、法规清单、目标）、Do（培训、沟通、采购和承包商、运行控制）、Check（检查、险兆分析、内审、管理评审）、Act（纠正措施、持续改进）；每部分都要有点
 - ⚠️ 管理评审和事故调查：ISO 45001 放 Check，HSG65 放 Act，写明依据
-- 查：QA 2.3（Northwood 案例）；Mock 2 NorthBridge；mock_exams.md 第二部分第 8 条
+- 查：QA 2.3（Northwood 案例）；Mock 2 NorthBridge；mock_exams.md 答题规则第 8 条
 
-## 12. ILO-OSH 某个要素要做什么（2.2）
+## 12. ILO-OSH 某个要素要做什么（2.2） 📋
 - 得分点：5 要素 Policy / Organising / Planning & implementation / Evaluation / Action for improvement，中心是 Audit；每个要素的具体要求见 QA 2.2
 - 查：QA 2.2；HSE ⭐⭐ Initial Review、⭐⭐⭐ Audit / Management review
 
-## 13. 为什么要调查险兆（官方样卷 Task 2）
+## 13. 为什么要调查险兆（官方样卷 Task 2） 🧪
 - 得分点：险兆和事故原因相同，只是运气好；能在出事前找到并消除根本原因；体现管理层重视、鼓励报告；守法和体系要求（p163）。Element 4 还会细讲
 - 查：HSE ⭐⭐⭐ Incident / Accident / Near miss（1.4）、⭐⭐⭐ Investigation（1.6）
 
-## 14. 认证体系 vs 非正式体系；说服采用 ISO 45001（2.4）
+## 14. 认证体系 vs 非正式体系；说服采用 ISO 45001（2.4） 📋 📖
 - 得分点：四格表（认证的好处 p188–190、局限 p191；非正式的好处和局限 p193–194）；说服题先承认困难，再写好处并连场景
 - 查：QA 2.4；HSE ⭐⭐⭐ Tick-box mentality、⭐⭐ False sense of security、⭐⭐ Dependence on individuals
 
-## 15. 方针：有效方针、目标、为什么签字（2.5）
+## 15. 方针：有效方针、目标、为什么签字（2.5） 📋
 - 得分点：四个组成部分（p195）、有效方针的六个特征（p198）、SMART 目标（p201）、最高层签字的理由（p207–208）、方针怎样才有效（p209–210）
 - 查：QA 2.5；HSE ⭐⭐ Endorsement、⭐⭐ Deliverable、⭐⭐ Zero Harm
 
-## 16. 评价方针落实得怎么样（官方样卷 Task 3）
+## 16. 评价方针落实得怎么样（官方样卷 Task 3） 🧪
 - 周五先限时做样卷 Task 3，做完再补这一条，先不剧透。
 - 查：QA 2.5；HSE ⭐⭐ Benchmark（用法 1）
 
@@ -773,7 +811,7 @@ QA.md
 > ⭐⭐⭐ 教材 p190 的例题：说服高层采用 ISO 45001 认证（10 分）。答题方向：
 > - 从「好处」四组里挑 12 个点，**每点结合场景**（场景里客户要不要认证？事故多不多？记录全不全？）
 > - 可以先承认起步的困难（initial hurdles，p188），再说明好处更大，更有说服力
-> - 写「说服」类题，参考 mock_exams.md 第二部分第 6 条：先写预防和合理性，再列好处
+> - 写「说服」类题，参考 mock_exams.md 答题规则第 6 条：先写预防和合理性，再列好处
 
 > ⚠️ 易错：
 > - 不要写「认证能消除所有事故」或「认证保证守法」，教材 p191 明确说不保证
