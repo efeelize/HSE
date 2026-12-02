@@ -629,3 +629,9 @@ QA.md
 > - The organisation should establish its context so that the management system is tailored to its own risks rather than a generic template.
 > - Management review allows senior leaders to decide whether the system remains suitable, adequate and effective.
 > - Improvement is only complete when the effectiveness of corrective actions has been confirmed and lessons have been shared across the organisation.
+
+# 2.04 Benefits/Limitations of Certified/Informal H&S Management Systems
+
+## Q:You have convened a meeting to persuade senior management to implement a certified ISO45001 OH&S Management System.What arguments could you use to persuade them to do this. (10)
+
+- Note: You should support your answer, where applicable, with relevant information from the scenario.

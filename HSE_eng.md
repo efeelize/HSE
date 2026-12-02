@@ -2514,6 +2514,42 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - **Studybook 原句**：The client hires an unvetted, unregistered local builder to perform complex structural alterations simply because they were recommended by a friend.（新版教材 p114）
 
+## ⭐⭐ Vetting [ˈvetɪŋ] 审查、资格审核
+
+> 考试里怎么用：在选用之前仔细核查对方（多用于承包商）是否胜任、可靠。查的内容：安全方针、风险评估、事故记录、资质、保险、过往业绩（p128）。教材 Element 1–4 反复出现。
+>
+> **题型 1：评价承包商管理**
+> 场景：公司为了省钱找最便宜的承包商，没查资质就让他们进场。
+> 逻辑：没有审查 → 不胜任的承包商进场 → 不安全作业。
+> *The company hired the cheapest contractor without vetting its competence, safety record or insurance, so it could not be sure the work would be done safely.*
+>
+> **题型 2：说服管理层申请认证**
+> 逻辑：认证体系有严格的承包商审查规则（p189）→ 只有合格承包商能进场。
+> *A certified system sets strict rules for vetting contractors, so only competent contractors are allowed on site.*
+>
+> **题型 3：事故调查找原因**
+> p658 把「承包商或派遣人员没有被正确审查」列为事故的根本原因之一。
+> *An underlying cause was that the agency workers had not been properly vetted.*
+
+> English: Clients must vet contractors before awarding a contract.
+
+> 常见搭配：
+> - vet a contractor / sub-contractor 审查承包商／分包商
+> - vetting process / procedure 审查流程
+> - vet their competence / safety credentials 审查能力／安全资质
+> - properly / rigorously vetted 经过严格审查的
+> - unvetted contractors 未经审查的承包商
+
+> 笔记关联：
+> - ⭐ Unvetted 未经审查的（1.9）：同一个词族
+> - 1.10 Pre-selection and Management of Contractors 整课：vetting 就是预选阶段做的审查
+> - ⭐⭐ Accreditations 认证、资质认可（1.10）：审查时要看的资质之一
+> - ⭐⭐ Procurement 采购（2.3）：without vetting their safety credentials（p185）
+
+- Controls Contractors: It establishes strict rules for vetting, communicating with, and supervising external contractors working on site.（p189）
+- Clients must vet contractors before awarding a contract.（p128）
+- Hiring the cheapest contractors without vetting their safety credentials or delivering site inductions bypassed safe procurement controls.（p185）
+
 ## ⭐ Sanctions /ˈsæŋkʃənz/ 制裁；处罚措施
 
 > 考试里怎么用：在合同语境中，**sanctions** 指承包商不遵守安全要求时，合同规定可以采取的处罚或后果，例如暂停作业、由承包商承担相关费用，或多次违规后终止合同。答题时可以建议在合同中预先写清安全要求及违规后果。
@@ -4061,3 +4097,141 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 - *Procurement departments often focus on short-term cost savings and hire inappropriate contractors who work unsafely or purchase products/equipment that do not meet the required H&S standards.*（p179，Will’s Insights）
 - *Hiring the cheapest contractors without vetting their safety credentials or delivering site inductions bypassed safe procurement controls.*（p185，Northwood 案例）
 
+# 2.04 Benefits/Limitations of Certified/Informal H&S Management Systems
+
+## ⭐⭐ An accredited auditor [ˈkredɪtɪd] 经认可的审核员、认证审核机构
+
+> 考试里怎么用：一般不单独考，而是当作「理由」，解释为什么认证体系有用、非正式体系有缺陷。accredited auditor = 独立、有资质的外部审核员。注意：审核员被 accredited，企业被 certified；内部审核不能发证。
+>
+> **题型 1：说服管理层申请 ISO 45001 认证（p190 例题）**
+> 场景：公司想投标大客户的项目，客户要求供应商有安全管理认证。
+> 逻辑：有资质的第三方审核过 → 客户信得过 → 能投标、拿项目。
+> *Certification means the system is checked by an accredited auditor, an independent third party. This gives the client confidence that the company manages safety properly, which helps it win the tender.*
+>
+> **题型 2：评价非正式体系的局限**
+> 场景：小公司靠老板的经验管安全，从来没有外部人员检查过。
+> 逻辑：没有外部审核员 → 问题没人发现（p194 lack of independent oversight）。
+> *The system has never been checked by an independent auditor, so weaknesses may go unnoticed.*
+>
+> **题型 3：认证体系的局限**
+> 场景：公司有 ISO 45001 证书，但现场照样有人拆防护罩。
+> 逻辑：审核员发了证 ≠ 现场真的安全（p191 tick-box mentality、false sense of security）。
+> *Although an accredited auditor certified the system, certification does not guarantee that risks are controlled in practice. The company may focus on passing the audit rather than real improvement.*
+>
+> 一句话：写好处时，它带来外部认可和信任；写局限时，没有它就没人独立检查，有它也只是纸面合格，不等于现场安全。
+
+> English: A certified system is assessed by an accredited auditor, which gives independent assurance to clients and regulators.
+
+> 常见搭配：
+> - accredited auditor / certification body 经认可的审核员／认证机构
+> - external / third-party audit 外部审核／第三方审核
+> - internal audit 内部审核（ISO 45001 条款 9.2，组织自己做，不能发证）
+> - gain / achieve / maintain certification 获得／取得／保持认证
+> - be re-audited annually 每年重新审核（p191）
+
+> 怎么区分：accredited / certified / audited
+>
+> | 词 | 意思 | 谁给谁 |
+> |---|---|---|
+> | accredited 经认可的 | 认可机构认可审核员／认证机构有资格 | 认可机构 → 审核机构 |
+> | certified 获得认证的 | 审核员证明组织的体系符合标准 | 审核机构 → 企业 |
+> | audited 被审核的 | 被检查过，内审或外审都可以 | 任何审核员 → 企业 |
+>
+> - 易混：审核员被 accredited，企业被 certified。
+
+- To get a system certified, an organisation must work with an accredited auditor.（p188）
+- …which follow a structured, standardised framework and are verified by accredited auditors.（p187）
+
+## ⭐ Hurdles [ˈhɜːdlz] 障碍、难关
+
+> 考试里怎么用：出现在「说服管理层」的语境里：先承认有困难，再说好处更大。考官喜欢看到你权衡两面，而不是只说好话。
+>
+> **题型 1：说服管理层申请 ISO 45001 认证**
+> 场景：总经理担心认证太贵、太费时间。
+> 逻辑：承认困难（成本、时间）→ 但好处更大（投标、降低成本）→ 管理层更容易接受。
+> *Although gaining certification involves initial hurdles such as cost and management time, these are outweighed by the long-term benefits, such as winning tenders and reducing accident costs.*
+>
+> **题型 2：评价认证体系的局限**
+> hurdles 本身就是局限的一部分，可以和 p191 的成本、时间、官僚作风连起来写。
+> *The initial hurdles of cost, time and paperwork may be too high for a small, low-risk business.*
+
+> English: The benefits of implementing a formal system far outweigh the initial hurdles.
+
+> 常见搭配：
+> - initial hurdles 起步时的困难
+> - overcome / clear a hurdle 克服障碍
+> - a major / significant hurdle 主要障碍
+> - outweigh 大于、超过（the benefits outweigh the costs）
+
+- The process of gaining certification takes time, effort, and financial investment. Introducing and adapting to this new system can be a challenge for many businesses. However, the benefits of implementing a formal system far outweigh the initial hurdles.（p188）
+
+## ⭐⭐ It embeds compliance checks 把合规检查嵌入（日常工作）
+
+> 考试里怎么用：注意断句是 embeds compliance checks（把合规检查固定为体系里的环节），不是偶尔查一次。用于说明认证体系能让安全作业制度在一线真正得到执行。compliance checks 属于 PDCA 的 Check，执行安全作业制度属于 Do。
+>
+> **题型 1：说服管理层申请认证**
+> 场景：工人常为了赶产量拆防护罩，主管睁一只眼闭一只眼。
+> 逻辑：体系里有固定的检查 → 现场真的按制度做 → 减少走捷径。
+> *A certified system embeds compliance checks, so supervisors would routinely confirm that machine guards are in place and workers would be less likely to take unsafe shortcuts.*
+>
+> **题型 2：按 PDCA 评价体系**
+> 2.3 的 Northwood 案例（p184–185）正好相反：操作工拆防护罩、主管默许、月检取消，就是没有嵌入合规检查的后果。
+>
+> **题型 3：认证体系的局限**
+> 检查流于形式（tick-box，p191）。
+> *Compliance checks may become a tick-box exercise if supervisors sign forms without looking at how the work is actually done.*
+
+> English: A certified system embeds compliance checks to ensure that safe systems of work are actually followed on the shop floor.
+
+> 常见搭配：
+> - embed something into the system / culture 把……融入体系／文化
+> - compliance checks / compliance monitoring 合规检查／合规监测
+> - on the shop floor 在一线现场
+> - take shortcuts / cut corners 走捷径、偷工减料
+> - enforce safe working 确保安全作业得到执行
+
+> 笔记关联：
+> - ⭐⭐ Cutting corners 走捷径（1.9）：和原句的 unsafe shortcuts 同义
+> - ⭐⭐⭐ Monitoring / Supervision / Inspection / Audit（1.6）：compliance checks 在现场的具体做法
+> - Compliance in practice 合规做法（1.4）
+> - ⭐⭐ Practise what they preach 以身作则（1.7）：也用到 shop floor
+
+- Enforces Safe Working: It embeds compliance checks to ensure that Safe Systems of Work are actually followed on the shop floor, preventing unsafe shortcuts.（p189）
+
+## ⭐⭐⭐ Tick-box mentality 打勾心态、走过场
+
+> 考试里怎么用：只求表格打满勾、审核过关，不关心现场是否真的安全。是「评价有效性」类题目的关键词：表格合格 ≠ 现场合格。教材在每个 Element 都出现：p21（1.1 道德缺失）、p137（1.10 RAMS 只收不看）、p191（2.4 认证体系的局限）、p708、p719（Element 4 检查表习惯性打勾）。
+>
+> **题型 1：评价体系或检查的有效性（最常见）**
+> 场景：主管每天交检查表，全都打勾「合格」，但现场电缆一直拖在过道。
+> 逻辑：表格合格 ≠ 现场合格 → 检查流于形式 → 风险没被发现。
+> *The daily checklists were all ticked as satisfactory, yet trailing cables remained in walkways, which suggests a tick-box mentality rather than genuine inspection.*
+>
+> **题型 2：认证体系的局限**
+> 场景：公司审核前突击打扫、补文件，审核一过又恢复原样。
+> *The company focused on passing the audit rather than genuine improvement, for example by cleaning the site only before audits.*
+>
+> **题型 3：承包商管理（p137）**
+> 场景：发包方收了承包商的施工方案，但从来没人看。
+> *The client collected the RAMS as a tick-box exercise without reading them, so the missing exclusion zone was not identified.*
+
+> English: Organisations may focus on "passing the audit" rather than achieving genuine improvements in health and safety.
+
+> 常见搭配：
+> - tick-box mentality / tick-box exercise 打勾心态／走过场的工作
+> - tick boxes habitually 习惯性打勾
+> - pass the audit 通过审核
+> - genuine improvement 真正的改进
+> - a paper exercise 纸上作业（p174）
+> - on paper vs in practice 纸面上 vs 实际上
+
+> 笔记关联：
+> - ⭐⭐ An accredited auditor（2.4）：题型 3，发了证 ≠ 现场安全
+> - ⭐⭐ It embeds compliance checks（2.4）：题型 3，检查流于形式
+> - ⭐ Bureaucratic 官僚式的（2.1）：文件多、手续多，不一定真安全
+> - ⭐⭐ A generic document 通用文件（1.10）：交了文件但不针对现场
+> - ⭐⭐⭐ RAMS（1.10）：p137 案例里 RAMS 被当成打勾存档
+
+- Tick-box mentality: Organisations may focus on "passing the audit" rather than achieving genuine improvements in health and safety. Organisations may even seek to manipulate the audit scores by having pre-audit cleans and updates to documentation.（p191）
+- The client treated the collection of Risk Assessments and Method Statements as a purely administrative tick-box exercise.（p137）
+- A list of tick boxes can lead to people ticking them off habitually without properly checking.（p719）
