@@ -1,5 +1,93 @@
 QA.md
 
+# 题型速查（Element 1–2，考试时先查这里）
+
+> 用法：看题目的问法 → 在下面找到题型 → 按「得分点」列提纲（点数比分数多）→ 每点按 P.E.E. 写 → 去「查」后面的地方找页码和表达。
+> 答题步骤、时间、扣分点见 mock_exams.md；句型见 HSE_eng.md 最上面的「答题表达库」。
+> 先看清两件事：① **based on the scenario only**（只用场景，不加理论）还是 **support your answer using the scenario**（理论 + 场景）；② 题目后面的 **Note**（不要写什么）。
+
+## 1. 评价组织的道德／是否关心员工（1.1）
+- 问法：*Comment on the organisation's health and safety morals / attitude*
+- 得分点：从**行动**推断态度，正反两面都写。好：风险评估落实、投入时间和钱、培训、领导露面、事后跟进伤者、鼓励报告。差：为赶工吼人、出事怪员工、坏设备照用、新人无人监督、忽视险兆（p16–22）
+- 写法：*The organisation appears to care about …, as shown by … / Management do not appear to value …, as …*
+- ⚠️ 只是守法 ≠ 关心（p18–19）；道德题不要写成本和罚款
+- 查：QA 1.1；HSE ⭐⭐⭐ Inference
+
+## 2. 事故成本（1.2）
+- 问法：*What are the possible costs / uninsured costs …? (10/20)*
+- 得分点：先分 **insured / uninsured**，再写具体项。未投保：罚款（不能投保）、辩护律师费、停工、病假工资、调查时间、管理层时间、免赔额以下的维修、临时工和培训、加班、丢订单、声誉、士气、保费上涨。投保：员工赔偿（ELI）、公众索赔（PLI）、财产损坏（p28–35）
+- 写法：每个成本连到场景里的一件事
+- ⚠️ 罚款不是投保成本；几分写几点以上
+- 查：QA 1.2；HSE ⭐⭐⭐ ELI / PLI、⭐⭐ Downtime
+
+## 3. 说服管理层投入（财务和法律理由）（1.2–1.3）
+- 问法：*Justify / persuade management to implement …*
+- 得分点：**先写预防和合理性**（建议能避免成本、合理可行、不作为代价更大、对投诉不作为会加重罚款），**再列成本**，每项回到 *This can be avoided if the proposals are implemented.*
+- 查：mock_exams.md 第二部分第 6 条；Mock 1 Task 2
+
+## 4. 执法机构：powers vs actions（1.3）
+- 问法：*Comment on the application of powers by the inspector / What actions could the inspector take?*
+- 得分点：powers = 进入、检查、取样拍照、保持现场不动、询问、查阅复印文件、要求清除危险物品；actions = 整改通知（违法不紧急）、禁止令（严重且迫在眉睫的危险）、起诉
+- ⚠️ 两类写反不得分；based on the scenario only 时只写场景里实际出现的
+- 查：QA 1.3；HSE ⭐⭐⭐ Imminent、⭐⭐⭐ Served a notice
+
+## 5. 找雇主和工人违反了哪些义务（C155 / R164）（1.4）
+- 问法：*Identify / comment on breaches of the employer's and workers' duties*
+- 得分点：雇主（C155 第 16–21 条、R164 第 10 段）：设备和场所安全、PPE 免费且合适、指示和培训、**充分监督**、工时和休息、消除疲劳、应急和急救；工人（R164 第 16 段）：照顾**自己** / 照顾**他人**（拆成两点）、遵守程序、正确使用安全装置和 PPE、报告危险、报告事故
+- 写法：义务主体写雇主 → 场景里谁、哪件事没做到 → 危及谁
+- 查：QA 1.4；Mock 1 Task 1（17/20）
+
+## 6. 义务等级、国家标准信息来源（1.5）
+- 得分点：absolute / practicable / reasonably practicable（权衡风险和成本）/ reasonable care；信息来源：法律法规、工作守则、指引、执法机构、法院判例、专业团体和保险公司（p80–83）
+- 查：QA 1.5；HSE ⭐⭐⭐ So far as is reasonably practicable
+
+## 7. 评价职责分配是否有效（1.6、2.6）⭐⭐⭐
+- 问法：*Comment on the effectiveness of roles and responsibilities …*（官方考试反馈 Task 2，咖啡馆，10 分）
+- 得分点：**按角色逐个评价**，每个角色写做到的和没做到的：董事（资源、方针、以身作则、问责）、经理（风险评估更新、监督、培训、反馈）、主管（现场检查、纠正）、工人（合理注意、报告）、承包商、安全顾问（只提建议）（p220–237）
+- ⚠️ 考官扣分最多的：只列「应该负责什么」、只写理想做法、没写 effectiveness、违反 Note 去写体系或法律
+- 查：QA 2.6 速查表；HSE ⭐⭐⭐ Responsibility / Accountability、⭐⭐⭐ Lines of communication / Feedback loop
+
+## 8. 高层怎样展现承诺（1.7）
+- 得分点：教材 5 个方法（p89）：给资源、明确职责、指定 champion 并以身作则、任命有能力的安全团队、参与绩效审查；可用 4P 展开（Policy / Provide / Practise / Performance）
+- 查：QA 1.7；HSE ⭐⭐ Practise what they preach、⭐⭐ Visible advocates
+
+## 9. 共用场所怎样合作（1.8）
+- 得分点：三个 C（communicate / coordinate / collaborate）→ 联络小组、书面协议、统一应急预案和消防安全员、联合检查、联合入职培训、共享资源、指定联系人；合作不免除各自对员工的责任（p103–107）
+- 查：QA 1.8；HSE ⭐⭐⭐ Liaison group、⭐⭐ Joint inspections
+
+## 10. 承包商：选择和管理是否有效（1.9–1.10）
+- 问法：*Comment on the effectiveness of the process for selecting competent contractors / Comment on the positive aspects of the management of the contractor*
+- 得分点：按阶段写：**预选**（方针、风险评估、事故统计、资质、保险、业绩、分包商管理）→ **计划**（RAMS、现场危害信息、交叉作业点）→ **入场**（入职培训、签到）→ **施工中**（监督、叫停、范围变化要重评）→ **完工评价**（记入合格名单）（p125–142）
+- 查：QA 1.10；HSE ⭐⭐⭐ RAMS、⭐⭐ Vetting、⭐⭐ Scope creep、⭐⭐ Site rules
+
+## 11. 按 PDCA 评价一个管理体系／归类（2.1、2.3）
+- 问法：*Using PDCA, comment on … / Which part of PDCA is …?*
+- 得分点：Plan（风险评估、法规清单、目标）、Do（培训、沟通、采购和承包商、运行控制）、Check（检查、险兆分析、内审、管理评审）、Act（纠正措施、持续改进）；每部分都要有点
+- ⚠️ 管理评审和事故调查：ISO 45001 放 Check，HSG65 放 Act，写明依据
+- 查：QA 2.3（Northwood 案例）；Mock 2 NorthBridge；mock_exams.md 第二部分第 8 条
+
+## 12. ILO-OSH 某个要素要做什么（2.2）
+- 得分点：5 要素 Policy / Organising / Planning & implementation / Evaluation / Action for improvement，中心是 Audit；每个要素的具体要求见 QA 2.2
+- 查：QA 2.2；HSE ⭐⭐ Initial Review、⭐⭐⭐ Audit / Management review
+
+## 13. 为什么要调查险兆（官方样卷 Task 2）
+- 得分点：险兆和事故原因相同，只是运气好；能在出事前找到并消除根本原因；体现管理层重视、鼓励报告；守法和体系要求（p163）。Element 4 还会细讲
+- 查：HSE ⭐⭐⭐ Incident / Accident / Near miss（1.4）、⭐⭐⭐ Investigation（1.6）
+
+## 14. 认证体系 vs 非正式体系；说服采用 ISO 45001（2.4）
+- 得分点：四格表（认证的好处 p188–190、局限 p191；非正式的好处和局限 p193–194）；说服题先承认困难，再写好处并连场景
+- 查：QA 2.4；HSE ⭐⭐⭐ Tick-box mentality、⭐⭐ False sense of security、⭐⭐ Dependence on individuals
+
+## 15. 方针：有效方针、目标、为什么签字（2.5）
+- 得分点：四个组成部分（p195）、有效方针的六个特征（p198）、SMART 目标（p201）、最高层签字的理由（p207–208）、方针怎样才有效（p209–210）
+- 查：QA 2.5；HSE ⭐⭐ Endorsement、⭐⭐ Deliverable、⭐⭐ Zero Harm
+
+## 16. 评价方针落实得怎么样（官方样卷 Task 3）
+- 周五先限时做样卷 Task 3，做完再补这一条，先不剧透。
+- 查：QA 2.5；HSE ⭐⭐ Benchmark（用法 1）
+
+> 待补：协商（样卷 Task 4）、安全文化（样卷 Task 5）学完 Element 3 再加。
+
 # ELEMENT 1:WHY
 
 ## 1.1 Moral Expectations（教材 p11–27）
@@ -630,10 +718,301 @@ QA.md
 > - Management review allows senior leaders to decide whether the system remains suitable, adequate and effective.
 > - Improvement is only complete when the effectiveness of corrective actions has been confirmed and lessons have been shared across the organisation.
 
-# 2.04 Benefits/Limitations of Certified/Informal H&S Management Systems
+## 2.4 Benefits/Limitations of Certified/Informal H&S Management Systems（教材 p187–194）
 
-## Q:You have convened a meeting to persuade senior management to implement a certified ISO45001 OH&S Management System.What arguments could you use to persuade them to do this. (10)
+### 视频练习截图（Claude 整理）
+
+![2.4 视频练习：Harbour Joinery 场景](img/2.4-quiz-harbour-joinery-scenario.png)
+
+![2.4 视频练习：Harbour Joinery 认证的好处（选择题）](img/2.4-quiz-harbour-joinery-answers.png)
+
+> 视频练习要点（Harbour Joinery）：
+> - 认证体系的好处：结构化的策划和监测带来更好的风险控制；提升声誉、吸引新客户；更好地守法、降低执法风险；通过协商提高员工参与和信心
+> - ⚠️ 「消除所有工作场所事故」**不是**好处：任何体系都做不到，答题时别写这种绝对的说法
+
+![2.4 视频练习：ClearView Solutions 场景](img/2.4-quiz-clearview-scenario.png)
+
+![2.4 视频练习：ClearView 认证的好处和局限](img/2.4-quiz-clearview-answers.png)
+
+> 视频练习要点（ClearView，认证体系）：
+> - **好处**：客户放心；保费可能降低；老客户愿意留下；监测和事故报告更多；审批新设备和软件有标准程序；高层更明显地参与
+> - **局限**：员工花更多时间、离开项目工作；**不保证**风险评估质量高（team leader 为赶时间草草了事）；**不保证**工作场所安全（上报了隐患，办公室还是乱）；时间和金钱的回报有限
+> - 读场景的方法：每句话都问「这是好处还是局限」，场景通常两面都写
+
+![2.4 视频练习：BrightPath Consulting 场景](img/2.4-quiz-brightpath-scenario.png)
+
+![2.4 视频练习：BrightPath 非正式体系的好处和局限](img/2.4-quiz-brightpath-answers.png)
+
+> 视频练习要点（BrightPath，非正式体系）：
+> - **好处**：员工觉得简单好用；隐患报给办公室经理，常常当天解决；不用填长表格；能随业务变化灵活调整
+> - **局限**：缺少文件存档和记录（客户审核时拿不出检查和培训记录）；在客户眼里缺乏可信度；**依赖办公室经理一个人**（她休假时隐患没人跟进）
+
+### 2）考试重点（Claude 补充）
+
+> ⭐⭐⭐ 考试大纲对应：GIC1 学习成果 2.1–2.2「Recognise the benefits and limitations of different types of health and safety management systems」，正是这一节。
+
+> ⭐⭐⭐ 这一节的骨架是一张四格表：
+>
+> | | 好处 | 局限 |
+> |---|---|---|
+> | **认证体系**（如 ISO 45001） | p188–190 | p191 |
+> | **非正式体系**（如按 HSG65 自建、不认证） | p193–194 | p194 |
+
+> ⭐⭐⭐ 认证体系的好处（p188–190），分四组记：
+> - **领导和结构**：领导参与看得见；方针保持更新；职责明确；管理变更
+> - **风险控制**：风险意识提高；资源分配到位；嵌入合规检查、确保安全作业；管理承包商（审查、沟通、监督）；新员工培训更容易
+> - **监测和改进**：持续改进；主动监测增加；记录和数据分析；发现趋势；定期审核；事故调查找根本原因；防止事故重复
+> - **商业好处**：**投标**（常常是申请认证的首要原因）；降低事故成本；减少停工；守法；相关方信任；声誉（士气、离职率、招人）；新现场更容易并入；应急程序更完善
+
+> ⭐⭐⭐ 认证体系的局限（p191）：成本（每年复审）；时间和资源；官僚作风、文件过多；**打勾心态**（为过审而突击打扫、补文件）；**虚假的安全感**；**不保证守法**；对小型低风险企业**不相称**。
+
+> ⭐⭐ 非正式体系（p193–194）：
+> - 好处：灵活；省钱（没有认证费）；简单；务实（关注日常风险控制）；**针对本组织**（tailored）
+> - 局限：缺乏可信度（客户、监管、供应链不认可）；做法不统一；法律风险（漏掉法定义务）；**依赖个别人**；**缺乏独立监督**；持续改进弱；没有过审压力，更新动力小；没有标准可对照，难以对标（benchmark）
+
+> ⭐⭐⭐ 教材 p190 的例题：说服高层采用 ISO 45001 认证（10 分）。答题方向：
+> - 从「好处」四组里挑 12 个点，**每点结合场景**（场景里客户要不要认证？事故多不多？记录全不全？）
+> - 可以先承认起步的困难（initial hurdles，p188），再说明好处更大，更有说服力
+> - 写「说服」类题，参考 mock_exams.md 第二部分第 6 条：先写预防和合理性，再列好处
+
+> ⚠️ 易错：
+> - 不要写「认证能消除所有事故」或「认证保证守法」，教材 p191 明确说不保证
+> - 非正式体系**不等于**没有体系：它也可以按 HSG65 的 PDCA 来做，只是没有第三方认证（p193）
+
+> English:
+> - A certified system is assessed by an accredited auditor, which gives clients independent assurance and can help the organisation win tenders.
+> - However, certification can be costly and bureaucratic, and it does not guarantee that risks are controlled in practice.
+> - An informal system is flexible and cost-effective, but it may rely heavily on a few individuals and lacks independent oversight.
+
+### Q:You have convened a meeting to persuade senior management to implement a certified ISO45001 OH&S Management System. What arguments could you use to persuade them to do this? (10)
 
 - Note: You should support your answer, where applicable, with relevant information from the scenario.
 
-# 2.05 The General Statement of Policy
+## 2.5 The General Statement of Policy（教材 p195–210）
+
+### 视频练习截图（Claude 整理）
+
+![2.5 视频练习：MetroPrint 场景（没有书面方针）](img/2.5-quiz-metroprint-scenario.png)
+
+![2.5 视频练习：为什么要写方针](img/2.5-quiz-metroprint-answers.png)
+
+> 视频练习要点（MetroPrint：为什么要书面方针）：
+> - ✅ 法律要求；✅ 写明管理层对安全的承诺；✅ 让经营决策考虑安全
+> - ❌「消除所有事故」：又是干扰项，和 2.4 视频一样，不要写绝对的说法
+
+![2.5 视频练习：BrightBuild 目标场景](img/2.5-quiz-brightbuild-objective-scenario.png)
+
+![2.5 视频练习：这个目标为什么无效](img/2.5-quiz-brightbuild-objective-answers.png)
+
+> 视频练习要点（BrightBuild：「改善安全文化、减少事故」这个目标为什么无效）：
+> - ✅ 没有具体目标和行动；✅ 没有征求员工意见；✅ 不可衡量；✅ 不清楚谁负责
+> - ❌「用邮件传达」本身不是问题
+> - 对应教材：目标要 SMART（p201–202），要有负责人（owner，p201），要考虑员工的意见（p201）
+
+![2.5 视频练习：Oakridge Engineering 场景](img/2.5-quiz-oakridge-scenario.png)
+
+![2.5 视频练习：Oakridge 方针哪里无效](img/2.5-quiz-oakridge-answers.png)
+
+> 视频练习要点（Oakridge：方针哪里无效）：
+> - ✅ 传达不到位（员工知道有方针，但不知道写了什么）；✅ 过时（五年前签的，公司已经换了总部、收购了水电公司）；✅ 不清楚谁负责（经理以为安全是安全顾问的事）
+> - ❌「由总经理签字」和「张贴、可以看到」是**做得好的地方**，不是问题
+> - 评价类题目要正反两面都写
+
+![2.5 视频练习：职责归类](img/2.5-quiz-roles-directors-managers-hs-team.png)
+
+> 视频练习要点（谁负责什么，2.6 的预习）：
+> - **董事**：分配资源和时间；制定方针和目标
+> - **直线经理**：落实和执行方针；安全地组织工作
+> - **安全团队**：为经理和董事提供建议；实施和监测体系
+
+![2.5 视频练习：实际安排为什么要写下来（我的答案）](img/2.5-quiz-arrangements-written-my-answer.png)
+
+![2.5 视频练习：实际安排为什么要写下来（参考答案）](img/2.5-quiz-arrangements-written-sample-solution.png)
+
+> 视频练习要点（实际安排为什么要写成书面，7 个理由）：
+>
+> | 课程参考答案（关键词） | 教材 2.7 p251–252 的对应理由 |
+> |---|---|
+> | 以后可以查阅（future） | 延续性：员工离职时知识不流失 |
+> | 作为培训的基础（training） | 延续性：新员工能很快了解做法 |
+> | 沟通和执行一致（consistency） | 清晰和一致 |
+> | 内部标准，便于审核（standard） | 作为监测和审核的标尺 |
+> | 证明体系有效，被起诉或索赔时可作辩护证据（evidence） | 问责；守法证据 |
+> | 有助于获得 ISO 45001 等认证（accreditation） | 认证 |
+> | 证明遵守法律（legal） | 守法证据 |
+>
+> - ⚠️ 课程的自动反馈按**关键词**判分。我之前按教材 p251–252 给你的 7 点，意思基本覆盖了，但**用词不同**，所以只命中了 consistency 和 accreditation。考试时按考官人工判分，意思对就行，不过参考答案里的「**作为培训的基础**」和「**被起诉时可作辩护证据**」是教材没有明写的，可以补进答案。
+
+### 2）考试重点（Claude 补充）
+
+> ⭐⭐⭐ 考试大纲对应：GIC1 学习成果 2.1–2.2「Recognise the key components of an effective health and safety policy」。官方样卷 Task 3（方针落实，10 分）就考这一节。
+
+> ⭐⭐⭐ 骨架：方针的四个组成部分（p195）
+> 1. **Statement of general policy 总方针声明**：组织的总体目标和承诺（2.5）
+> 2. **Roles and responsibilities 职责**：谁负责落实（2.6）
+> 3. **Practical arrangements 实际安排**：用什么制度和程序管理风险（2.7）
+> 4. **Keep it current 保持更新**：定期回顾（2.8）
+
+> ⭐⭐⭐ 有效方针的六个特征（p198，记住这张清单就能对照场景找问题）：
+> 1. 设定总体目标和可量化的指标（p200–204）
+> 2. 考虑技术选项（p204）
+> 3. 与组织的需要相称（p205）
+> 4. 考虑财务、运营和业务要求（p206）
+> 5. 由最高管理层签字（p207–208）
+> 6. 在决策中发挥重要作用（p209）
+
+> ⭐⭐ 总方针声明的作用（p198–199）：表明管理层的承诺（签字、公开张贴）；指导决策（违背方针的决定可以被质疑）；为目标和指标搭框架；书面传达承诺；法律要求（C155、R164，给检查员的证据）；衡量绩效的标尺（are we doing what we promised?）；支持定期回顾（避免方针被闲置）。
+
+> ⭐⭐⭐ 目标的要求（p200–201）：
+> - 一次性目标 vs 持续目标（p200）
+> - **全体高层必须认同**，否则就是空头支票；宁可降低目标（p200）
+> - 新法律要求要设守法目标；目前不守法就设紧急目标（p200）
+> - 针对**主要**危害和风险，不为低风险定目标（p201）
+> - 现实可行，考虑资金、时间和能力（p201）
+> - 考虑员工的意见，即使不完全有道理，也值得回应（p201）
+> - 分短期（高优先、quick wins）和长期（大投资，可能几年）（p201）
+> - 有实施计划，每个目标有负责人（owner），需要配合的人列为共同负责人（co-owner）（p201）
+
+> ⭐⭐⭐ SMART（p201–202）：教材说 SMART 没有统一版本，教材用的是：
+> - **S**pecific 具体：「每个部门每周做 1 次安全检查」，而不是「多做检查」
+> - **M**easurable 可衡量：要有数字
+> - **A**chievable 可实现：有足够的资金和实际支持
+> - **R**easonable 合理：投入和收益相称（例：为了消除纸割伤给全员发手套，不合理）
+> - **T**imebound 有期限
+
+> ⭐⭐⭐ 为什么要设定目标（p203–204，对应 QA 里的 10 分题）：明确优先事项；知道是否成功；追踪进展；让人有责任感（ownership）；可以问责，与绩效考核、奖惩挂钩；可以逐步提高，实现持续改进；能发现趋势（例：80% 的事故来自同一个原因）。也要知道目标的缺点：常不受欢迎、需要管理层支持、不现实的目标带来压力。
+
+> ⭐⭐ 与组织需要相称（p205）：大而复杂、高风险的组织需要复杂的体系；小而简单、低风险的只需简单的体系。承诺要具体、针对本组织，不要从网上抄；用简单的语言写，不要写成法律条文。
+
+> ⭐⭐ 考虑业务要求（p206）：教材批评「零伤害」「安全是最高优先」的说法（零伤害等于零风险，做不到）。好的方针承认利润、运营、质量和安全同等重要。
+
+> ⭐⭐⭐ 由最高管理层签字（p207–208，对应 QA 里的 3 分题）：通常是总经理、老板、CEO、COO；签字让高层知道并认可方针；让方针有权威和可信度；员工和经理更愿意尊重和执行。案例：临时 CEO 拒绝签字，改由财务总监签，结果他待了 3 年，一直想降低安全标准。
+
+> ⭐⭐⭐ 有效的方针（p209–210，对应 QA 里的 5 分题）：在决策中被「活出来」；传达给所有员工和承包商；简单易懂；积极监测落实情况；经理和主管积极执行；明确谁负责落实；有足够资源；保持最新。
+
+> ⚠️ 易错：
+> - 「零伤害」「消除所有事故」不是好目标，也不是写方针的理由
+> - 方针由高层签字、张贴出来，是**做得好**的地方，评价题里要写成正面的点
+> - 2.5 的「实际安排为什么要写下来」的详细理由在 2.7（p251–252），p195 只介绍它是方针的第三部分
+
+> English:
+> - The policy should be signed by the managing director to show senior management's commitment and give the policy authority.
+> - Objectives should be SMART and have a named owner responsible for implementation.
+> - The policy is ineffective because it has not been reviewed for five years and does not reflect recent changes in the organisation.
+
+### Q:Explain what the organisation could do to improve the effectiveness of its health and safety policy in improving health and safety performance. (5)
+
+### Q:Prepare notes on why the organisation should consider setting health and safety targets. (10)
+
+### Q:Explain why the Managing Director should sign the health and safety policy statement. (3)
+
+## 2.6 Roles and Responsibilities of People Within the Organisation（教材 p211–247）
+
+### 视频练习截图（Claude 整理）
+
+![2.6 视频练习：Riverside Shopping Centre 场景](img/2.6-quiz-riverside-scenario.png)
+
+![2.6 视频练习：为什么要明确职责](img/2.6-quiz-riverside-answers.png)
+
+> 视频练习要点（Riverside：为什么要明确安全职责）：
+> - ✅ 可以问责（没做的事有人负责）；✅ 避免重复或空白（事故由谁跟进）；✅ 满足提供信息和指示的法律义务
+> - ❌「不再需要班前会和安全简报」：干扰项，明确职责不能代替沟通
+> - 场景证据：清洁主管说报告先交给保安，保安以为该由维修部负责 → 扶梯故障报告了也没人跟进 = 职责不清导致的**空白（gap）**
+> - 对应教材：分配职责的五个理由（p213–214）
+
+![2.6 视频练习：Crescent Theatre 场景](img/2.6-quiz-crescent-theatre-scenario.png)
+
+![2.6 视频练习：职责管理哪里无效](img/2.6-quiz-crescent-theatre-answers.png)
+
+> 视频练习要点（Crescent Theatre：职责管理哪里无效）：
+> - ✅ 经理以为日常合规是安全团队的事（"Pass it on to the H&S team"）
+> - ✅ 工人不清楚自己的职责，等人来告诉他们（"leave safety enforcement to the specialists"）
+> - ✅ 高层以为安全文化是安全团队的责任（"fix the H&S culture… it's your job"）
+> - ❌「演出前做风险评估」「安全团队既提建议也监测落实」是**正常、做得好的**，不是问题
+> - 核心：安全顾问只**提建议**，落实的责任在直线经理，最终责任在高层（p220、p227）
+
+![2.6 视频练习：MetroServe 场景](img/2.6-quiz-metroserve-scenario.png)
+
+![2.6 视频练习：经理怎样确保职责落实](img/2.6-quiz-metroserve-answers.png)
+
+> 视频练习要点（MetroServe：经理怎样确保大家履行职责）：
+> - ✅ 提供合适的设备（没有梯子 → 站在转椅上）
+> - ✅ 尽快处理隐患报告，并把结果反馈给工人（报告没回音 → 工人不再报告 = 反馈环断了）
+> - ✅ 多到现场（主管大部分时间在总部做文书）
+> - ✅ 保证人手足够，能安全完成工作（保安为赶时间跳过防火门检查）
+> - ❌「专注于按时完成客户任务，间接提高士气」：生产压力压过安全，正是问题本身
+> - 对应教材：确保人人履行职责（p242–244）
+
+![2.6 教材案例：咖啡馆沟通不畅](img/2.6-case-cafe-poor-communication.png)
+
+> 案例要点（p218）：经理发现漏水没有正式报告 → 老板请了承包商却没告诉经理 → 经理没向承包商和员工交底，没隔离区域 → 顾客滑倒受伤。三处沟通断点，任何一处做到就能避免。**官方考试反馈里的 Task 2 也是咖啡馆场景，考的就是这一节。**
+
+### 2）考试重点（Claude 补充）
+
+> ⭐⭐⭐ 考试大纲对应：评估标准 2.2「Discuss the main ingredients of health and safety management systems that make it effective – general policy, **organisation**, arrangements」。2.6 就是方针的第二部分 organisation（谁负责）。和 1.6 董事、经理、主管的职责（p84–88）连起来复习。
+
+> ⭐⭐⭐ 官方考试反馈（OBE Learner Feedback，Task 2，10 分）
+> 题目：*Comment on the effectiveness of roles and responsibilities in relation to health and safety management at the café.*
+> Note：只写职责，**不要写安全管理体系，也不要写法律义务**；大部分得分点来自场景。
+> 考官说多数人失分的原因：
+> 1. 只列出「某个角色应该承担哪些职责」
+> 2. 只写「理想情况下应该怎么做」
+> 3. 没有评价 **effectiveness**（做到没有、做得好不好）
+> 4. 无视 Note，去写方针、调查等体系内容
+>
+> 得分写法：角色（老板 = 雇主，经理 = 直线经理，工人）→ 场景里他做了什么、没做什么 → 所以有效／无效。
+> 例：老板把职责交给经理并告诉了他，**但没有确认经理理解自己的职责** → 无效。
+
+> ⭐⭐⭐ 答题骨架：按角色逐个评价（每个角色找「做到的」和「没做到的」）
+>
+> | 角色 | 应该做什么（教材页码） | 场景里常见的失败证据 |
+> |---|---|---|
+> | **董事／高层** | 定方向、签方针、给资源（钱、人、时间、培训）、以身作则、监测和问责；可以下放任务，**不能下放问责**（p220–223） | 削减预算和人手；拒绝主管请假去培训；只看事故数；把安全文化推给安全团队 |
+> | **中层经理** | 评估本部门风险、更新风险评估和程序、安排监督、识别培训需求、层层传达、与员工协商、主动监测、调查未遂事故（p224–226） | 风险评估多年没更新、太笼统；说「旺季没时间」不调查未遂事故；指责工人 |
+> | **直线经理／主管** | 讲清要求、以身作则、培训和指示、监督、按能力分配任务、巡查、调查、纠正违规、**把处理结果反馈给工人**、平衡生产压力、向上汇报（p227–229） | 很少到现场；自己不戴 PPE；对违规视而不见；把问题推给安全团队 |
+> | **工人** | 照顾自己和他人的安全；配合雇主；按程序作业、参加培训、正确使用 PPE；不用坏设备；报告隐患、未遂事故和工伤（p230–232） | 赶时间超速；抄近路；被老员工怂恿不戴手套；不报告未遂事故 |
+> | **承包商** | 证明能力、提交 RAMS、熟悉现场规定、隔离作业区、遵守动火等许可、管理分包商、与客户协调、报告事故（p233–237） | 堵住消防通道；化学品无人看管；梯子损坏还在用；没有现场监督 |
+> | **安全顾问** | **提建议、监测**，不是负责落实的人（p214、p217） | 经理和高层把所有安全工作推给顾问；顾问职位太低，没有话语权 |
+
+> ⭐⭐⭐ 为什么要分配职责（p213–214，5 个理由）：
+> 1. **问责**：每个人知道自己该做什么，没做到可以追究
+> 2. **守法**：法律给雇主、经理、员工都设了义务，要拆成具体职责才能落实；雇主还有提供信息、指示和培训的义务
+> 3. **激励**：清楚的职责给人目标和方向
+> 4. **绩效考核**：职责可以和考核挂钩，不定义职责就无从判断做得好不好
+> 5. **避免混乱、重复和空白**：两个经理都以为对方在做检查，结果谁都没做
+>
+> 另外：职责要与**权限和能力相称**，要**写下来、传达清楚、情况变化时更新**（p214）。
+
+> ⭐⭐⭐ 沟通渠道和反馈环（p215–218）
+> - 沟通要**上下、横向**都通：高层向下传达，工人向上报告，部门之间互通
+> - **反馈环**：工人报告 → 经理处理 → **把结果告诉工人**。最后一步没做，工人觉得被忽视，以后就不报告了（p216）
+> - 组织架构图里看汇报关系：安全人员职位太低、对经理只有**虚线** → 没有权威；没有通往老板的正式渠道 → 声音到不了高层（p217）
+> - 改进：安全委员会（有员工代表参加）、班前会、直接向总经理汇报（p217）
+
+> ⭐⭐⭐ 怎样确保大家真正履行职责（p242–244，「改进／建议」类题目直接用）
+> 原则：出了问题，**先查体系和支持，不要只怪个人**。
+> - 职责可以完成：时间够，不和其他任务冲突
+> - 给资源：工具、设备、预算、人手
+> - 给学习时间：允许主管请假考安全证书
+> - 有效的培训：确认员工真的听懂了，考虑语言和读写能力
+> - 文件保持更新，程序简单
+> - 有人可以咨询（安全顾问、称职的经理、外部顾问）
+> - 高层以身作则、明确期望、按能力分配任务
+> - 消除对责备的恐惧；制止老员工的负面同伴压力
+> - 不让生产目标压过安全
+> - 监督（新员工要更密切）；确认安全信息真的传达到了
+> - 协商并关闭反馈环；员工反映健康问题要立即处理
+> - 检查绩效（检查、审核、巡查）；问责并表扬安全行为；奖励制度不能打击报告
+
+> ⚠️ 易错：
+> - 安全顾问**提建议**，落实的责任在直线经理，最终责任在高层。场景里「交给安全团队处理」就是失分点要抓的问题
+> - 董事可以**下放任务**，但**不能下放问责**（p220）
+> - 评价类题（comment on effectiveness）要正反两面都写：签了方针、张贴、做了风险评估、定期开会，都是**做得好**的点
+> - 英国法律（HSWA s37、Corporate Manslaughter Act）读懂即可，答题不写法条
+
+> English:
+> - The owner delegated health and safety responsibilities to the manager but did not check that the manager understood them, so the arrangement was ineffective.
+> - Managers assumed the H&S team was responsible for day-to-day compliance, whereas the H&S team should only advise; line managers are responsible for implementation.
+> - Workers reported near misses but never received feedback, so the feedback loop was not closed and they stopped reporting.
+> - Directors can delegate tasks, but they cannot delegate their accountability for health and safety.
+
