@@ -1172,3 +1172,9 @@ QA.md
 ![2.6 教材案例：咖啡馆沟通不畅](img/2.6-case-cafe-poor-communication.png)
 
 > 案例要点（p218）：经理发现漏水没有正式报告 → 老板请了承包商却没告诉经理 → 经理没向承包商和员工交底，没隔离区域 → 顾客滑倒受伤。三处沟通断点，任何一处做到就能避免。**官方考试反馈里的 Task 2 也是咖啡馆场景，考的就是这一节。**
+
+## 2.07 Practical Arrangements for Making it Work
+
+### Q:Based on the scenario only, what practical arrangements are currently in place to ensure the effectiveness of the health and safety policy?
+
+## 2.08 Keeping it Current

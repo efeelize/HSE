@@ -3018,6 +3018,17 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 - Understanding Site Rules: Familiarising themselves with the client's site-specific hazards (e.g., reviewing the site asbestos register, underground service plans, or traffic management routes).（p234）
 - Passing on Information: Ensuring that all site rules, client requirements, and hazard information are explicitly passed down to every tier of the supply chain.（p236）
 
+# 2.07 Practical Arrangements for Making it Work
+
+# 2.08 Keeping it Current
+
+
+
+
+
+
+
+
 # 读懂即可的词（不用于答题表达）
 
 > 读教材遇到只需读懂、答题不用的词，加到这张表里，「课」写所在课号。
