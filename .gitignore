@@ -1,0 +1,10 @@
+# Ignore everything by default
+*
+
+# Track .gitignore, the three notes, and img/
+!.gitignore
+!HSE_eng.md
+!QA.md
+!mock_exams.md
+!img/
+!img/**
