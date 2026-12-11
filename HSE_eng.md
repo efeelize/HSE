@@ -1569,17 +1569,48 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 ## ⭐⭐⭐ Risk Assessment and Method Statement (RAMS) 风险评估与施工方案
 
-> 考试里怎么用：**RAMS** 通常指承包商针对具体任务准备的一组文件：**Risk Assessment** 识别任务中的危害、评估风险并确定控制措施；**Method Statement** 说明工作将按什么步骤、使用什么设备和控制措施安全完成。开工前，承包商应提交 RAMS，客户应审查并确认其适合现场和具体作业。场景里出现承包商作业 → 检查有没有提交 RAMS、客户有没有审查、RAMS 是否针对现场、现场是否按 RAMS 执行。
-
-> English: The contractor must assess the risks of the task and provide a written method statement explaining how the work will be carried out safely.
+> 考试里怎么用：**RAMS** 通常指承包商针对具体作业任务提交的一组配套文件：**Risk Assessment** 识别危害、评估风险并定控制措施；**Method Statement** 说明具体按什么步骤、用什么设备和控制措施安全施工。考试中主要围绕“**交、审、改、查**”四个环节出题：
+>
+> **题型 1：承包商预选与开工前计划（1.10、2.6，p127、p133、p234）**
+> 场景：承包商进场就干活，没交方案；或只交了一份从网上/旧项目抄来的通用模板（generic）。
+> 逻辑：缺少针对本现场和具体任务的 RAMS → 无法确保控制措施合适 → 开工前必须提交并由双方审查商定（agreed）。
+> *The contractor should submit a task- and site-specific RAMS for the client to review and agree before work starts.*
+>
+> **题型 2：流于形式（只收不看）或现场不执行（1.10，p137–140）**
+> 场景：客户把 RAMS 收进文件夹归档（tick-box），根本没看里面写的隔离区要求；或现场施工时承包商自己没按 RAMS 做，客户也没人检查。
+> 逻辑：有文件 ≠ 现场安全 → 客户不仅要认真审查内容，施工中还必须定期核查承包商是否按商定的 RAMS 作业。
+> *The client treated the RAMS as a tick-box exercise without reading them, and failed to check on site that the contractor was following the agreed method statement.*
+>
+> **题型 3：工作范围变化（Scope creep，1.10，p141）**
+> 场景：原定在室内布线，中途临时加派去屋顶作业，却仍用原来的 RAMS。
+> 逻辑：作业环境与危害改变 → 原 RAMS 失效 → 必须先停下新任务，重新评估并修订 RAMS 后再复工。
+> *Because the scope of work changed, the original RAMS were no longer valid, so work should be stopped until the RAMS are reviewed and updated.*
+>
+> **题型 4：审批人员的能力与培训（3.03，p299、p303）**
+> 场景：让不懂技术或没受过相关培训的经理/主管去审查并签批高风险作业的 RAMS。
+> 逻辑：审批人看不出方案漏洞 → 危险方案被放行 → 负责审查和批准 RAMS 的人员必须接受专项培训，不具备能力时应咨询专业人员。
+> *Managers responsible for reviewing and approving complex RAMS should be trained to identify gaps and verify that the proposed controls are adequate.*
 
 > 常见搭配：
-> - **review / agree the RAMS** 审查／商定 RAMS
+> - **submit / review / agree / approve the RAMS** 提交／审查／商定／批准 RAMS
+> - **task- and site-specific RAMS** 针对具体任务和现场的 RAMS
 > - **follow the agreed method statement** 按商定的施工方案作业
+> - **treat RAMS as a tick-box exercise** 把 RAMS 当成走过场打勾存档
 
-> ⚠️ 易混：**Risk Assessment** 主要回答“有哪些危害和风险、怎样控制”；**Method Statement** 主要回答“具体按什么顺序和方法安全地做”。两者互相配合，但不是同一份内容的两个名字。
+> ⚠️ 易混：
+> - **Risk Assessment vs Method Statement**：RA 回答“有什么危害、风险多大、怎么控”；MS 回答“按什么顺序、方法、设备一步步安全完成”。两者配合使用，不是同一份东西的两个名字。
+> - **RAMS vs Project-specific safety and health management plan**：RAMS 针对**具体任务**；后者针对**整个项目**的总体安全健康管理计划（1.10，p118）。
 
-- **Studybook 原句**：The contractor must assess the risks of their specific tasks and provide a written method statement detailing how the job will be done safely.（新版教材 p127）
+> 笔记关联：
+> - ⭐⭐ Scope creep 工作范围蔓延（1.10）：任务一变，RAMS 必须重审
+> - ⭐⭐ A generic document 通用文件（1.10）：RAMS 必须是 site-specific，不能套模板
+> - ⭐⭐⭐ Tick-box mentality 打勾心态（2.4）：p137 收了 RAMS 不看就是典型打勾心态
+> - ⭐⭐ Vetting 审查（1.9）：预选时要看承包商以往类似项目的 RAMS（p128）
+
+- Risk Assessments and Method Statements (RAMS): The contractor must assess the risks of their specific tasks and provide a written method statement detailing how the job will be done safely.（p127）
+- Failure to Review RAMS: The client treated the collection of Risk Assessments and Method Statements as a purely administrative tick-box exercise.（p137）
+- Checking RAMS Compliance: Management must routinely check that the contractor is actively following their own agreed Risk Assessments and Method Statements (RAMS)...（p140）
+- Reviewing and Approving RAMS: Training on how to properly check and sign off complex Risk Assessments and Method Statements given by internal teams or outside contractors.（p299）
 
 ## ⭐⭐ Pre-approved list of contractors 预先批准的承包商名单
 
@@ -2441,36 +2472,51 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 - To get a system certified, an organisation must work with an accredited auditor.（p188）
 - …which follow a structured, standardised framework and are verified by accredited auditors.（p187）
 
-## ⭐⭐ It embeds compliance checks 把合规检查嵌入（日常工作）
+## ⭐⭐ Embed [ɪmˈbed] 把……嵌入／融入（体系、日常工作、文化）
 
-> 考试里怎么用：注意断句是 embeds compliance checks（把合规检查固定为体系里的环节），不是偶尔查一次。用于说明认证体系能让安全作业制度在一线真正得到执行。compliance checks 属于 PDCA 的 Check，执行安全作业制度属于 Do。
+> 考试里怎么用：核心含义是把安全要求、合规检查或安全行为“真正嵌进日常运行里”，而不是停留在纸面或口头上（与 *tick-box exercise*、*afterthought* 相反）。常用两种考场结构：**embed A into B**（把 A 融入 B）和 **embeds compliance checks**（把合规检查固定为日常环节）。
 >
-> **题型 1：说服管理层申请认证**
-> 场景：工人常为了赶产量拆防护罩，主管睁一只眼闭一只眼。
-> 逻辑：体系里有固定的检查 → 现场真的按制度做 → 减少走捷径。
-> *A certified system embeds compliance checks, so supervisors would routinely confirm that machine guards are in place and workers would be less likely to take unsafe shortcuts.*
+> **题型 1：说服管理层申请 ISO 45001 认证（2.4）**
+> 场景：工人常为赶产量拆防护罩，主管睁一只眼闭一只眼。
+> 逻辑：认证体系把合规检查嵌入日常（embeds compliance checks）→ 主管例行核查安全作业制度（Do）是否落实（Check）→ 减少一线走捷径。
+> *A certified system embeds compliance checks, so supervisors routinely confirm that machine guards are in place and workers are less likely to take unsafe shortcuts.*
 >
-> **题型 2：按 PDCA 评价体系**
-> 2.3 的 Northwood 案例（p184–185）正好相反：操作工拆防护罩、主管默许、月检取消，就是没有嵌入合规检查的后果。
+> **题型 2：按 PDCA 评价体系漏洞（2.3 Northwood 案例，p184–185）**
+> 场景：操作工拆防护罩、主管默许、月度检查被取消。
+> 逻辑：没有把检查环节嵌入日常流程 → 缺乏 Check → 违规变成常态，事故早晚发生。
+> *Monthly checks were cancelled and unsafe shortcuts were ignored, showing that compliance checks were not embedded into daily supervision.*
 >
-> **题型 3：认证体系的局限**
-> 检查流于形式（tick-box，p191）。
-> *Compliance checks may become a tick-box exercise if supervisors sign forms without looking at how the work is actually done.*
+> **题型 3：认证体系的局限（2.4，p191）**
+> 场景：检查表天天打勾“合格”，现场电缆依然满地拖。
+> 逻辑：虽然名义上嵌入了检查，但流于形式（tick-box exercise），没有真正改善现场安全。
+> *Compliance checks may become a tick-box exercise if supervisors tick forms without checking how work is actually done.*
+>
+> **题型 4：公司治理、职责与培训落地（2.6、3.02、3.03）**
+> 场景：安全只归安全部门管，或新员工只做过一次入职培训、日常工作依旧我行我素。
+> 逻辑：安全应融入公司治理结构、各层级日常实践与持续培训（embedded into governance / everyday practice），才能固化安全文化。
+> *Health and safety should be embedded into everyday practice and business decisions, rather than treated as an afterthought.*
+> *Regular training helps embed safe behaviours into the workforce over time.*
 
 > 常见搭配：
-> - embed something into the system / culture 把……融入体系／文化
-> - compliance checks / compliance monitoring 合规检查／合规监测
+> - embed A into B / be embedded into B 把 A 融入 B（如 *embed safety into everyday practice*）
+> - embed compliance checks 把合规检查固定为日常环节
+> - embed safe behaviours / a culture of learning 培育并固化安全行为／学习文化
 > - on the shop floor 在一线现场
 > - take shortcuts / cut corners 走捷径、偷工减料
-> - enforce safe working 确保安全作业得到执行
+
+> ⚠️ 易错：语法上 `embed` 是及物动词，考试时要写 **embed [A] into [B]** 或被动 **is embedded into [B]**，不要写成不带宾语的 `It embeds into...`。此外，写“嵌入了检查”后，还要看现场是否真执行，避免陷入 *tick-box*。
 
 > 笔记关联：
-> - ⭐⭐ Cutting corners 走捷径（1.9）：和原句的 unsafe shortcuts 同义
-> - ⭐⭐⭐ Monitoring / Supervision / Inspection / Audit（1.6）：compliance checks 在现场的具体做法
-> - Compliance in practice 合规做法（1.4）
-> - ⭐⭐ Practise what they preach 以身作则（1.7）：也用到 shop floor
+> - ⭐⭐ Cutting corners 走捷径（1.9）：与 *unsafe shortcuts* 同义
+> - ⭐⭐⭐ Monitoring / Supervision / Inspection / Audit（1.6）：*compliance checks* 的具体手段
+> - ⭐⭐⭐ Tick-box mentality（2.4）：检查流于形式的反面
+> - Afterthought（3.02）：*embedded into everyday work* 的反义对比
 
 - Enforces Safe Working: It embeds compliance checks to ensure that Safe Systems of Work are actually followed on the shop floor, preventing unsafe shortcuts.（p189）
+- Ensuring health and safety is embedded into main governance structures...（p221）
+- ...embedded into everyday practice.（p227）
+- Training therefore plays a central role in improving health and safety culture. It helps embed safe...（p286）
+
 
 ## ⭐⭐ False sense of security 虚假的安全感
 
@@ -3018,11 +3064,11 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 - Understanding Site Rules: Familiarising themselves with the client's site-specific hazards (e.g., reviewing the site asbestos register, underground service plans, or traffic management routes).（p234）
 - Passing on Information: Ensuring that all site rules, client requirements, and hazard information are explicitly passed down to every tier of the supply chain.（p236）
 
-# 2.07 Practical Arrangements for Making it Work
+# 2.7 Practical Arrangements for Making it Work（教材 p248–252）
 
-# 2.08 Keeping it Current
+# 2.8 Keeping it Current（教材 p253–255）
 
-# 3.01 Health and Safety Culture
+# 3.1 Health and Safety Culture（教材 p263–276）
 
 ## ⭐⭐⭐ Reprisals [rɪˈpraɪz(ə)lz] 报复、打击报复
 
@@ -3073,9 +3119,337 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - Social ostracism for safe behaviour: Excluding individuals from group activities or informal gatherings because they follow safety protocols can pressure them to change their behaviour to regain social acceptance. This can result in people working unsafely or breaking safety procedures in order to “fit in” with their colleagues.（p275）
 
-# 3.02 Management Commitment and Leadership Involvement
+# 3.2 Management Commitment and Leadership Involvement（教材 p277–285）
 
+## ⭐⭐⭐ Moral implications ['ɪmplɪˈkeɪʃnz] 道德层面的影响、道德后果
 
+> 考试里怎么用：1.1（道德理由）和 3.01/3.02（说服管理层改善安全文化，p277）的核心表达。常和 legal implications、financial implications 并列使用，用来从三个维度说服高层重视安全。
+>
+> **题型：说服管理层重视安全／改善安全文化（Element 1.1、Element 3）**
+> 场景：管理层以预算紧、赶工期为由忽视安全隐患，或认为出了事故有保险兜底。
+> 逻辑：指出忽视安全会带来严重的道德后果（员工受伤害、家人承受痛苦、违背社会对雇主保护员工的基本期望）→ 管理层有道义做正确的事、保护好员工（doing the right thing and looking after people）。
+> *Management should consider the moral implications of poor health and safety, as workers should not suffer injury or ill health simply for going to work.*
+> *To persuade senior management, the adviser should explain the moral, legal and financial implications of failing to improve the safety culture.*
+
+> 常见搭配：
+> - moral / legal / financial implications 道德／法律／财务层面的影响
+> - advise on the moral implications 就道德后果提出建议
+> - do the right thing and look after your people 做正确的事、照顾好员工
+> - pain and suffering to workers and their families 给工人及其家庭带来的痛苦
+
+> ⚠️ 易错：题目如果明确只问 moral reasons / moral implications，千万不要把“罚款、起诉、停产损失”写进去；只写人身伤害、痛苦、道德责任与社会期望。
+
+> 笔记关联：
+> - 1.1 Moral Expectations（p11–13）：Underpin / Compassion / Societal
+> - 1.2 Financial Costs / 1.3 Legal Reasons：与 financial、legal implications 配套使用
+
+- Advise on the moral implications. It’s about doing the right thing and looking after your people.（p277）
+- Use legal, moral, and financial arguments to make your case for better health and safety.（p277）
+
+## ⭐⭐⭐ Disciplinary procedures  纪律处分程序
+
+> 考试里怎么用：3.02 改善安全文化（p283–285）与 Element 4 事故调查处理（p648）的核心考点。用来评价组织对违规行为的处理是否公平、有效，或提出“什么时候该用、怎么用”的建议。
+>
+> **题型 1：评价安全文化／处理违规行为（3.02）**
+> 场景 A（滥用处分）：工人没受过培训、缺少设备或因赶工期出错，管理层直接处分工人。
+> 逻辑：体系与资源没到位就罚工人 → 造成恐惧与责备文化（blame culture）→ 工人隐瞒险兆；处分只能作为最后手段（last resort），应先查培训、设备与监督。
+> 场景 B（有章不循）：员工多次故意不戴 PPE 或绕过防护装置，经理或 HR 却纵容不管；或只罚工人不罚经理。
+> 逻辑：缺少公平一致的纪律执行 → 削弱安全标准；需在明确期望的前提下，一视同仁地按严重程度使用纪律处分。
+> *Disciplinary procedures should be used as a last resort after training, supervision and support have failed, or for reckless or wilful violations.*
+> *Disciplinary action must be applied fairly, consistently and proportionately across all levels, including managers, so that it reinforces safe standards rather than creating fear.*
+>
+> **题型 2：事故调查后的处理（Element 4，p648）**
+> 场景：事故后管理层只想追究“谁犯了错”来处分。
+> 逻辑：先区分是无心之失/管理缺陷（不该罚，要改体系），还是故意/鲁莽违规（该用纪律处分）。
+
+> 常见搭配：
+> - apply disciplinary procedures fairly and consistently 公平一致地执行纪律处分
+> - used as a last resort 作为最后手段
+> - proportionate to the seriousness of the breach 与违规严重程度相称
+> - reckless or wilful violations 鲁莽或故意的违规行为
+> - reinforce safe standards rather than create fear 强化安全标准而非制造恐惧
+
+> ⚠️ 易错：千万不要在培训、设备或监督明显缺失时直接建议“punish / discipline the worker”；先改管理体系，再谈处分。同时注意：董事也可以用纪律处分来对不履职的经理问责（2.6，p223）。
+
+> 笔记关联：
+> - ⭐⭐ Reinforce（3.02）：纪律处分的目的是强化安全标准（p283–284）
+> - ⭐⭐⭐ Reprisals（3.01）：公平处分 ≠ 打击报复报告问题的人
+
+- Disciplinary procedures have a role in supporting a positive health and safety culture, but they must be applied carefully and fairly. Their purpose is not to create fear but to reinforce safe standards of behaviour.（p283–284）
+- Last resort: Formal disciplinary action should be used only after positive approaches (training, coaching, reminders) have not led to improvement.（p284）
+- Reckless or wilful violations: Disciplinary procedures are entirely appropriate and necessary if the investigation uncovers reckless behaviour, wilful negligence, repeated intentional...（p648）
+- Consistency: Disciplinary measures should be applied fairly and consistently across the organisation.（p284）
+- Proportionality: The level of disciplinary response should match the seriousness of the breach.（p284）
+
+## ⭐⭐ Reinforce [ˌriːɪnˈfɔːs] 强化、巩固（信息／标准／文化）
+
+> 考试里怎么用：3.02 改善安全文化的高频动词，主要用在答题句的后半句（Explain），说明某项做法如何巩固安全意识或文化。
+>
+> **题型：如何改善安全文化／评价管理层措施的效果（3.02）**
+> 场景：高层以身作则戴 PPE、公开表扬安全行为、或公平公正地执行纪律处分。
+> 逻辑：具体做法（以身作则／表扬／公平纪律）→ 强化“安全很重要”的信号（reinforces the message / safe standards）→ 巩固正面安全文化，促使员工持续遵守。
+> *Managers wearing PPE consistently reinforces the message that health and safety is valued across the organisation.*
+> *Praising safe behaviour helps to positively reinforce the desired safety culture.*
+
+> 常见搭配：
+> - reinforce the message that... 强化“……”这一信息
+> - positively reinforce safe behaviour / the desired culture 正向强化安全行为／期望的文化
+> - reinforce safe standards 强化安全标准
+
+> ⚠️ 易错：不要和 `enforce`（强制执行）混用。`enforce rules` 是“执行规定”，`reinforce culture / standards` 是“巩固文化／强化标准”；反义词或负面效果可用 `undermine`（削弱）。
+
+> 笔记关联：
+> - Walk the talk（3.02）：高层言行一致能强化安全文化
+
+- This visible consistency reinforces the message that health and safety is not negotiable and is valued.（p279）
+- Celebrating successes and praising safe behaviours to positively reinforce the desired culture.（p280）
+- Their purpose is not to create fear but to reinforce safe standards of behaviour.（p283）
+- Used correctly, disciplinary procedures reinforce the importance of safe behaviour.（p284）
+
+# 3.3 Competent Workers（教材 p286–314）
+
+## ⭐⭐⭐ Agency workers / Agency staff  劳务派遣工、中介临时工
+
+> 考试里怎么用：横跨 Element 1（义务与审查）、3.03（入职与培训）、3.18（风险评估弱势群体）的高频场景角色。核心考法是“用工单位不能因为对方是临时派遣工就降低安全标准”。
+>
+> **题型 1：培训、入职与监督缺失（3.03、1.4）**
+> 场景：旺季找来几名劳务派遣工直接上手搬重物、开地牛或用机器，没做入职培训、没教安全操作方法，也没人看着。
+> 逻辑：派遣工不熟悉现场危害和规程 → 用工单位仍有责任提供免费培训、PPE、入职交底及充分监督，不能因“短期/中介人员”而省略。
+> *Although they are temporary agency workers, the employer still has a duty to provide a site induction, task-specific training and adequate supervision before they start work.*
+>
+> **题型 2：风险评估考虑人群（3.18）**
+> 场景：仓库同时有正式工和临时派遣工，但风险评估只写了正式工。
+> 逻辑：派遣工缺乏经验、不熟悉环境或存在语言障碍 → 风险更高 → 风险评估必须单独考虑他们，并采取针对性措施（如老带新、图示/翻译）。
+> *Temporary agency staff require special consideration in the risk assessment because they may be unfamiliar with the workplace, hazards and emergency procedures.*
+>
+> **题型 3：进场前审查（1.9、Element 4）**
+> 场景：直接叫中介派人来开叉车，却没核实对方有没有驾照或培训证明。
+> 逻辑：未做事前审查（vetting）→ 不胜任人员上岗引发事故。
+> *Agency workers should be properly vetted before starting work to confirm they have the required competence and licences.*
+
+> 常见搭配：
+> - temporary agency workers / staff 临时劳务派遣人员
+> - require special consideration 需要特别考虑
+> - provide induction, training and close supervision 提供入职培训、岗位培训与密切监督
+> - vet agency workers' competence 审查派遣人员的能力与资质
+> - pair agency workers with experienced staff 安排有经验的员工带教派遣工
+
+> ⚠️ 易错：不要在答案里顺着场景说“因为是中介派来的，所以由中介全权负责”；用工单位对现场工作环境、入职交底、任务培训和日常监督负有直接责任。
+
+> 笔记关联：
+> - ⭐⭐⭐ Inductions（1.1、3.03）：新人与派遣工上岗前必做入职培训
+> - ⭐⭐ Vetting（1.9，第 1455 行）：*the agency workers had not been properly vetted*
+> - ⭐⭐ Expectant mother / Lone worker（1.1、2.5）：同属风险评估需特别照顾的人群
+
+- Non-Compliance: Denying temporary agency workers the required safety training because they...（p120）
+- ...employees, agency workers, temporary workers, contractors, and even visitors if appropriate.（p291）
+- Think about who could be harmed and how: employees, agency workers, contractors, visitors...（p396）
+- ...temporary agency staff require special consideration because they may lack experience...（p489）
+
+## ⭐⭐⭐ Deterioration [dɪˌtɪəriəˈreɪʃ(ə)n] 恶化、下滑、退步（v. deteriorate）
+
+> 考试里怎么用：横跨 3.03（复训触发条件）、2.3/Element 4（安全标准下滑）和 3.22（急救 3P 原则之一）的高频核心词。
+>
+> **题型 1：何时需要复训（Refresher training，3.03，p292）**
+> 场景：员工几年前培训过，但最近检查发现不戴 PPE、走捷径变多，或者险兆/事故率上升。
+> 逻辑：安全标准或安全行为出现下滑（deterioration in standards / behaviours）→ 说明原有培训效果衰减或出现不良习惯 → 应及时安排复训与监督。
+> *A deterioration in safety standards and safe behaviours, shown by rising incidents or inspection findings, indicates that periodic refresher training should be provided.*
+>
+> **题型 2：急救的重要性与急救安排评价（3.22，p598、p605）**
+> 场景：现场没有足够急救员、缺少针对性急救包（如化学洗眼器/烧伤敷料），或等待救护车时间过长。
+> 逻辑：缺少及时有效的急救 → 无法阻止伤情在等待专业救援期间继续加重 → 应配齐培训过的急救员和合适设备，以防止伤情恶化（prevent deterioration）。
+> *Prompt first aid with suitable equipment is essential to prevent deterioration of the casualty's condition while waiting for emergency medical services.*
+
+> 常见搭配：
+> - a deterioration in standards / safety performance 安全标准／安全绩效下滑
+> - a deterioration of safe behaviours 安全行为退步
+> - prevent deterioration (of the casualty's condition) 防止（伤者病情）恶化（急救 3P 之一）
+> - deteriorating safety standards 不断恶化的安全标准
+
+> ⚠️ 易错：写“安全变差”时不要只写 `getting worse`，用 `a deterioration in standards` 或 `prevent deterioration` 更贴合教材得分表达；如果考场怕拼错 `deterioration`，在急救题里也可以写 `prevent the injury from getting worse`。
+
+> 笔记关联：
+> - ⭐⭐ At … intervals（2.2）：*refresher training* 复训
+> - ⭐⭐ Embed（2.3/2.4）：Northwood 案例（p184–185）*What Deteriorated and Where it Fits in PDCA*
+
+- A deterioration in standards (noticed in inspections, audits, or simply an increase in incident...（p292）
+- ...a deterioration of safe behaviours. So periodic refresher training should be provided.（p292）
+- • Preserve life. • Prevent deterioration or worsening of their...（p598）
+- High-quality first aid can prevent a minor injury from deteriorating into a severe or permanent...（p605）
+
+## ⭐⭐⭐ Trade Union Safety Representatives 工会安全代表
+
+> 考试里怎么用：由工会任命或推选、代表一线员工参与安全健康沟通与协商的代表（无工会时为员工选举的 *elected worker representatives*）。贯穿 `1.4`（R164 权利）、`3.03`（培训）、`3.05`（协商与安全委员会）和 `Element 4`（检查、调查、审核）。
+>
+> **题型 1：评价员工协商与安全委员会（3.05，p340、p344、p362）**
+> 场景：管理层自己闭门改制度、安全委员会只有经理没有员工代表，或管理层和工会代表互相指责（"us and them"）。
+> 逻辑：缺少通过安全代表的间接协商 → 员工声音没被听到、抵触新规 → 应让工会/员工安全代表加入安全委员会并共同培训，建立合作关系。
+> *Management should consult workers through their trade union safety representatives on the safety committee before making changes, rather than adopting an "us and them" attitude.*
+>
+> **题型 2：安全代表的权利与支持不足（1.4 R164 Para 12，p58、p68、p679）**
+> 场景：雇主不让安全代表看事故记录或审核报告、不给带薪时间参会/检查、或不提供代表培训。
+> 逻辑：违反 R164 为安全代表提供便利和信息的义务 → 建议给予带薪履职时间、提供专项培训并开放相关安全记录。
+> *Under R164, the employer should provide trade union safety representatives with paid time off, accredited training and access to risk assessments, incident records and audit findings.*
+>
+> **题型 3：经理与一线协作能力（3.03，p299）**
+> 场景：新上任的车间经理把工会安全代表当成“找茬的人”，拒绝沟通。
+> 逻辑：经理缺乏与安全代表合作的意识与技能 → 建议对管理层和代表开展联合培训。
+> *Managers should be trained in working constructively with trade union safety representatives to resolve safety concerns together.*
+
+> 常见搭配：
+> - **trade union / elected safety representatives** 工会／员工选举的安全代表
+> - **indirect consultation through safety representatives** 通过安全代表进行间接协商
+> - **joint health and safety committee** 联合安全健康委员会
+> - **grant access to incident records / audit findings** 允许查阅事故记录／审核发现
+> - **adopt an "us and them" attitude** 采取“我们和他们”的对立态度（反面）
+
+> ⚠️ 易混：**Safety Representative（安全代表）** 来自一线员工，负责代表工人参与协商；**Safety Adviser（安全顾问）** 是专业安全人员，负责向管理层提供技术/法规建议。两者角色完全不同。
+
+> 笔记关联：
+> - ⭐⭐⭐ Consultation 协商 / Be part of discussions（1.8）：安全代表是实现间接协商的关键渠道
+> - ⭐ Business secrets 商业秘密（1.4）：代表可向工会咨询安全信息，但不得泄露商业秘密（p72）
+> - ⭐⭐⭐ Audit 审核 / Investigation 调查（1.6、2.2）：审核结果和调查发现应与安全代表分享讨论（p164、p679、p767）
+
+- ...working with Trade Union Safety Representatives, and chairing health and safety...（p299）
+- ...indirect (through representatives such as trade union health and safety reps or...（p344）
+- ...management and Trade Union representatives adopted an "us and them"...（p362）
+
+## ⭐⭐⭐ Safe system of work (SSoW) 安全作业制度、安全作业方法
+
+> 考试里怎么用：SSoW 说明“一项具体工作怎样安全完成”。先分析任务、找出危害并评估风险，再把控制措施落实到作业步骤里。读场景时可以问：谁来做？按什么顺序做？在哪一步要采取什么措施？（教材 3.20，p524）
+>
+> **题型 1：应给员工提供什么培训？（本课 3.03，p305、p308）**
+> 场景：传送带卡住后，操作工不知道怎样安全处理。
+> 逻辑：指出谁需要培训 → 针对哪项任务 → 培训后应会做什么。只写 “provide SSoW training” 太笼统。
+> *Operators should be trained to follow the SSoW for conveyor jams, including how to stop the conveyor, report the fault and keep clear until an authorised person has made it safe.*
+>
+> **题型 2：制定和落实 SSoW 时要考虑什么？（大纲 3.6；教材 3.20）**
+> - **制定**：让实际做这项工作的员工参与，他们能指出作业中的困难和容易走捷径的环节。逐步分析任务、识别危害、评估风险，再选用技术、程序和行为控制措施。（p524、p526–527）
+> - **落实**：把步骤写清楚，让不同班次有一致的做法，也方便培训和检查。向员工讲解并示范，观察他们能否照做；实施后复查这套方法在现场是否有效。（p547–548、p552–556）
+
+> 常见搭配：
+> - develop a safe system of work 制定安全作业方法
+> - train workers to follow the SSoW 培训员工按安全步骤作业
+> - monitor compliance with the SSoW 检查现场是否按规定步骤作业
+
+> 易混：**Risk assessment** 找出哪些环节会伤人、需要哪些控制；**SSoW** 把控制措施写进实际作业步骤；**permit to work (PTW)** 用来正式授权指定人员在规定条件和时限内开展特定高风险作业。（p524、p569）
+
+> 笔记关联：
+> - Isolation training 能源隔离培训（HSE_eng.md 第 2298 行；第 2311 行已有 SSoW 与 PTW 的对照）
+> - Departmental procedures 部门程序（2.6，HSE_eng.md 第 3018 行）：经理有职责确保本部门使用的安全作业文件保持最新。
+
+- Following Safe Systems of Work (SSoW): Training on how to read, understand, and strictly follow the documented, step-by-step safe operating procedures for their daily tasks.（教材 3.03，p305）
+
+## ⭐⭐ Misuse vs Interfere with 滥用 vs 擅动破坏（安全设备）
+
+> 考试里怎么用：对应工人的核心法律义务与职责（`1.4` R164、`2.6` p231、`3.03` p304）——不得**故意或鲁莽地**滥用或擅动破坏任何为健康与安全提供的设备。
+> - **Misuse（滥用）** = 用错用途/方式（如拿灭火器顶门、骑在叉车上）。
+> - **Interfere with（擅动破坏）** = 拆改、短接或使安全装置失效（如拆防护罩、短接联锁）。
+>
+> **题型 1：工人义务违反（1.4、2.6）**
+> 场景：工人故意拆掉机器防护罩或短接联锁以图省事，或拿安全设备当其他工具乱用。
+> 逻辑：工人故意/鲁莽擅动或滥用安全设施 → 违反个人安全义务 → 危及自身及他人安全（需结合是否存在管理层纵容或培训缺失）。
+> *The worker breached their duty not to intentionally or recklessly interfere with safety equipment by bypassing the machine interlock.*
+>
+> **题型 2：一线员工入职与法律责任培训（3.03，p304）**
+> 场景：新员工/年轻工人不懂为什么不能乱动安全装置或乱用设备（如 p470 年轻工人骑叉车）。
+> 逻辑：缺少关于个人法律义务的培训 → 必须明确培训“不得滥用或擅动任何安全设备”及违规的纪律后果。
+> *Frontline workers should be trained on their legal duty not to misuse or interfere with any safety equipment provided.*
+
+> 常见搭配：
+> - **intentionally or recklessly interfere with or misuse** 故意或鲁莽地擅动或滥用
+> - **misuse safety equipment / PPE** 滥用安全设备／个人防护用品
+> - **interfere with machine guards / interlocks** 擅动／破坏机器防护罩／联锁装置
+> - **interfere with the work of others** 干扰他人作业（`1.9/1.10` 承包商交叉作业语境）
+
+> ⚠️ 易错：如果场景显示工人是因为没领到合适工具或没受过培训才“凑合乱用”，不能直接把锅扣给工人，要先写**雇主未提供合适设备与培训**。
+
+> 笔记关联：
+> - ⭐⭐ Safety equipment and devices（1.4）：不得拆除或破坏防护装置（p77–78）
+> - ⭐⭐⭐ Disciplinary procedures（3.02）：故意/鲁莽违规（*reckless or wilful violations*）才适用正式纪律处分
+
+- ...to intentionally or recklessly interfere with or misuse anything provided in the interests of health...（p231）
+- ...and not to misuse or interfere with safety equipment.（p304）
+- ...even minor misuse can be, such as riding on...（p470）
+
+## ⭐⭐ Visual impairment [ ɪmˈpeəmənt] 视力障碍、视觉障碍（adj. visually impaired）
+
+> 考试里怎么用：1.4（信息传达）、3.04（沟通方式）、3.18（残障员工风险评估）和 3.22（应急疏散 PEEP）的常见场景词。看到它就要想到“通用做法不够，必须做针对性调整”。
+>
+> **题型 1：安全沟通与培训有效性（1.4、3.04，p72、p324）**
+> 场景：公司只在布告栏张贴小字安全规定，或仅靠颜色区分警示标识，没有照顾到视障或色盲员工。
+> 逻辑：单一视觉沟通方式无法让视障员工获取信息 → 员工不了解危害和规定 → 应结合口头讲解、大号高对比度文字、音频或辅助技术传达信息。
+> *Posting safety information only on a noticeboard is ineffective for visually impaired workers; the employer should use alternative formats such as verbal briefings, large print or audio.*
+>
+> **题型 2：残障员工风险评估与应急疏散 PEEP（3.18、3.22，p482、p593）**
+> 场景：办公楼里有视障员工，但只有一份通用的风险评估和通用消防疏散程序。
+> 逻辑：视障员工在应急时难以看清疏散标志和通道障碍 → 需做个人风险评估并制定个人应急疏散计划（PEEP），指定受过训练的同事协助引导并演练。
+> *An individual risk assessment and a Personal Emergency Evacuation Plan (PEEP) should be put in place for visually impaired workers, with trained colleagues assigned to guide them safely during an evacuation.*
+
+> 常见搭配：
+> - visually impaired workers / colleagues 视力障碍员工／同事
+> - colour blindness or other visual impairments 色盲或其他视力障碍
+> - Personal Emergency Evacuation Plan (PEEP) 个人应急疏散计划
+> - individual risk assessment 个体化风险评估
+> - verbal briefings / large print / audio formats 口头简报／大字版／音频格式
+
+> ⚠️ 易错：不要只写“提供盲文（Braille）”，因为很多视力障碍员工并不使用盲文，更稳妥的写法是“根据个人需求提供大字版、音频、口头传达并制定 PEEP”。
+
+> 笔记关联：
+> - ⭐⭐ Expectant mother（1.1）：同属需要额外照顾的弱势/特殊人群（people with disabilities）
+> - ⭐⭐ A generic document（1.10）：对残障员工不能用通用评估（p482）
+
+- ...wall where non-English-speaking or visually impaired workers cannot read or understand it.（p72）
+- People with colour blindness or other visual impairments may not get the full benefit.（p324）
+- Some employees might have perceptual disabilities like being visually impaired or have hearing...（p482）
+- ...Evacuation Plan (PEEP) for someone with mobility, visual, or hearing impairments is not enough... guiding a visually impaired colleague, so they can do it safely...（p593）
+
+## ⭐⭐ Layout 布局、平面布置（工作场所／工位／现场）
+
+> 考试里怎么用：2.8（保持最新）、Element 3（人的因素、风险评估复审、变更管理）的常见实用词。用来指出“布局变动没重评”或“布局设计不合理导致失误/冲突”。
+>
+> **题型 1：风险评估何时需要复审 / 变更管理（2.8、Element 3）**
+> 场景：仓库重新调整货架和通道、机器挪动位置、车间翻新，但仍沿用旧的风险评估或应急疏散图。
+> 逻辑：现场布局改变 → 带来新危害或改变逃生/人车路线 → 必须及时复审并更新风险评估与相关程序。
+> *Changes to the workplace layout can create new hazards or affect escape routes, so the risk assessment must be reviewed and updated.*
+>
+> **题型 2：人的因素与工位设计（Element 3）**
+> 场景：操作台、开关或控制装置位置别扭、够不着，工人容易按错或姿势别扭。
+> 逻辑：工位布局（workstation layout）不合理 → 增加操作失误（mistakes）与疲劳风险 → 应改进设备与工位布局，从工程上减少出错可能。
+> *Poor workstation layout where controls are difficult to reach increases the likelihood of human error, so the layout should be redesigned.*
+
+> 常见搭配：
+> - workplace / site / facility layout 工作场所／现场／设施布局
+> - workstation layout 工位布局
+> - changes to the layout 布局变动
+> - tailored to the site layout 针对现场布局制定
+
+> 笔记关联：
+> - ⭐⭐ Tailored to（2.3）：吊装方案应 tailored to the site layout
+> - ⭐⭐ Management of change（2.2）：布局变化属于运营/物理环境变更，实施前须评估
+
+- Structural changes to the building's layout, working hours, or methods...（p253）
+- Workstation layouts where physical controls are difficult to reach or operate, increasing the...（p370）
+- The failure to properly risk assess the changes to the layout of the area...（p462）
+- Location or layout changes: Moving a task to a new area can compromise existing safety...（p460）
+
+## ⭐ Buddy system 工作伙伴制、伙伴带教制（3.03，p313）
+
+> **考试里怎么用**  
+> 给新员工或派遣工安排一名熟悉现场的同事做搭档。新人可以看对方示范、当场提问，搭档也可以确认新人是否理解。  
+> 场景：新来的派遣工不熟悉仓库里人车共用的区域。  
+> 答题句：*Pair the new agency worker with an experienced colleague who can show them the designated pedestrian routes and ask them to point out where it is safe to cross.*
+
+> **和 translation 一起怎么理解**  
+> 如果场景还提到语言障碍，可以把核心安全规定翻译成员工能读懂的语言，再由 buddy 在现场示范。翻译帮助员工读懂规则，带教帮助员工把规则用到实际工作中。
+
+> **常见搭配**  
+> - pair a new worker with an experienced colleague 给新员工安排一名有经验的同事做搭档
+
+> **笔记关联**  
+> - ⭐⭐⭐ Agency workers / Agency staff（3.3，本课第一条）：派遣工即使有同类工作经验，也可能不熟悉本场所的风险和规则。
+
+# 3.04 Good Communication Within the Organisation
 
 
 
@@ -3148,3 +3522,11 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 | 3.01 | Charismatic | 有魅力的、有号召力的 | 同伴压力（p274）：一线有号召力的员工即使没官职也会影响工友安全行为；答题写 influential / respected workers 或 informal safety leaders | p274 |
 | 3.01 | Rub off (on) | 潜移默化地影响、传染给 | 安全文化（p274）：管理层或关键人物对安全的态度会逐渐影响全员；答题写 influence others' attitudes and behaviour | p274 |
 | 3.01 | Emulate | 效仿、模仿（好榜样） | 正面同伴压力（p275）：表扬安全行为会带动他人效仿；答题写 follow / copy / adopt safe behaviours | p275 |
+| 3.02 | Walk the talk | 言行一致、以身作则 | 改善安全文化（p279）：高层不能只说不做，要自己遵守规则（如进现场戴 PPE）；答题写 lead by example，关联 1.7 Practise what they preach | p279 |
+| 3.02 | Integral | 不可或缺的、构成整体的 | 正面安全文化（p279）：安全是做好本职工作不可或缺的一部分，而非额外负担；答题可写 integral to good work 或 an essential part of everyday work | p279 |
+| 3.02 | Afterthought | 事后才想到的附带品、次要考虑 | 2.6（p213）、3.02（p281）：正面文化中安全应是日常工作一部分，而非事后补救的次要事项；答题可写 treated as an afterthought 或 given low priority | p213、p281 |
+| 3.03、3.18 | Laboratory technicians | 实验室技术员 | 场景常见岗位：1）属于 specialist staff，不能只靠通用入职培训，需岗位专项培训；2）常在独立房间作业，易涉及 lone working（单独作业）联络与应急控制 | p297、p484 |
+| 2.6、3.03、4.x | RIDDOR | 英国《工伤、疾病和危险事件报告条例》 | 英国本土法规例子，GIC1 不考；看到它对应「法定外部报告（statutory reporting）」考点，答题改写 reportable / notifiable incidents 或 report to the enforcement agency | p73、p237、p300、p585、p617 |
+| 3.03 | Roofers | 屋顶维修工／屋面工 | 场景常见外部施工工种：出现它通常考 1）按承包商管理（vetting、RAMS、入职培训），不能当普通访客放行；2）高处/易碎屋顶（fragile roof）高风险作业与作业许可（PTW）控制 | p301 |
+| 3.03 | The pace is frantic | 工作节奏非常紧，忙得手忙脚乱 | 提示员工在赶时间。若题目问培训需求，可引用“一次搬三箱、扭身传重箱”，说明需要人工搬运培训 | p307 |
+| 3.04 | Prevent over-familiarisation | 避免对安全提醒习以为常 | 同一张海报看久了容易被忽略；可通过班前讲解、图示和演示重复传达同一条安全信息 | p313、p317 |

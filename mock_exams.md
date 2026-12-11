@@ -170,7 +170,38 @@
 - *In addition, … / Furthermore, … / not to mention …*
 - *Whereas …*（对比两种体系、两个角色）
 
-# 五、Mock 记录
+# 五、场景职务 ↔ 教材角色速查（Element 1–4 Mock 通用）
+
+> 做任何 Mock 题（无论是 Element 1 义务、Element 2 职责/PDCA、Element 3 培训/文化，还是 Element 4 调查/检查），**不要死背英文头衔，看「权力范围 + 场景里他在干嘛」**，归进下面 6 个角色桶里再套答题句型。
+
+## 1. 一眼认出场景职务属于哪一类
+
+| 教材角色 | 场景常见头衔 | 怎么认（看行为） | Element 1（义务/承诺） | Element 2（2.6 职责/PDCA） | Element 3–4（培训/文化/监测） |
+|---|---|---|---|---|---|
+| **Top Management / Directors**<br>（最高层/董事） | `CEO`, `Managing Director (MD)`, `Owner`, `Board`, `Site Director`, `General Manager`（小厂最高负责人） | 签方针、批预算、定产量目标、决定增设夜班/扩建/外包大合同 | **1.7 承诺**：批资源、以身作则、不无视安全警告；**问责不能下放** | **2.6 董事职责**：定方向、任命 Champion、年度评审（`Plan` / `Check`） | **3.03 培训**：安全领导力（平衡产量与安全）、重大变更前评估、员工协商；**4.09**：高层安全巡查（`safety tour`） |
+| **Middle / Line Managers**<br>（中层直线经理） | `Operations / Production / Warehouse / Maintenance Manager`, `Shift Manager`, `HR Manager` | 管一个**部门/区域/整条线**，写部门风险评估、采购设备、排班、批程序、管承包商 | **1.4 雇主义务落地人**：他没做到，法律责任算在 **Employer（雇主）** 头上 | **2.6 经理职责**：更新本部门 RA 与 SSoW、识别培训需求、主动监测+看事故趋势 | **3.03 培训**：通用 RA（**含维修/清堵**）、LOTO/SSoW、压力疲劳管理、RAMS/PTW 审批；**4.x**：查被动数据与跟进整改 |
+| **First-line Supervisors**<br>（一线主管/领班） | `Supervisor`, `Shift Supervisor`, `Team Leader`, `Foreman`, `Line Leader`, `Chargehand` | **天天站在车间/工地一线**，分派当天任务、开班前会、盯着工人干活 | **1.4 监督义务**：他纵容违规/不执行规定 → 写 **雇主未能提供充分监督**（Mock 1 考点） | **2.6 主管职责**：现场看人、当场纠正、日常检查、关闭反馈环 | **3.03 培训**：主动监督与行为安全、事故初步调查、如实上报险兆（不护短/不瞒报） |
+| **Workers**<br>（一线员工） | `Operative`, `Technician`, `Driver`, `Cleaner`, `Agency Worker` | 直接动手干活、开叉车、操作机器的人 | **1.4 工人义务**：照顾**自己**、照顾**他人**（拆成两点写）、遵守 SSoW、正确用 PPE、报告隐患 | **2.6 工人职责**：不破坏安全装置、不用坏设备、发现变化及时 `speak up` | **3.03 培训**：入职培训（`Induction`）、岗位实操、LOTO/应急；**3.01**：受负面同伴压力或担心报复而不敢报告 |
+| **Specialist Roles**<br>（专职支持人员） | `H&S Adviser / Officer / Coordinator`, `OH Adviser`, `Safety Engineer`, `Consultant` | 专职提供安全、健康或工程技术建议的人 | **1.7 胜任能力**：选顾问看资质/经验/PI 险；**顾问只提建议，不替雇主背责** | **2.6 汇报线**：职位太低或只有 `dotted line` 会管不动生产经理 | **3.03**：自身 CPD 培训、学会与工会代表合作；**4.12**：协助内部/独立审核 |
+| **Worker Representatives**<br>（员工代表） | `Safety Representative`, `Trade Union Rep`, `HSR` | 代表一线员工在安全委员会发声、与管理层沟通 | **1.4 权利（R164）**：带薪履职、免费培训、查阅事故记录、无报复投诉 | **3.05 间接协商**：参与安全委员会、避免 `"us and them"` 对立 | **3.03**：安全代表履职培训；**4.x**：陪同联合检查、讨论审核与调查结果 |
+
+## 2. Mock 考场最容易踩的 4 个职务坑
+
+1. **主体写错（Mock 1 已踩过）**：场景里是 `Team Leader` 或 `Shift Manager` 没管好，但 **1.4 义务的主体是 Employer（雇主）**。
+   - ✅ *The employer failed to provide adequate supervision, as shift supervisors turned a blind eye to workers bypassing guards.*
+2. **`Manager` 不一定是中层**：小公司里的 `General Manager` / `Site Manager` 如果就是全场最高负责人，按 **Top Management** 答；大厂里的 `Site Director` 也是最高层。**看谁定预算、谁管全体**。
+3. **`HR Manager` / `Receptionist` 跨界管承包商**：场景里让 HR 接待屋顶工、只发访客牌就放行（p301），得分点是**管理层把高风险审查交给了没有受过 RAMS / PTW 培训的人**，不能默认“这是 HR 该懂的”。
+4. **安全员被当成“背锅侠”**：只要场景里经理说 *“Pass it to the H&S team”* 或安全员管不动各部门，立刻写两点：① 日常安全落实在 **line managers**，H&S 团队只提建议；② 提高安全岗位的汇报层级（`direct reporting line to MD`）。
+
+## 3. 按角色直接套用的 P.E.E. 英文句型
+
+- **Top Management（变更/资源/承诺）**：*The Site Director introduced [change/target] without assessing the safety impact or consulting workers, which shows a lack of visible leadership commitment.*
+- **Middle / Line Manager（RA 漏项/管承包商/反馈）**：*The Operations Manager's risk assessment only covered normal operation and missed [maintenance / jam clearing / contractors], leaving workers without a safe system of work.*
+- **First-line Supervisor（监督失职/瞒报）**：*The employer failed to ensure adequate supervision, as shift supervisors allowed unsafe shortcuts to meet targets and failed to record near misses.*
+- **Workers（只在管理到位时才能写个人违规；否则先写管理缺失）**：*The worker failed to take reasonable care of others by [specific act], which put colleagues at risk of [specific harm].*
+- **H&S Adviser vs Line Manager（推诿责任）**：*Line managers treated health and safety as the H&S adviser's responsibility, whereas the adviser only provides competent advice and line managers remain accountable for compliance in their areas.*
+
+# 六、Mock 记录
 
 ## Mock 1：Element 1（2026-11-13）
 - 题目：Task 1 R164 雇主和工人的违反（10 分）；Task 2 财务论据（10 分）

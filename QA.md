@@ -1173,14 +1173,370 @@ QA.md
 
 > 案例要点（p218）：经理发现漏水没有正式报告 → 老板请了承包商却没告诉经理 → 经理没向承包商和员工交底，没隔离区域 → 顾客滑倒受伤。三处沟通断点，任何一处做到就能避免。**官方考试反馈里的 Task 2 也是咖啡馆场景，考的就是这一节。**
 
-## 2.07 Practical Arrangements for Making it Work
+## 2.7 Practical Arrangements for Making it Work（教材 p248–252）
 
-### Q:Based on the scenario only, what practical arrangements are currently in place to ensure the effectiveness of the health and safety policy?
+### 考试重点
 
-## 2.08 Keeping it Current
+**大纲：** 认识有效安全方针的关键组成部分。方针分三部分：方针声明（承诺，2.5）→ 组织（谁负责，2.6）→ **安排（怎么做，本课）**。
 
-## 3.01 Health and Safety Culture
+**常考问法：**
+- 📖 *Based on the scenario only, what practical arrangements are currently in place to ensure the effectiveness of the health and safety policy?*（p250）
+- 可能问法：评价方针落实得怎样（和 2.5、2.6 一起考，见题型速查第 15、16 条）
 
-### Q:With reference to the scenario, comment on the organisation’s health and safety culture. (10)
+#### ⭐⭐⭐ 安排包括哪 6 块（p249–250）
+答「场景里已有哪些安排」时，按这 6 块逐个到场景里找证据。
 
-## 3.02 Management Commitment and Leadership Involvement
+| 安排 | 包括什么 | 场景里找什么 |
+|---|---|---|
+| **计划和组织** | 定安全目标；识别危害、做风险评估；分配资源和职责；制定程序和安全作业方法 | 有没有目标、风险评估、预算、程序 |
+| **控制危害** | 落实安全作业方法；按计划维护和培训；应急程序和应急培训 | 维护记录、培训计划、消防演练 |
+| **与工人协商** | 和员工及安全代表协商；有反馈机制提出问题 | 安全委员会、工人代表、意见渠道 |
+| **沟通** | 信息上下、横向传递（简报、班前会、海报、内网）；人人清楚自己的职责 | 班前会、公告栏、入职交底 |
+| **监测合规** | 检查、审核、观察；报告不合规情况 | 定期检查、审核、巡查记录 |
+| **评估效果** | 回顾事故、险兆、病假数据；分析审核结果；必要时修改体系 | 管理评审、数据分析、整改 |
+
+#### ⭐⭐ 没有安排会怎样（p248）
+- 方针只是「纸上谈兵」（paper exercise）
+- 员工不知道怎样安全工作
+- 危害失控 → 事故、违规、法律后果
+
+#### ⭐⭐ 为什么安排要写下来（p251–252）
+1. **清楚一致**：人人知道程序、做法和负责人，不靠口口相传
+2. **问责**：要求写清楚了，才能检查是否做到、追究责任
+3. **守法**：检查员会要求看方针和安排
+4. **认证**：ISO 45001 认证必须有书面安排
+5. **延续**：人员变动后知识不丢失，新人能很快上手
+6. **监测基准**：写了「每月检查」，就能核对是否真的做了
+
+#### ⚠️ 易错
+- 「based on the scenario only」：只写场景里**已经有**的安排，不要写应该有什么
+- 安排 ≠ 方针声明：「我们承诺保护员工」是声明；「每月检查一次，由主管负责」才是安排
+
+#### 答题句
+- *The company has arranged monthly workplace inspections by supervisors, which helps to check that controls are being applied in practice.*
+- *A health and safety committee with worker representatives meets every quarter, which provides a formal arrangement for consultation.*
+
+### 视频练习截图
+
+（暂无）
+
+### 我的题目和案例
+
+#### Q:Based on the scenario only, what practical arrangements are currently in place to ensure the effectiveness of the health and safety policy?
+
+## 2.8 Keeping it Current（教材 p253–255）
+
+### 考试重点
+
+**大纲：** 认识有效安全方针的关键组成部分：方针（声明、组织、安排）必须**保持最新**，随组织变化而更新。
+
+**常考问法：**
+- 可能问法：*Why should the organisation review its health and safety policy?* 或 *When should the policy be reviewed?*（视频练习就是这样问的，答案要从场景里找触发事件）
+
+#### ⭐⭐⭐ 什么时候要审查方针（p253–255）
+答题时只写场景里**真的发生了**的触发事件。
+- **组织重组**：岗位增减或合并；建筑布局、工作时间、工作方法改变
+- **定期审查**：即使没有明显变化也要定期审查（如每年 1 月）
+- **关键人员变化**：新任 CEO 或新安全负责人（新 CEO 要审查并签署方针声明）
+- **工作安排变化**：改班次、增加夜班（带来照明、疲劳风险）
+- **引进新流程**：如手工包装改为自动收缩膜包装机
+- **审核发现**：如疏散计划里写的楼梯已经拆了
+- **事故调查**：调查发现体系某部分不起作用
+- **风险评估结果**：如发现 25 kg 箱子不能一个人搬 → 定两人搬运规则
+- **保险公司要求**：不更新就不续保或加保费
+- **执法行动**：收到改进通知或被起诉
+- **法律或指南变化**：如所用溶剂被重新分类为有毒
+- **地点变化**：搬迁 → 消防通道、集合点全都不同
+- **工人协商中提出问题**：如护目镜总起雾 → 审查 PPE 采购
+
+#### ⚠️ 易错
+- 只写场景里发生了的变化：视频练习里「法律刚改了」「引进了新流程」都是错的，因为场景没提（见下方截图）
+- 每点写清：触发事件 → 方针哪一部分要更新（声明、职责、安排）
+- 搬迁、新领导是最常见的两个触发点
+
+#### 答题句
+- *The organisation has moved to new premises, so the fire evacuation arrangements in the policy must be updated to reflect the new escape routes and assembly points.*
+- *A new Director of Operations has been appointed, so the organisation section of the policy should be reviewed to set out their health and safety responsibilities clearly.*
+
+### 视频练习截图
+
+![2.8 视频练习：Riverside Housing Association 场景](img/2.8-quiz-riverside-housing-scenario.png)
+
+![2.8 视频练习：为什么要审查和更新方针](img/2.8-quiz-riverside-housing-answers.png)
+
+> 视频练习要点（Riverside Housing Association：为什么要审查方针）：
+> - ✅ 新任运营总监需要明确的职责（关键人员变化）
+> - ✅ 搬到新办公楼，消防疏散程序要更新（地点变化）
+> - ❌「法律最近改了」「引进了全新流程」：场景没提，不能写
+> - 场景里还有：员工反映备用消防出口经常被其他租户堵住 → 也是审查的理由（工人提出问题），也涉及共用场所里和其他租户的合作
+> - 对应教材：p253–255
+
+### 我的题目和案例
+
+## 3.1 Health and Safety Culture（教材 p263–276）
+
+### 考试重点
+
+**大纲：** 3.1 认识安全文化怎样影响安全绩效。改善文化的方法（大纲 3.2）在 3.2–3.6 课：管理承诺、能力、沟通、协商、人的因素。
+
+**常考问法：**
+- 🧪 *Based on the scenario only, comment on the current health and safety culture in the company. (15)*（官方样卷 Task 5）
+- 📖 *With reference to the scenario, comment on the organisation's health and safety culture. (10)*（p266）
+
+#### ⭐⭐⭐ 答题方法：用场景里的「指标」评价文化
+- 文化看不见，只能通过指标（indicators）判断。
+- 每点写：场景事实 → 这是正面还是负面指标 → 说明文化怎样。
+- comment on = 评价，正反两面都写；15 分的题要写 15 个以上独立的点。
+
+#### ⭐⭐⭐ 负面指标 ↔ 正面指标（p266–270）
+
+| 方面 | 负面文化的迹象 | 正面文化的迹象 |
+|---|---|---|
+| 管理层 | 很少到现场，不谈安全，对安全不感兴趣 | 经常到现场，积极谈安全，参与安全活动 |
+| 资源 | 不愿投入，只看成本、利润、产量 | 给足资源，也给足时间安全完成工作 |
+| 事故 | 多或上升，同类事故重复发生 | 少或下降 |
+| 报告 | 不报告；怕报复（reprisals）；只口头抱怨，不走正式渠道；投诉没有记录 | 报告多，受鼓励，报告人不受报复 |
+| 投诉 | 被忽视，没人处理，工人干脆不报了 | 紧急处理，并反馈给提出问题的人 |
+| 遵守规则 | 公开违规，尤其是经理自己违规 | 普遍遵守，经理带头遵守 |
+| 病假、人员流动 | 病假多，人员流动大 | 病假少，人员稳定 |
+| 现场、设备 | 现场杂乱，滑倒绊倒隐患没人管，设备维护差 | 设备维护良好 |
+| 调查、整改 | 不整改或拖延；不吸取教训 | 彻底调查，及时有效整改 |
+| 协商 | 没有工人代表，工人不参与 | 有工人代表和安全委员会 |
+| 风险评估 | 不充分或用通用模板 | 具体、更新、足够详细 |
+| 主动监测 | 没有检查和审核 | 检查和审核有效 |
+| 外部 | 被执法机构采取行动；索赔多 | 执法检查后无行动；索赔很少 |
+| 工人态度 | 抵触安全工作方式 | 支持安全，愿意守规矩，以安全为荣 |
+
+#### ⭐⭐ 文化和绩效的关系（p264–265）
+- 定义：个人和群体的价值观、态度、看法、能力和行为模式的产物；通俗说法是 "the way we do health and safety around here"
+- 两部分：**怎么想**（价值观、态度）决定**怎么做**（行为）；能力不足也会导致不安全行为
+- 正面文化 → 安全行为、更安全的业务决策、更多资源、沟通更坦诚 → 事故和职业病减少 → 绩效更好
+
+#### ⭐⭐ 同伴压力（p273–275）
+- 人想 fit in（合群）：看到别人守规矩就守，看到别人违规也违规
+- 资深、受尊敬、有魅力的员工影响最大
+- 正面：以身作则、表扬安全行为、表达关心、分享事故经历
+- 有两面性：用玩笑指出不安全做法（要慎用）；安全竞赛（如无事故天数）可能让人不报告
+- 负面：因守规矩被排斥（social ostracism）→ 为了合群而违规
+- 改变文化要先争取**高层**，再争取一线**有影响力的人**；文化由上而下（p274）
+
+#### ⚠️ 易错
+- 只列指标、不联系场景 = 不得分；每个指标都要落到场景里的一件事
+- 「事故少」不一定是好文化：可能是没人报告，要结合报告情况判断
+- 场景里有安全竞赛或「零事故奖金」，要指出它可能压制报告
+- reprisals（因报告而受惩罚）≠ blame（事后指责个人）
+
+#### 答题句
+- *Managers rarely visit the shop floor and only talk about production targets, which is a negative indicator showing that health and safety is not valued.*
+- *Workers have stopped reporting near misses because they fear reprisals, so the true level of risk is hidden from management.*
+- *On the positive side, the company has a safety committee with worker representatives, which shows some commitment to consultation.*
+
+### 视频练习截图
+
+（暂无）
+
+### 我的题目和案例
+
+#### Q:With reference to the scenario, comment on the organisation’s health and safety culture. (10)
+
+## 3.2 Management Commitment and Leadership Involvement（教材 p277–285）
+
+### 考试重点
+
+**大纲：** 3.2 概述怎样改善安全文化（Summarise how health and safety culture at work can be improved）。管理层承诺是第一个手段，没有高层承诺，其他手段都很难推动。
+
+**常考问法：**
+- 📣 *Based on the scenario only, give examples of how verbal communication between all workers at the café could be improved. (11)*（官方考试反馈 Task 3，考的是 3.2；内容见 3.3 p310–314 和 3.4）
+  - 考官说失分原因：只说需要改进什么，**没写怎么做**；没写清**谁和谁沟通什么**（如经理→工人、老板→经理）；泛泛写沟通方法或沟通的重要性，不联系场景
+- 可能问法：评价管理层的承诺；建议高层怎样展示承诺、怎样参与安全
+
+#### ⭐⭐⭐ 高层怎样展示承诺（p279）和参与安全（p282）
+「改进／建议」题直接用；评价题反过来看场景里没做到哪些。
+- 自己遵守规则，正确穿戴 PPE（walk the talk）
+- 看到不安全情况不视而不见（如堵住的消防通道、坏掉的机器）
+- 会议第一项议程讨论安全
+- 亲自和工人谈安全；做可见的安全巡视，跟进工人提出的问题
+- 提供必要资源
+- 不为赶工期、产量牺牲安全；业务决策与安全方针一致
+- 出事后关心伤者，问「为什么发生」而不是「谁的错」
+- 做决定前听取工人意见、与工人协商
+- 参加或主持安全委员会；亲自介绍或讲授培训
+- 偶尔亲自检查、审核；主导严重事故的调查
+- 给团队设安全 KPI，并让经理对此负责
+- 审查和更新方针、风险评估、程序
+
+#### ⭐⭐⭐ 纪律处分的正确使用（p283–284，p648）
+1. **先讲清期望**：处分前要确认员工知道规则
+2. **一致**：对所有部门、所有级别（包括经理）一视同仁
+3. **最后手段**：培训、辅导、提醒都没用之后才用，不是犯错后的第一反应
+4. **针对行为，不针对人**：处理故意违规，不是找人背锅
+5. **相称**：轻微疏忽口头警告，故意或鲁莽违规从重
+6. **支持正面文化**：目的是强化标准，不是制造恐惧
+- 调查发现**鲁莽或故意违规**时，处分是合适且必要的；不处分等于告诉大家鲁莽行为被容忍（p648–649）
+
+#### ⭐⭐ 怎样争取管理层的承诺（p277–278）
+- 用法律、道德、经济三方面理由（看这个经理最在乎什么）
+- 道德：做正确的事，照顾好员工
+- 法律：民事和刑事责任，个人可能被起诉、留案底、被取消董事资格
+- 经济：事故的**非保险成本**；安全管理好，效率也高
+- 运营影响：损坏、返工、误工期
+- 监测安全表现并向各级管理层汇报，让他们无法推说不知道
+- 给经理培训（外部培训师有时更有说服力）、内部辅导
+- 找双赢方案：既安全又提高运营或财务表现
+
+#### ⚠️ 易错
+- 场景里经理、董事自己不戴 PPE 或违规，是最强的负面证据，一定要写
+- 不要一上来就建议处分工人：先看培训、设备、监督是否到位
+- 争取管理层：不要「据理力争」或夸大安全的必要性；用事实、数据和双赢方案（视频练习）
+
+#### 答题句
+- *Senior managers should lead by example by wearing PPE in production areas, which reinforces the message that health and safety is not negotiable.*
+- *The director should carry out regular safety tours and personally follow up issues raised by workers, so that workers see their concerns lead to action.*
+- *Disciplinary action should be a last resort and applied consistently to managers and workers, so that it reinforces safe standards rather than creating fear.*
+
+### 视频练习截图
+
+![3.2 视频：Big Five 性格特征](img/3.2-webinar-01-big-five-traits.png)
+
+![3.2 视频：这对争取高层意味着什么](img/3.2-webinar-02-what-this-means.png)
+
+![3.2 视频：原则 1 建立关系](img/3.2-webinar-03-principle1-build-relationship.png)
+
+![3.2 视频：原则 2 做好本职工作](img/3.2-webinar-04-principle2-do-your-job.png)
+
+![3.2 视频：原则 3 假设他们可能是对的](img/3.2-webinar-05-principle3-assume-they-are-right.png)
+
+![3.2 视频：原则 4 说真话](img/3.2-webinar-06-principle4-tell-the-truth.png)
+
+![3.2 视频：先问他们怎么看](img/3.2-webinar-07-tip-ask-their-view.png)
+
+![3.2 视频：先对问题达成一致](img/3.2-webinar-08-tip-agree-problem-first.png)
+
+![3.2 视频：先请他们提方案](img/3.2-webinar-09-tip-ask-them-for-solution.png)
+
+![3.2 视频：用 AND 不用 but](img/3.2-webinar-10-tip-and-not-but.png)
+
+![3.2 视频：提前说出可能的分歧](img/3.2-webinar-11-tip-be-upfront.png)
+
+![3.2 视频：会议中达成一致的 6 步](img/3.2-webinar-12-getting-agreement-in-meetings.png)
+
+![3.2 视频：总结 1](img/3.2-webinar-13-summary-1.png)
+
+![3.2 视频：总结 2](img/3.2-webinar-14-summary-2.png)
+
+> 视频要点（选看 webinar：How to Win Over Senior Managers and Directors）：
+> - 高层的特点：外向、敢冒险，重纪律和效率，情绪稳定，同理心较低 → 吓唬和罚款故事不太管用，他们要**证据和数据**，看重效率
+> - 4 个原则：建立关系；做好本职工作（可靠、不添乱、支持他们的目标）；假设他们可能是对的（控制自我，先理解再被理解）；说真话（少观点多事实，不夸大安全的必要性）
+> - 技巧：少说多问；先对「问题」达成一致，再提方案；先请他们提方案；用 "and" 不用 "but"；不争吵
+> - 这些是沟通技巧，考试答题主要用教材 p277–278 的法律、道德、经济理由
+
+![3.2 视频练习：争取高层的有效策略](img/3.2-quiz-win-over-senior-managers.png)
+
+> 视频练习要点：
+> - ✅ 告诉他们安全标准差的**非保险成本**；✅ 持续监测绩效并汇报进步或下滑；✅ 讲清法律后果；✅ 展示既更安全又更高效、更省钱的方案；✅ 诉诸道德
+> - ❌「据理力争、强硬地为安全辩护」
+> - 对应教材：p277–278
+
+### 我的题目和案例
+
+## 3.3 Competent Workers（教材 p286–314）
+
+### 考试重点
+
+**大纲：** 3.2 改善安全文化的第二个手段：工人有能力胜任工作（选人、评估能力、培训）。p310–314 的沟通内容也属于 3.2。
+
+**常考问法：**
+- 📖 *Based on the scenario only, suggest what types of training should be provided within the organisation to prevent this incident from reoccurring. (10)*（p293）
+- 📖 *You have been asked to redesign the content of the organisation's induction training. What contents should you include? (10)*（p295）
+- 📖 *What types of training should be provided for each of the different types of worker?*（p297，教材说考官爱考：从场景里找缺了什么培训）
+- 📣 改善口头沟通（官方考试反馈 Task 3，见 3.2 课）
+
+#### ⭐⭐⭐ 不同人群需要什么培训（p296–309）
+做法：从场景里的失败找到缺的培训 → 写**谁**、**什么培训**、**培训后能做到什么**。
+
+| 人群 | 需要的培训 | 场景里的缺口证据（例） |
+|---|---|---|
+| **所有员工** | 入职培训；消防、搬运、设备安全使用、PPE；按 SSoW 作业；报告隐患、险兆、事故；应急程序 | 搬箱子受伤 → 缺搬运培训；不报告险兆 → 缺报告培训 |
+| **主管、直线经理** | 风险评估、监督合规、事故调查、公平执行标准；自己的安全职责；带新人和派遣工 | 巡查发现不了隐患 → 缺风险评估培训；认为安全不是自己的事 → 缺职责培训 |
+| **专业岗位**（维修、司机、化验员） | 针对岗位的危害：作业许可、危险物质、受限空间、上锁挂牌 | 让承包商在带电设备上作业 → 缺许可和隔离培训 |
+| **董事、高层** | 法律义务、可见的领导力、把安全纳入业务规划、审查绩效数据、分配资源、变更管理 | 事故率上升却不行动 → 缺审查绩效和法律义务的能力 |
+| **安全代表、委员会成员** | 怎样代表工人、解读风险评估、参与检查和评审 | 代表不知道怎样参与，工人声音传不上去 |
+| **管理承包商的人** | 审查、选择、监控承包商；作业许可 | 承包商不安全作业无人管 |
+
+#### ⭐⭐⭐ 什么时候需要培训（p291–292）
+- 招聘时：入职培训（新员工、派遣工、临时工、承包商，必要时包括访客）
+- 引进新机器、设备、技术、软件
+- 岗位变化或升职（升职的人需要全新技能，如 Gary 案例，p292）
+- 法律或指南变化
+- 安全标准下滑（检查、审核发现问题，事故增加）
+- 保险公司要求
+- 有特殊需要的人（如视障员工的疏散培训）
+- 定期复训：技能会退化，人会自满；风险越高，复训越频繁
+
+#### ⭐⭐⭐ 入职培训包括什么（p294）
+- 方针里员工的职责和组织的承诺
+- 安全联系人（安全经理、工人代表、急救员）及联系方式
+- 工作场所的危害、风险和主要预防措施
+- 应急程序（怎么报警、警报种类、怎么做）；急救安排
+- 事故报告程序（怎么报、报给谁）
+- 现场安全规定；PPE（穿什么、谁穿、何时穿、怎么穿、怎么保管和更换）
+- 福利设施位置；限制区域和限制活动
+- 协商安排（工人代表、安全委员会）；怎样提出安全顾虑；去哪里找更多安全信息
+
+#### ⭐⭐ 怎样评估能力（p288–290）
+- 招聘时：培训记录、资格证书、以往经验、前雇主推荐、专业团体会员（如 IOSH）、能力面试题、测试、现场观察
+- 在职员工：看培训记录 → **观察**是否按程序作业（只看证书不够）→ 看事故和险兆报告找能力缺口 → 讨论和提问 → 看经验和记录
+- 最好几种方法结合使用
+
+#### ⭐⭐ 能力的含义（p286–287）
+- 能力 = 培训 + 技能 + 经验 + 知识，并能把它们用于安全完成任务；态度和体能也有影响
+- 先看**身体和心理能力**（capability）：体力不够、容易紧张、视力不好就不安排相应工作（可以合理调整）
+
+#### ⭐⭐ 怎样改善沟通（p310–314，对应 📣 Task 3）
+- 高层到现场时主动倾听；鼓励无责报告；以身作则；开门政策
+- 双向沟通；用好安全代表和安全委员会
+- 会议第一项讲安全；规范交接班；每月安全主题活动；一对一考核时谈安全
+- 控制环境（安静、人数少）；多种方式结合；**翻译 + 伙伴制**；多用图示
+- 不用行话；邮件简短；图文结合；讲故事
+- 互动式班前会；公告栏放在人多的地方并及时更新；**确认对方理解**
+
+#### ⚠️ 易错
+- 发生事故**不一定**要培训：只有调查发现培训是原因时才培训（视频练习错题）
+- 只写 "provide training" 太笼统：要写谁、针对什么任务、培训后能做到什么
+- 资历长 ≠ 有能力：可能自满，仍需复训（p290）
+- 只看证书不够，要观察实际操作（p289）
+- 「出过多少次事故」不是招聘时评估能力的方法（视频练习）；但在职员工反复出事，可以提示能力缺口（p289）
+- 升职的人需要管理技能培训，不要以为技术好就能当经理
+
+#### 答题句
+- *Supervisors should be trained in how to carry out workplace inspections, so that they can identify hazards such as blocked walkways before they cause injury.*
+- *New agency workers should receive a site induction covering the main hazards, emergency procedures and how to report incidents before they start work.*
+- *Because standards have deteriorated, shown by the rise in near misses, refresher training should be provided for forklift drivers.*
+
+### 视频练习截图
+
+![3.3 视频练习：评估工人能力时可以查什么](img/3.3-quiz-assessing-competence.png)
+
+> 视频练习要点：
+> - ✅ 专业团体会员；✅ 资格证书和培训记录；✅ 笔试、口试或实操考核；✅ 观察他们能否完成任务
+> - ❌「出过多少次事故」「有没有保险」
+> - 对应教材：p288–290
+
+![3.3 视频练习：什么情况需要培训](img/3.3-quiz-when-training-needed.png)
+
+> 视频练习要点：
+> - ✅ 引进新设备、机器或软件；✅ 岗位变化；✅ 法律或指南变化；✅ 新员工入职；✅ 技能退化（复训）
+> - ❌「每次发生事故后」（我选错了）：只有调查发现培训是原因时才培训
+> - 对应教材：p291–292
+
+### 我的题目和案例
+
+#### Q:Based on the scenario only, suggest what types of training should be provided within the organisation to prevent this incident from reoccurring. (10)
+
+#### Q:You have been asked to redesign the content of the organisation's induction training. What contents should you include? (10)
+
+#### Q: What types of training should be provided for each of the different types of worker?
+
+- For instance, if staff fail to report near misses, the missing element is incident reporting training; if contractors are allowed to work unsafely, the gap lies in manager training on contractor control and permit-to-work systems.
+
+## 3.04 Good Communication Within the Organisation
