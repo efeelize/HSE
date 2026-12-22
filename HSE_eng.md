@@ -3116,9 +3116,69 @@
 
 # 2.7 Practical Arrangements for Making it Work（教材 p248–252）
 
+## ⭐⭐ Arrangements 安排（方针的第三部分）
+
+> 考试里怎么用：方针分三部分：方针声明（承诺）→ 组织（谁负责）→ **安排（具体怎么做）**。评价方针是否落实时，看场景里有没有具体安排：风险评估、检查、培训、协商、应急程序、事故报告。
+
+> ⚠️ 易错：「我们承诺保护员工」是方针声明，不是安排；「主管每月检查一次叉车并记录」才是安排。题目说 based on the scenario only，只写场景里已经有的安排。
+
+> **题型：场景里有哪些安排保证方针有效？（2.7，p250）**
+> 场景：公司有安全委员会，每季度开会；主管每周巡查；新员工入职有安全交底。
+> 逻辑：找出场景里的具体做法 → 说明它属于哪类安排 → 说明它怎样让方针落到实处。
+> *Supervisors carry out weekly inspections of the warehouse, which is a practical arrangement for monitoring whether controls are being followed.*
+
+> 常见搭配：
+> - practical arrangements 具体安排
+> - arrangements for consultation / monitoring / emergencies 协商／监测／应急安排
+> - turn commitments into practical action 把承诺变成具体行动
+> - a paper exercise 纸上谈兵（没有安排的方针）
+
+- The arrangements section of a health and safety policy is where commitments are turned into practical action.（p249）
+- Without arrangements: The policy risks being a "paper exercise".（p248）
+
 # 2.8 Keeping it Current（教材 p253–255）
 
+## ⭐⭐ Review triggers 触发方针审查的事件
+
+> 考试里怎么用：方针（声明、组织、安排）都要保持最新。场景里出现组织重组、换了关键负责人、搬迁、引进新流程、事故调查发现问题、审核发现问题、法律变化等，就是审查方针的理由。
+
+> ⚠️ 易错：只写场景里真的发生了的事件（视频练习里「法律改了」「引进了新流程」是错的，因为场景没提）。每点写清：触发事件 → 方针哪一部分要更新。
+
+> **题型：为什么组织需要审查方针？（2.8，p253–255）**
+> 场景：公司搬到新办公楼，新任运营总监刚上任。
+> 逻辑：搬迁 → 疏散路线和集合点都变了 → 更新应急安排；新总监 → 更新组织部分的职责。
+> *The company has moved to new premises, so the emergency arrangements in the policy must be reviewed to reflect the new escape routes and assembly point.*
+
+> 常见搭配：
+> - review the policy following a restructure 重组后审查方针
+> - a change of key personnel 关键人员变动
+> - formally reviewed on a regular basis 定期正式审查
+> - keep the policy up to date 保持方针最新
+
+- The health and safety policy (which includes the general statement, roles/responsibilities, and practical arrangements) must be kept up-to-date.（p253）
+- Routine timeframes: Systems should be formally reviewed on a regular basis, regardless of any obvious changes...（p253）
+
 # 3.1 Health and Safety Culture（教材 p263–276）
+
+## ⭐⭐⭐ Positive / Negative culture indicators 安全文化的正面／负面指标
+
+> 考试里怎么用：文化看不见，只能通过「指标」判断。官方样卷 Task 5（15 分）考的就是用场景里的指标评价安全文化。完整的正反指标表见 QA.md 3.1。
+
+> ⚠️ 易错：只列指标不得分，每个指标要落到场景里的一件事，并说明它说明文化怎样。comment on 要正反两面都写。「事故少」不一定是好文化，可能是没人报告。
+
+> **题型：评价公司的安全文化（3.1，样卷 Task 5）**
+> 场景：经理很少下车间；工人说报告险兆后会被扣奖金；但公司有安全委员会。
+> 逻辑：场景事实 → 正面／负面指标 → 说明管理层是否重视、工人是否敢报告。
+> *Managers rarely visit the shop floor, which is a negative indicator showing that health and safety is not seen as a priority.*
+> *On the positive side, the safety committee includes worker representatives, which indicates some commitment to consultation.*
+
+> 常见搭配：
+> - a negative / positive indicator of the safety culture 安全文化的负面／正面指标
+> - this suggests / indicates that... 这说明……
+> - high levels of sickness absence and staff turnover 病假多、人员流动大
+> - workers openly ignore safety rules 工人公然无视安全规则
+
+- It's important to be able to recognise the indicators (or "signs") of a positive or negative health and safety culture.（p266）
 
 ## ⭐⭐⭐ Reprisals [rɪˈpraɪz(ə)lz] 报复、打击报复
 
@@ -3146,6 +3206,28 @@
 - ...concerns or make suggestions without fear of reprisal.（p228）
 - Ensure people are protected from reprisals and blame for reporting incidents.（p673）
 
+## ⭐⭐ Peer pressure 同伴压力
+
+> 考试里怎么用：同事之间互相影响，可以是正面的（大家都戴 PPE，新人也会戴），也可以是负面的（老员工不戴，还取笑戴的人）。评价文化、分析违规原因时常用。
+
+> ⚠️ 易错：负面同伴压力不能只怪工人，要写主管怎样制止、怎样表扬安全行为；改变文化要先争取高层，再争取一线有影响力的员工（p274）。
+
+> **题型：为什么新员工也开始不戴听力防护？（3.1）**
+> 场景：车间老员工都不戴耳罩，还嘲笑新员工「太胆小」。
+> 逻辑：负面同伴压力 → 新员工为了合群放弃安全做法 → 说明负面文化；主管要制止嘲笑、以身作则，并表扬戴耳罩的人。
+> *Negative peer pressure from experienced workers led new starters to stop wearing hearing protection in order to fit in.*
+
+> 常见搭配：
+> - negative / positive peer pressure 负面／正面同伴压力
+> - fit in with colleagues 合群
+> - influential workers / informal safety leaders 有影响力的员工／非正式安全带头人
+> - challenge negative peer pressure 制止负面同伴压力
+
+> 笔记关联：
+> - ⭐⭐ Social ostracism（3.1）：负面同伴压力最极端的形式
+
+- This is known as peer pressure, or social pressure, or social influence. And it has a huge influence on workplace cultures.（p273）
+
 ## ⭐⭐ Social ostracism [ˈɒstrəsɪzəm] 社交排斥、集体孤立（3.01）
 
 > 考试里怎么用：3.01 安全文化与负面同伴压力（peer pressure）的常见得分点。用来解释为什么本来受过培训、想守规矩的员工（尤其是新人）最终会放弃安全做法。
@@ -3170,6 +3252,30 @@
 - Social ostracism for safe behaviour: Excluding individuals from group activities or informal gatherings because they follow safety protocols can pressure them to change their behaviour to regain social acceptance. This can result in people working unsafely or breaking safety procedures in order to “fit in” with their colleagues.（p275）
 
 # 3.2 Management Commitment and Leadership Involvement（教材 p277–285）
+
+## ⭐⭐⭐ Visible leadership / Lead by example 可见的领导力、以身作则
+
+> 考试里怎么用：3.2 改善安全文化的核心答案。高层要让工人「看得见」他们重视安全：自己守规矩（walk the talk）、做安全巡视、亲自跟进工人提出的问题、主持安全委员会、做决定前先协商。
+
+> ⚠️ 易错：只写 "management should show commitment" 太笼统，要写具体做什么（巡视、戴 PPE、主持会议、跟进问题）以及为什么有用（工人看到高层重视，更愿意报告和守规矩）。
+
+> **题型：高层怎样展示对安全的承诺？（3.2，p279、p282）**
+> 场景：总经理只在出事后才下车间，进车间也不戴安全帽。
+> 逻辑：高层不以身作则 → 工人觉得规则可以不守 → 应做定期可见的安全巡视，自己遵守规则，并跟进工人提出的问题。
+> *The managing director should carry out regular visible safety tours, wear the correct PPE and personally follow up the concerns raised by workers, so that workers see that health and safety is valued.*
+
+> 常见搭配：
+> - lead by example 以身作则
+> - walk the talk 言行一致
+> - carry out visible safety tours 做可见的安全巡视
+> - personally follow up issues raised 亲自跟进提出的问题
+
+> 笔记关联：
+> - ⭐⭐ Reinforce（3.2）：以身作则能强化「安全很重要」的信息
+> - ⭐⭐ Visible Advocates 看得见的倡导者
+
+- Workers quickly notice whether senior managers "walk the talk," for example by wearing PPE correctly, allocating resources for safety improvements, or refusing to cut corners to meet deadlines.（p279）
+- Carrying out visible safety tours and visiting frontline areas to talk with workers about concerns, personally following up on issues raised.（p282）
 
 ## ⭐⭐⭐ Moral implications ['ɪmplɪˈkeɪʃnz] 道德层面的影响、道德后果
 
@@ -3257,6 +3363,28 @@
 - Used correctly, disciplinary procedures reinforce the importance of safe behaviour.（p284）
 
 # 3.3 Competent Workers（教材 p286–314）
+
+## ⭐⭐⭐ Competence 能力、胜任
+
+> 考试里怎么用：能力 = 培训 + 技能 + 经验 + 知识，并能把它们用于安全完成任务；态度和体能也有影响。3.3 的核心词，评价「工人是否胜任」、建议「怎样确保胜任」时都用。
+
+> ⚠️ 易错：有证书或干了很多年 ≠ 有能力。只看证书不够，要观察实际操作；资历长的人也可能自满，仍需复训（p289–290）。不要把 competence 和 training 当成一回事：培训只是能力的一部分。
+
+> **题型：怎样确认工人有能力安全作业？（3.3，p288–290）**
+> 场景：新招的叉车司机有驾照，但第一天就撞了货架。
+> 逻辑：证书不代表能力 → 应查看培训记录、面试提问，并在上岗前观察他实际驾驶，确认他能安全作业。
+> *Although the driver held a licence, the employer should have assessed his competence by observing him operating the forklift before allowing him to work unsupervised.*
+
+> 常见搭配：
+> - assess workers' competence 评估工人能力
+> - training, skills, experience and knowledge 培训、技能、经验和知识
+> - observe them carrying out the task 观察他们实际操作
+> - competent to carry out the task safely 能胜任、安全完成任务
+
+> 笔记关联：
+> - ⭐⭐⭐ Agency workers（3.3）：派遣工有同类经验，也要确认他们胜任本场所的工作
+
+- Competence is defined by the UK's HSE as: "The combination of training, skills, experience and knowledge that a person has and their ability to apply them to perform a task safely. Other factors, such as attitude and physical ability, can also affect someone's competence."（p286）
 
 ## ⭐⭐⭐ Agency workers / Agency staff  劳务派遣工、中介临时工
 
@@ -3390,6 +3518,29 @@
 
 - Following Safe Systems of Work (SSoW): Training on how to read, understand, and strictly follow the documented, step-by-step safe operating procedures for their daily tasks.（教材 3.03，p305）
 
+## ⭐⭐ Refresher training 复训
+
+> 考试里怎么用：技能会随时间退化，人也会自满，所以要定期复训。场景里出现「多年前培训过」「最近违规和险兆增加」，就是建议复训的依据。风险越高，复训越频繁。
+
+> ⚠️ 易错：发生事故不一定要复训，只有调查发现培训不足是原因时才写复训（3.3 视频练习错题）。写复训要说明依据：标准下滑、技能退化，或高风险任务。
+
+> **题型：什么时候需要培训？（3.3，p291–292）**
+> 场景：仓库员工五年前做过搬运培训，最近检查发现很多人弯腰搬重物。
+> 逻辑：标准下滑（deterioration in standards）→ 说明培训效果减退 → 安排复训并加强监督。
+> *Inspections show a deterioration in manual handling standards, so refresher training should be provided, as skills fade over time.*
+
+> 常见搭配：
+> - periodic refresher training 定期复训
+> - skills fade over time 技能随时间退化
+> - complacency can set in 会产生麻痹大意
+> - the higher the risk, the more frequent the training 风险越高，培训越频繁
+
+> 笔记关联：
+> - ⭐⭐⭐ Deterioration（3.3）：标准下滑是安排复训的信号
+> - ⭐⭐ At … intervals（2.2）：*initial and refresher training*
+
+- Skills fade with time, especially if not used. And complacency can set in leading to a deterioration of safe behaviours. So periodic refresher training should be provided. The frequency of this training should be based on the risk of injury.（p292）
+
 ## ⭐⭐ Misuse vs Interfere with 滥用 vs 擅动破坏（安全设备）
 
 > 考试里怎么用：对应工人的核心法律义务与职责（`1.4` R164、`2.6` p231、`3.03` p304）——不得**故意或鲁莽地**滥用或擅动破坏任何为健康与安全提供的设备。
@@ -3501,6 +3652,50 @@
 
 # 3.4 Good Communication Within the Organisation（教材 p315–338）
 
+## ⭐⭐ Check understanding 确认对方理解
+
+> 考试里怎么用：沟通不是把信息发出去就完了，接收方要反馈，确认收到并理解。官方考试反馈 Task 3（改善口头沟通）的得分点之一。场景里出现语言障碍、新员工、重要书面信息时都可以用。
+
+> ⚠️ 易错：只写 "communicate clearly" 不得分，要写**怎样确认**：请对方复述、提问、示范操作，或书面信息发出后打电话或当面跟进。
+
+> **题型：怎样改善口头沟通？（3.4，官方考试反馈 Task 3）**
+> 场景：主管用英语给新来的外籍工人交底，工人一直点头说 "OK"，结果没按程序作业。
+> 逻辑：只单向讲 → 不知道对方是否听懂 → 应请工人复述关键步骤或示范一遍，必要时翻译。
+> *After the briefing, the supervisor should ask the new workers to repeat the key steps or demonstrate the task, to check that they have understood the safe method.*
+
+> 常见搭配：
+> - check / confirm understanding 确认理解
+> - ask them to repeat back the key points 请对方复述要点
+> - demonstrate the task 示范操作
+> - follow up with a quick chat or phone call 当面或打电话跟进
+
+> 笔记关联：
+> - ⭐⭐⭐ Lines of communication / Feedback loop（2.6）
+
+- The receiver should provide feedback to confirm they have received and understood the message and to offer a response.（p318）
+
+## ⭐⭐ Toolbox talk 班前会、工具箱会议
+
+> 考试里怎么用：主管或直线经理和班组之间的简短互动交底，讲一个安全主题，同时听取工人意见。答「改善沟通」「改善协商」都能用。
+
+> ⚠️ 易错：班前会只让人签名会变味，工人会觉得是为了防索赔（p333）。要写成**互动**的：提前准备好问题，让工人发言、提意见。
+
+> **题型：怎样改善一线的安全沟通？（3.4、3.5）**
+> 场景：主管每周一念一遍安全规定，大家签名就散会，没有人提问。
+> 逻辑：单向宣讲 → 工人不参与、不提问 → 改成互动班前会，用准备好的问题引导讨论，听取工人对作业方法的意见。
+> *Supervisors should use pre-prepared questions to turn toolbox talks into a two-way discussion, so that workers can raise concerns about how the task is carried out.*
+
+> 常见搭配：
+> - deliver a toolbox talk 开班前会
+> - interactive toolbox talks 互动式班前会
+> - log attendance 登记出席
+> - seek the opinions of the team 听取班组意见
+
+> 笔记关联：
+> - 读懂即可的词 Demean（3.4）：只让人签名会让班前会变味
+
+- Toolbox talks are short briefings or interactive talks between a frontline supervisor or line manager and their team about a safety topic.（p333）
+
 ## ⭐⭐ Shift handovers 班次交接、交接班
 
 > 考试里怎么用：3.4 怎样改善沟通（p336）。交接班是不同班次之间传递危险信息的关键时刻；场景里出现「上一班发现的问题，下一班不知道」就用它。
@@ -3544,6 +3739,30 @@
 
 # 3.5 Cooperation and Consultation With the Workforce and Contractors（教材 p339–362）
 
+## ⭐⭐⭐ Health and safety committee 安全委员会
+
+> 考试里怎么用：管理层代表和员工代表定期开会，是大组织协商员工的主要方式。官方样卷 Task 4 问「安排哪些正式会议改善协商」，安全委员会是首选答案；还常考「评价委员会是否有效」「拟一份议程」。完整的特点表和议程见 QA.md 3.5。
+
+> ⚠️ 易错：委员会是协商和战略机构，不负责日常安全监督。评价时看：成员是否均衡、管理层代表有没有权限拍板、有没有数据、行动有没有负责人和期限、结果有没有反馈给全体员工。
+
+> **题型：评价安全委员会是否有效（3.5，p357–360）**
+> 场景：委员会全是经理，一年开两次，同一个照明问题讨论了三次还没解决。
+> 逻辑：没有员工代表 → 听不到一线声音；行动没人负责 → 变成只讨论不落实的会（talking shop）→ 应加入员工代表，每项行动指定负责人和期限，下次会议检查进度。
+> *The committee is made up only of managers and the lighting issue has been discussed three times without action, so it has become a talking shop. Elected worker representatives should be added, and each action should have a named owner and deadline.*
+
+> 常见搭配：
+> - a balance of management and worker representatives 管理层和员工代表人数均衡
+> - managers with enough seniority and authority 有足够职级和权限的管理层代表
+> - actions with named owners and deadlines 有负责人和期限的行动
+> - communicate the outcomes to all employees 把结果告诉全体员工
+
+> 笔记关联：
+> - ⭐⭐⭐ Trade Union Safety Representatives（3.3）
+> - ⭐ Tiered structure（3.5）
+
+- The H&S Committee is a regular meeting between representatives of management and workers.（p355）
+- For a committee to be effective, it must have the right structure, membership, authority, and attitude. Otherwise, it risks becoming a "talking shop" that achieves little.（p357）
+
 ## ⭐⭐⭐ Liaison group 联络小组 / ⭐⭐ A point of contact 联系人、对接人 / H&S Coordinator / Building Safety Lead 安全协调员／楼宇安全负责人
 
 > **考试里怎么用**
@@ -3578,6 +3797,28 @@
 
 - Each organisation should appoint a named person responsible for liaising on health and safety matters — often called the H&S Coordinator or Building Safety Lead.（Studybook 3.05，p350）
 - Clients should nominate a point of contact for contractors to liaise with during the work. This person is responsible for looking after them, supervising them, answering any questions, and giving any necessary work authorisations.（旧版教材）
+
+## ⭐⭐ Worker participation 员工参与
+
+> 考试里怎么用：让员工真正参与安全管理，而不只是听指令：参与风险评估、制定安全作业方法、事故调查、检查、试用新 PPE、选新设备。可以直接参与，也可以通过代表参与。答「员工参与有什么好处」「怎样改善文化」时用。
+
+> ⚠️ 易错：参与和协商都要在决定**之前**；先定好再通知不算。写好处时要说明为什么：工人最了解危害、控制措施更实际、自己参与设计的程序更愿意遵守。
+
+> **题型：员工参与有什么好处？（3.5，p346–347）**
+> 场景：公司没问工人就买了新手套，工人发现太滑，拿不住零件，全部退回。
+> 逻辑：没让工人参与选型 → 手套不适用、浪费钱 → 应先让工人试用并反馈，再决定采购。
+> *Workers should have been involved in trialling the new gloves before purchase, as they understand the task best and their feedback would have avoided wasted spending on unsuitable PPE.*
+
+> 常见搭配：
+> - involve workers in risk assessments 让工人参与风险评估
+> - give workers a voice in decisions 让工人在决策中有发言权
+> - a sense of ownership 主人翁意识
+> - reduced resistance to change 减少对变化的抵触
+
+> 笔记关联：
+> - ⭐⭐⭐ Consultation（1.8）：协商是员工参与的主要方式
+
+- Worker participation means actively involving employees in the management of health and safety, beyond simply following instructions. It is about giving workers a voice in decisions that affect their health, safety, and wellbeing at work.（p344）
 
 ## ⭐⭐ Define the interface 明确作业衔接点及职责分界
 
@@ -3615,6 +3856,100 @@
 - Larger organisations often establish a tiered structure, with local committees at site or departmental level and a group or corporate committee to coordinate organisation-wide policy and share learning between sites.（Studybook p358）
 
 # 3.6 Human Factors（教材 p363–377）
+
+## ⭐⭐⭐ Organisational / Job / Individual factors 组织因素／工作因素／个人因素
+
+> 考试里怎么用：human factors 的三类，3.6 最核心的答题词。考题常分开问：*What organisational factors…* / *What individual factors…*。完整例子表见 QA.md 3.6。
+> - **Organisational factors**：组织怎么领导和管理，如管理层不重视、目标不现实、倒班安排、缺乏监督、缺少制度
+> - **Job factors**：离具体任务更近，如现场杂乱、仪表设计混乱、程序脱离实际、工具不合适
+> - **Individual factors**：人本身的特点，如能力和经验不足、疲劳、生病、态度、性格
+
+> ⚠️ 易错：
+> - human factors ≠ individual factors，三类都包括（p364）
+> - 个人因素是人的**特点**，不是行为或感受：「一时分心」不算，「容易分心的人」才算（p372）
+> - 题目只问一类就只写这一类；组织和工作因素的区别看离任务多远（p368）
+
+> **题型：哪些组织因素导致了事故？（3.6，Compassa 例题 12 分）**
+> 场景：为了赶订单，经理把产量目标提高了三成；夜班没有主管；工人没有经过新机器的培训。
+> 逻辑：每点写成「场景事实 → 这是组织因素 → 怎样影响了工人的行为」。
+> *Management increased production targets by 30% to meet the order, an organisational factor that put pressure on workers to rush and remove guards.*
+
+> 常见搭配：
+> - an organisational / job / individual factor that... 一个……的组织／工作／个人因素
+> - contributed to the accident 导致了事故
+> - influence behaviour in a way that can affect health and safety 以影响安全的方式影响行为
+
+> 笔记关联：
+> - Element 4 事故调查：根本原因通常是组织因素（p364）
+
+- Human factors are things which cause people to perform badly (make mistakes) or break rules (deliberate violations).（p364）
+- When we say, "Human Factors", many people often think "Individual Factors" because Human = Individual. This is INCORRECT.（p364）
+- Commonly, organisational factors cause the job and individual factors.（p376）
+
+## ⭐⭐⭐ Human error / Violation 人为失误／违规
+
+> 考试里怎么用：人的因素导致两种结果：**无意出错**（performing badly / making mistakes）和**故意违规**（deliberate violations）。分析工人为什么出事时，先判断是哪一种，再找背后的组织、工作原因。
+
+> ⚠️ 易错：判断违规要看工人是否**明知要求仍有意偏离**；场景只说「没戴安全帽」，还不能确定是违规还是失误。即使是违规，也要找背后的原因（赶工期、程序不实际、没人监督），不要直接建议处分。
+
+> **题型：工人为什么没有按程序作业？（3.6）**
+> 场景：工人知道清理传送带前要上锁，但因为每次上锁要找主管拿钥匙，耽误产量，就直接伸手清理。
+> 逻辑：明知规定仍故意不做 → 违规 → 背后是程序不实际、产量压力（组织和工作因素）→ 简化上锁程序、调整产量目标。
+> *The worker deliberately bypassed the lock-off procedure, which is a violation, but it was encouraged by production pressure and an impractical procedure.*
+
+> 常见搭配：
+> - make a mistake / human error 出错／人为失误
+> - a deliberate violation 故意违规
+> - break the rules 违反规定
+> - deliberately bypass the procedure 故意绕过程序
+
+> 笔记关联：
+> - ⭐⭐ Workarounds（3.6）：程序不实际，员工自行变通
+> - ⭐⭐⭐ Disciplinary procedures（3.2）：故意或鲁莽的违规才适用处分
+
+- Human factors are things which cause people to perform badly (make mistakes) or break rules (deliberate violations).（p364）
+
+## ⭐⭐ Fatigue / Work patterns 疲劳／排班模式
+
+> 考试里怎么用：倒班和工作时间安排是**组织因素**，会导致工人疲劳（**个人因素**），疲劳又让人反应慢、判断差、漏掉安全步骤。教材讲三类因素的联系时反复用这个例子。
+
+> ⚠️ 易错：分清原因在哪：公司排了连续夜班 → 写组织因素（work patterns）；工人自己失眠、家里有新生儿 → 写个人因素（fatigue）。改进措施写调整排班、保证班次之间的休息。
+
+> **题型：哪些人的因素导致了事故？（3.6）**
+> 场景：司机连续上了 4 个夜班，每班 12 小时，凌晨 4 点撞上了货架。
+> 逻辑：排班不合理（组织）→ 司机疲劳（个人）→ 反应慢、判断差 → 发生事故；应调整排班，保证足够休息。
+> *Four consecutive 12-hour night shifts, an organisational factor, are likely to have left the driver fatigued, slowing his reactions and impairing his judgement.*
+
+> 常见搭配：
+> - poorly designed shift patterns 设计不合理的排班
+> - insufficient breaks between shifts 班次之间休息不足
+> - slower reaction times / impaired judgement 反应变慢／判断力下降
+> - change shift patterns to reduce fatigue 调整排班减少疲劳
+
+- Work patterns. The times and days you work have a significant impact on fatigue and concentration.（p366）
+- Poor design of shift patterns and insufficient breaks between shifts (organisational factors) can result in workers being tired (individual factor).（p376）
+
+## ⭐⭐ Unrealistic targets / Production pressure 不现实的目标／生产压力
+
+> 考试里怎么用：组织因素里最常见的场景线索。目标和期限不现实 → 工人赶工、走捷径（拆防护罩让机器跑得更快、开车超速）。
+
+> ⚠️ 易错：不要只写「工人走捷径」，要写出是谁定的目标、目标怎样造成压力（组织因素），再写工人的行为。
+
+> **题型：哪些组织因素导致工人走捷径？（3.6）**
+> 场景：经理要求每小时包装量从 200 件提高到 300 件，工人拆掉了防护罩让机器跑得更快。
+> 逻辑：目标不现实（组织）→ 生产压力 → 工人为了达标拆防护罩 → 应在定目标时考虑安全作业所需的时间。
+> *The unrealistic target of 300 units per hour created production pressure that encouraged workers to remove the guard to run the machine faster.*
+
+> 常见搭配：
+> - unrealistic targets and deadlines 不现实的目标和期限
+> - production pressure 生产压力
+> - rushing and corner-cutting 赶工和走捷径
+> - prioritise output over safety 把产量放在安全之上
+
+> 笔记关联：
+> - ⭐⭐ Cutting corners（1.9）
+
+- Unrealistic targets and deadlines can lead to rushing and corner-cutting. For example, machines can often be run faster if guards are removed.（p366）
 
 ## ⭐⭐ Confusing displays and controls 容易引起混淆的显示装置和控制装置
 
@@ -3719,6 +4054,43 @@
 > **考试里怎么用**
 > 题目问 individual factors 时，如果场景既提到员工认为“不会出事”，又提到他跳过检查，就可以把心态和行为连起来写：
 > *The worker’s complacency may have led them to underestimate the risk and skip the pre-start checks.*
+
+## ⭐ Hazard awareness / Hazard perception 危险意识／危险感知
+
+> 考试里怎么用：个人因素之一（p375）。**Hazard perception** 是身体上看到或听到危险；**hazard awareness** 是心里明白它为什么危险。工人看到了地上的液体，却不知道它会腐蚀皮肤，就是缺乏危险意识。
+
+> ⚠️ 易错：不要混用。看不见、听不到（照明差、听力障碍）是感知问题；看见了但不知道危险，是意识问题，对应的改进是培训和信息。
+
+> **题型：哪些个人因素导致了事故？（3.6）**
+> 场景：新员工看到地上的白色粉末，以为是灰尘，直接用手擦掉，结果手部灼伤。
+> 逻辑：看到了（有感知）但不知道是腐蚀性化学品（缺乏危险意识）→ 应在入职培训中讲清现场化学品的危害。
+> *The new worker saw the powder but lacked hazard awareness, as he did not know it was corrosive, so training on the chemicals used on site is needed.*
+
+> 常见搭配：
+> - lack of hazard awareness 缺乏危险意识
+> - fail to perceive the hazard 没有察觉危险
+
+- Hazard awareness: While hazard perception is the physical ability to see or hear something, hazard awareness is the mental understanding of why that thing is dangerous.（p375）
+
+## ⭐ Job rotation 轮岗
+
+> 考试里怎么用：减轻工作单调、无聊的措施（p377）。个人因素管不了，但可以用组织和工作上的安排减轻它的影响，比如轮岗、调整排班、酒精药物检测。答「改进」题时用。
+
+> ⚠️ 易错：轮岗针对的是单调重复、注意力下降；如果问题是疲劳，写调整排班；如果问题是重复搬运，还要考虑人体工学。
+
+> **题型：怎样减少重复单调工作带来的失误？（3.6）**
+> 场景：质检员整天盯着传送带检查同一种零件，下午漏检明显增加。
+> 逻辑：工作单调 → 警觉性下降 → 漏检 → 安排轮岗，定时换到其他岗位。
+> *Job rotation should be introduced so that inspectors move between tasks every two hours, reducing monotony and helping them stay alert.*
+
+> 常见搭配：
+> - introduce job rotation 安排轮岗
+> - reduce monotony and boredom 减少单调和无聊
+
+> 笔记关联：
+> - ⭐⭐ Cognitive load / underload（3.6）：单调工作导致注意力下降
+
+- Job rotation can be introduced to share jobs and reduce monotony and boredom.（p377）
 
 # 读懂即可的词（不用于答题表达）
 
