@@ -1216,10 +1216,6 @@ QA.md
 - *The company has arranged monthly workplace inspections by supervisors, which helps to check that controls are being applied in practice.*
 - *A health and safety committee with worker representatives meets every quarter, which provides a formal arrangement for consultation.*
 
-### 视频练习截图
-
-（暂无）
-
 ### 我的题目和案例
 
 #### Q:Based on the scenario only, what practical arrangements are currently in place to ensure the effectiveness of the health and safety policy?
@@ -1331,10 +1327,6 @@ QA.md
 - *Workers have stopped reporting near misses because they fear reprisals, so the true level of risk is hidden from management.*
 - *On the positive side, the company has a safety committee with worker representatives, which shows some commitment to consultation.*
 
-### 视频练习截图
-
-（暂无）
-
 ### 我的题目和案例
 
 #### Q:With reference to the scenario, comment on the organisation’s health and safety culture. (10)
@@ -1346,7 +1338,7 @@ QA.md
 **大纲：** 3.2 概述怎样改善安全文化（Summarise how health and safety culture at work can be improved）。管理层承诺是第一个手段，没有高层承诺，其他手段都很难推动。
 
 **常考问法：**
-- 📣 *Based on the scenario only, give examples of how verbal communication between all workers at the café could be improved. (11)*（官方考试反馈 Task 3，考的是 3.2；内容见 3.3 p310–314 和 3.4）
+- 📣 *Based on the scenario only, give examples of how verbal communication between all workers at the café could be improved. (11)*（官方考试反馈 Task 3，考的是 3.2；内容见 3.4 课）
   - 考官说失分原因：只说需要改进什么，**没写怎么做**；没写清**谁和谁沟通什么**（如经理→工人、老板→经理）；泛泛写沟通方法或沟通的重要性，不联系场景
 - 可能问法：评价管理层的承诺；建议高层怎样展示承诺、怎样参与安全
 
@@ -1443,13 +1435,13 @@ QA.md
 
 ### 考试重点
 
-**大纲：** 3.2 改善安全文化的第二个手段：工人有能力胜任工作（选人、评估能力、培训）。p310–314 的沟通内容也属于 3.2。
+**大纲：** 3.2 改善安全文化的第二个手段：工人有能力胜任工作（选人、评估能力、培训）。p310–314 的沟通内容和 3.4 课重复，复习看 3.4。
 
 **常考问法：**
 - 📖 *Based on the scenario only, suggest what types of training should be provided within the organisation to prevent this incident from reoccurring. (10)*（p293）
 - 📖 *You have been asked to redesign the content of the organisation's induction training. What contents should you include? (10)*（p295）
 - 📖 *What types of training should be provided for each of the different types of worker?*（p297，教材说考官爱考：从场景里找缺了什么培训）
-- 📣 改善口头沟通（官方考试反馈 Task 3，见 3.2 课）
+- 📣 改善口头沟通（官方考试反馈 Task 3，见 3.4 课）
 
 #### ⭐⭐⭐ 不同人群需要什么培训（p296–309）
 做法：从场景里的失败找到缺的培训 → 写**谁**、**什么培训**、**培训后能做到什么**。
@@ -1492,13 +1484,8 @@ QA.md
 - 能力 = 培训 + 技能 + 经验 + 知识，并能把它们用于安全完成任务；态度和体能也有影响
 - 先看**身体和心理能力**（capability）：体力不够、容易紧张、视力不好就不安排相应工作（可以合理调整）
 
-#### ⭐⭐ 怎样改善沟通（p310–314，对应 📣 Task 3）
-- 高层到现场时主动倾听；鼓励无责报告；以身作则；开门政策
-- 双向沟通；用好安全代表和安全委员会
-- 会议第一项讲安全；规范交接班；每月安全主题活动；一对一考核时谈安全
-- 控制环境（安静、人数少）；多种方式结合；**翻译 + 伙伴制**；多用图示
-- 不用行话；邮件简短；图文结合；讲故事
-- 互动式班前会；公告栏放在人多的地方并及时更新；**确认对方理解**
+#### ⭐ 怎样改善沟通（p310–314）
+- 和 3.4 课 p335–338 内容相同，见 3.4 课
 
 #### ⚠️ 易错
 - 发生事故**不一定**要培训：只有调查发现培训是原因时才培训（视频练习错题）
@@ -1539,4 +1526,273 @@ QA.md
 
 - For instance, if staff fail to report near misses, the missing element is incident reporting training; if contractors are allowed to work unsafely, the gap lies in manager training on contractor control and permit-to-work systems.
 
-## 3.04 Good Communication Within the Organisation
+## 3.4 Good Communication Within the Organisation（教材 p315–338）
+
+### 考试重点
+
+**大纲：** 3.2 概述怎样改善安全文化：良好的沟通是改善文化的手段之一。
+
+**常考问法：**
+- 📣 *Based on the scenario only, give examples of how verbal communication between all workers at the café could be improved. (11)*（官方考试反馈 Task 3，考的是 3.2）
+- 📖 *How could health and safety communication be improved at this organisation? (10)*（p319）
+
+#### ⭐⭐⭐ 考官说多数人失分的原因（官方考试反馈 Task 3）
+1. 只说需要改进什么，**没写怎么做**
+2. 没写清**谁和谁沟通什么**（如经理 → 工人、老板 → 经理）
+3. 泛泛写沟通方法、沟通的重要性，或「用清楚的语言」「有同理心」，**不联系场景**
+4. 照抄场景不解释：只说「机器上没挂 Danger 牌」，没说「所以承包商不知道机器有故障」
+5. 句子不完整；11 分的题要写很多不同的点
+
+得分写法：场景里谁没把什么信息告诉谁 → 造成什么问题 → 具体怎么改（谁、用什么方式、确认对方理解）。
+
+#### ⭐⭐⭐ 怎样改善沟通（p335–338，「改进」题直接用）
+
+| 类别 | 做法 |
+|---|---|
+| **开放、可见的文化** | 高层巡视时主动倾听工人的顾虑；无责报告，真诚提出问题不受惩罚；经理以身作则（戴 PPE、看到隐患马上处理）；开门政策，经理和安全顾问容易接近 |
+| **协商和双向反馈** | 双向沟通：鼓励提问和反馈，确认对方真的听懂；通过工会或员工安全代表沟通；安全委员会开会，结果反馈给全体员工；意见箱和匿名报告 |
+| **把安全融入日常工作** | 所有会议第一项讨论安全，排在产量目标之前；**规范交接班**：交班人员向接班人员说明新危险、故障设备和安全警示；每月安全主题活动；一对一考核时谈安全表现 |
+| **克服障碍** | 在安静、没有干扰的地方开会和交底；控制人数，让每个人都能发言提问；口头、书面、图示结合；**翻译核心规定 + 伙伴制**（新人、派遣工跟有经验的同事）；用图片和视频帮助有语言障碍、不识字或阅读障碍的人 |
+| **内容清楚** | 不用行话、技术术语或法律腔；邮件简短，重点放最前面；图片配简短文字说明；讲故事、用专业视频吸引注意力 |
+| **用好具体渠道** | 班前会要互动，提前准备好问题引发讨论；公告栏放在食堂、更衣室等人多的地方，醒目并定期更新；内网安全信息分类清楚、容易找到；**重要的书面信息发出后，当面或打电话确认对方读了、懂了** |
+
+#### ⭐⭐ 三种沟通方式的优缺点（p319–324）
+评价场景里的沟通是否有效时用：方式本身的缺点 + 场景里的人（语言、识字、听力、视力）。
+
+| 方式 | 优点 | 缺点 |
+|---|---|---|
+| **口头**（会议、交底、谈话、培训） | 面对面，能看表情；可以当场提问反馈、确认理解；适合简单指令；随时可以说 | 语言障碍、口音；行话；长而复杂的指令容易忘；噪声、干扰；听力障碍；讲的人表达不清或赶时间；传给多人时每次说法不一样（传话走样） |
+| **书面**（邮件、程序、公告、警示） | 适合长而复杂的信息，可以反复查看；每个人收到的内容一样；容易翻译；**有记录**，可用于审核和法律抗辩 | 不识字、阅读障碍、语言障碍、视力障碍；容易过时；太长没人看；不能当场提问、不能确认对方读懂；行话或法律腔看不懂；潮湿或脏的地方不能用纸 |
+| **图示**（海报、标志、视频、照片） | 大多数人看得懂；不受语言和识字限制；可以挂在显眼处；安全标志颜色有国际标准；制作便宜 | 看久了变成「墙纸」没人注意；图片意思不一定清楚，要配文字；会被损坏、涂改、撕掉、晒褪色；色盲和视力障碍的人看不全；视频难更新；标志多，更新费力 |
+
+#### ⭐⭐ 为什么要多种方式结合（p317–318）
+- 不同的人对不同方式反应不同
+- 同一信息用不同形式重复，能强化信息、避免看久了麻木
+- 语言障碍：听不懂口头指令的外籍工人，可能看得懂配图的书面指令
+- 不识字或有阅读障碍的人
+- 书面沟通留下证据，可用于审核或法律抗辩
+- 有些方式更能吸引注意（视频、讲故事），法律腔的书面方针很快让人厌倦
+- 有些方式能反馈：口头交底可以提问，安全标志不能
+- 沟通是双向的：接收者要反馈，确认收到并理解（Schramm 模型，p318）
+
+#### ⭐ 具体渠道的问题（p326–334）
+- **公告栏**：位置要选在员工常去的地方；多块公告栏难以维护，容易过时；内容不醒目就没人看（委员会纪要、方针几乎没人读）；不更新就会被贴满菜单、广告
+- **视频**：调动多种感官，讲故事有感染力；大多不能互动、没有知识检查；难更新
+- **内网**：存程序和报告表很方便，但工人很少主动去看 → 发邮件附链接；内容要分类清楚
+- **邮件**：容易群发，可以设已读回执、方便回复；但人们邮件太多不看，附件常被忽略 → 写短、重点放前面，重要信息电话或当面跟进
+- **班前会（toolbox talk）**：主管和班组的简短互动交底；要求每人签名会让人觉得是为了防索赔、走形式 → 登记出席即可；提前给经理准备好卡片和问题
+
+#### ⚠️ 易错
+- 「用清楚的语言」「有同理心」太泛，考官明确说这种不加分；要写具体做法
+- 问 verbal communication 就只写口头沟通的改进，不要写公告栏、邮件
+- 每点写清谁 → 谁 → 什么信息 → 怎样确认理解
+- 只是把信息发出去不等于沟通成功：要写**确认对方理解**（复述、提问、演示）
+
+#### 答题句
+- *At shift handover, the night supervisor should tell the incoming day team which forklift has faulty brakes and ask them to repeat back that it must not be used until repaired.*
+- *The site manager should brief the contractor face to face on the machine fault before work starts and check that they have understood which machine is isolated.*
+- *Key safety rules should be translated into the workers' first languages, and each new agency worker should be paired with an experienced colleague who can demonstrate the safe method.*
+- *Toolbox talks should include questions for the team, so that the supervisor can check understanding rather than just collecting signatures.*
+
+### 我的题目和案例
+
+#### Q:How could health and safety communication be improved at this organisation? (10)
+
+## 3.5 Cooperation and Consultation With the Workforce and Contractors（教材 p339–362）
+
+### 考试重点
+
+**大纲：** 3.2 改善安全文化的手段之一：与员工协商、让员工参与；共用场所里各单位之间的合作。
+
+**常考问法：**
+- 🧪 *What formal meetings could you plan, that are likely to help improve consultation in this workplace? (5)*（官方样卷 Task 4；p341）
+- 📖 *Suggest a possible agenda for future health and safety committee meetings. (10)*（p356）
+- 可能问法：评价安全委员会是否有效；员工参与有什么好处；共用场所怎样合作（和 1.8 一起复习）
+
+#### ⭐⭐⭐ 协商 ≠ 沟通（p339）
+- **沟通**：传递信息，可以是单向，也可以是双向
+- **协商**：在**做决定之前**征求对方意见。决定做完了才问，对文化有害
+- 场景里「管理层先定好新排班，再通知工人」→ 是沟通，不是协商
+
+#### ⭐⭐⭐ 协商的方式（p340–341）
+「formal meetings」题只写**正式会议**，并联系场景说明为什么能改善协商：
+- **安全委员会**：管理层和员工代表定期开会
+- 例行班组会议把安全作为固定议题
+- 全员大会（town hall）
+- 班前会（toolbox talk）
+- 专项工作组：工人和经理一起解决某个具体问题
+
+其他方式（不属于正式会议）：一对一谈话、管理层巡视时的非正式交流、让员工参与风险评估、问卷调查、意见箱、内网投票、公告栏和简报（要鼓励反馈）
+
+#### ⭐⭐⭐ 有效安全委员会的特点（p355–360，评价题直接用）
+
+| 特点 | 有效 | 场景里无效的迹象 |
+|---|---|---|
+| 目的和范围 | 定位为协商和战略机构，覆盖所有部门 | 只讨论日常琐事；漏掉某些部门 |
+| 人数和结构 | 人数适中；大组织分两级（场所委员会 + 集团委员会） | 人太多开不出结果；人太少代表不了员工 |
+| 成员 | 管理层和员工代表人数均衡；管理层代表**有职级和权限**拍板、调资源；员工代表有时间、培训和支持 | 全是经理；管理层代表做不了主 |
+| 态度 | 合作、互相尊重、找解决办法，不互相指责 | 「us and them」对立（p362 案例） |
+| 角色 | 主席控制议程，秘书写纪要、跟踪行动 | 没人主持，开成聊天会 |
+| 权限 | 能提建议，在一定范围内能做决定；上报的建议要有回复时限 | 建议总被忽视 → 失去公信力 |
+| 会议 | 定期开（如每季度）；提前发议程；纪要写清行动、负责人、期限 | 很久不开；没有纪要 |
+| 信息 | 能看到事故、险兆数据，检查、审核结果，绩效指标 | 没有数据，只凭感觉讨论 |
+| 高层参与 | 高层出席，并跟进、给资源 | 高层不来，或来了不落实 |
+| 跟进 | 每项行动有期限和负责人，下次会议检查进度 | 同一问题反复讨论没人处理（talking shop） |
+| 反馈 | 会议结果通过公告栏、简报、班前会告诉全体员工 | 员工不知道开会讨论了什么 |
+| 评估 | 定期评估委员会本身：出勤率、行动完成率、员工反馈 | 从不评估 |
+
+#### ⭐⭐ 委员会议程（p359、p361，「议程」题直接用）
+- 确认上次会议纪要
+- 检查上次行动的进度
+- 事故、险兆、职业病报告和调查结果
+- 检查、审核、调查问卷的结果
+- 变更对安全的影响（新设备、新流程）
+- 培训需求和资源计划
+- 新法律或指南的影响
+- 不合规情况的讨论，商定改进办法
+- 员工代表提出的问题
+
+#### ⭐⭐ 员工参与的好处（p345–347）
+- 危害识别更全面：工人最清楚自己面对的危害
+- 控制措施更实际、更可行
+- 工人参与设计的程序，更愿意遵守
+- 及早发现新风险；新 PPE、新流程先试用，避免浪费（Will 的 £500 手套案例）
+- 对变化的抵触更少；士气更高；信任和沟通更好
+- 事故和险兆更少；满足法律要求
+- 能提醒管理层照顾弱势群体（年轻人、残障员工、孕妇）
+
+#### ⭐⭐ 安全代表的权利（R164 para 12(2)，p342–343）
+- 获得足够的安全信息，能评估影响安全的因素、提出改进建议
+- 重大安全措施实施前被协商；工作流程、岗位变化前参与讨论
+- 履职时不被解雇或受到其他不利对待
+- 能进入所有工作区域，在工作时间和工人谈安全
+- 能自由联系劳动监察员
+- 有带薪时间履职和参加培训；可以咨询专家
+
+#### ⭐⭐ 共用场所的合作（p348–351，和 1.8 一起复习）
+- 法律依据：C155 第 17 条、R164 第 11 段，同时在一个场所作业的单位必须合作
+- 困难：各租户各管各的；公共区域（走廊、电梯、疏散通道）归谁管不清楚；各单位标准不同
+- 改进：明确公共区域职责并写进租约；共享风险评估和应急程序；成立联络小组定期开会；全楼统一一套疏散安排；联合入职培训；联合检查并共享结果；每家指定一名联系人；新租户入住或布局变化时重新评审
+
+#### ⚠️ 易错
+- 先决定再问 ≠ 协商；协商要在决定之前
+- 问 formal meetings 就只写正式会议，不写问卷、意见箱
+- 安全委员会是协商和战略机构，不负责日常安全监督
+- 安全代表最好是自愿的，硬指派的人往往没有热情（p343）
+
+#### 答题句
+- *A health and safety committee with a balance of managers and elected worker representatives should meet quarterly, so that workers' concerns about the night-shift lighting are discussed before decisions are made.*
+- *Management should consult workers before introducing the new shift pattern, rather than informing them after the decision has been made.*
+- *Actions agreed at the committee should have named owners and deadlines, and progress should be reviewed at the next meeting, so that it does not become a talking shop.*
+
+### 视频练习截图
+
+![3.5 视频练习：ILO C155 对协商的要求](img/3.5-quiz-c155-consultation.png)
+
+> 视频练习要点：
+> - ✅ 雇主应与安全代表协商；✅ 安全代表应接受充分培训；✅ 应有代表工人的安全代表
+> - ❌「每年选举一次安全代表」「雇用一名全职带薪安全代表」：C155 没有这样的要求
+> - 对应教材：p342（C155 第 19、20 条）
+
+### 我的题目和案例
+
+#### Q:What formal meetings could you plan that are likely to help improve consultation in this workplace? Note: You should support your answer, where applicable, using relevant information from the scenario.
+
+## 3.6 Human Factors（教材 p363–377）
+
+### 考试重点
+
+**大纲：** 3.3 概述人的因素怎样影响行为，进而影响安全（Outline how human factors influence behaviour in a way that can affect health and safety）。
+
+**常考问法：**
+- *What organisational factors could have contributed to the accident? (12)*（Compassa 视频例题）
+- *What individual human factors of workers could have contributed to the accident? (6)*（Compassa 视频例题）
+- 可能问法：*What job factors may have contributed to the worker's unsafe behaviour?*
+
+#### ⭐⭐⭐ Human factors = 三类因素（p363–364）
+定义：影响工作行为、进而影响安全的环境、组织和工作因素，以及人的个人特点。
+- **组织因素**：组织怎么领导和管理，大多数事故的根源
+- **工作因素**：离具体任务更近，包括任务、设备、环境、程序
+- **个人因素**：人本身的特点，可以是长期的，也可以是暂时的
+
+#### ⭐⭐⭐ 三类因素的例子
+
+| 类别 | 例子（教材页码） |
+|---|---|
+| **组织因素**（p365–367） | 管理层不重视、不承担安全责任；高层态度层层往下影响；经理自己违规；倒班安排（4 天 4 夜轮班比朝九晚五累）；只强调产量和期限，不谈安全；单向沟通；目标和期限不现实 → 赶工、走捷径；缺乏监督（尤其夜班）；缺少制度（事故报告、培训、风险评估、承包商选择） |
+| **工作因素**（p368–371） | 现场脏乱；恶劣天气；仪表和控制设计不统一；程序脱离实际 → 员工自己变通；任务复杂或要求高度专注；姿势别扭；自动化导致认知负荷过低；不给合适工具；工具设计差或维护差；控制装置够不着；要专注的工作却经常被打断；工作量突然增加；PPE 影响操作（厚手套、安全帽挡视线） |
+| **个人因素**（p372–375） | 能力、知识、经验不足；疲劳；生病；性格（冲动、不认真、容易无聊）；态度消极；药物、酒精；语言障碍、不识字；年龄；感知障碍；危险意识不足；习惯性预期（看不到没想到的东西）；不清楚自己的能力极限 |
+
+#### ⭐⭐⭐ 三类因素之间的联系（p376–377）
+通常是**组织因素导致工作因素和个人因素**：
+- 工资低、招不到合适的人（组织）→ 员工能力不够（个人）
+- 不给新升职的经理培训（组织）→ 经理不会管人（个人）
+- 倒班安排不合理、休息不够（组织）→ 工人疲劳（个人）
+- 维修预算不够、不安排停机维修（组织）→ 机器故障（工作）
+- 买便宜的 PPE（组织）→ 戴着不舒服就摘掉（工作）
+- 人手不够（组织）→ 赶工、现场杂乱（工作）→ 士气低、态度消极（个人）
+
+答题逻辑：个人因素管不了，但组织和工作因素可以改，并用制度减轻个人因素的影响：酒精药物检测、调整班次减少疲劳、轮岗减少单调。
+
+#### ⚠️ 易错
+- human factors ≠ individual factors，三类都包括（p364）
+- **个人因素是人的特点，不是行为或感受**：「一时分心」不算，「容易分心的人」才算（p372）
+- 组织和工作因素的区别看离任务多远：组织因素涉及管理层和整个组织；工作因素涉及直线经理、设备、环境和做事方法（p368）
+- 题目问 organisational factors 就别写个人因素；12 分的题要从场景里找很多组织层面的原因
+- 场景里有人出错或违规，先找组织和工作原因，别只怪个人；和 Element 4 事故调查找根本原因是同一个思路
+
+#### 答题句
+- *Production targets were set without considering the time needed to clear jams safely, which is an organisational factor that encouraged workers to cut corners.*
+- *The gauges on the two machines showed the safe range in different positions, a job factor that made it easy for the operator to misread the display.*
+- *The operator had only two weeks' experience on the machine, an individual factor that made him less able to recognise the fault.*
+
+### 视频练习截图
+
+![3.6 视频练习：哪些是工作因素](img/3.6-quiz-job-factors.png)
+
+> 视频练习要点：
+> - ✅ 工作场所杂乱无序；✅ 机器控制装置不容易调节
+> - ❌「员工有视力障碍」= 个人因素；「没有承包商入职程序」= 组织因素（缺少制度）
+> - 对应教材：p368–370
+
+![3.6 视频：怎样答人的因素的考题](img/3.6-video-exam-questions-human-factors.png)
+
+> 视频例题：(a) What **organisational** factors could have contributed to the accident? (12)；(b) What **individual** human factors of workers could have contributed to the accident? (6)
+> - 两问都要结合场景；分开问组织和个人，就别混着写
+> - 对应教材：p365–375
+
+### 我的题目和案例
+
+- Individual factors are NOT behaviours or feelings.what the person does or did, or how they were feeling,NOT the mistakes the person made.Individual factors are personal characteristics, permanent or temporary.
+- For example, "being distracted" is NOT an individual factor. It is just a passing feeling.But being someone who is "easily distracted" is a personal characteristic. And that IS an individual factor.
+
+#### ⭐⭐⭐ Job factors 工作因素怎样影响人的行为（3.06，p369）
+
+> **题型：What job factors may have contributed to the worker’s unsafe behaviour?**
+>
+> 答题逻辑：工作因素 → 对人的影响 → 行为或失误 → 潜在后果  
+> 写 PPE 时，先指出装备的哪个特点影响了操作，再解释员工因此做了什么，或在哪一步容易出错。
+
+> **场景 1｜安全帽限制上方视野**
+>
+> 安全帽挡住上方视线 → 员工难以看清头顶的作业位置 → 为了看清而主动摘下安全帽 → 增加头部受伤风险。
+>
+> *The hard hat restricted the worker’s upward vision, making it difficult to see the work area overhead. This may have encouraged the worker to remove it, increasing the risk of head injury.*
+
+> **场景 2｜防护手套过厚**
+>
+> 手套过厚 → 触觉反馈减少（reduced tactile feedback）→ 员工难以判断是否抓稳零部件 → 零部件可能掉落并砸伤人员。
+>
+> *The thick gloves reduced tactile feedback, making it difficult for workers to grip components securely. This increased the risk of dropping a component and injuring someone.*
+
+> **易混｜Violation 违规 / Human error 人为失误**
+> - **Violation**：如果场景说明员工知道必须佩戴安全帽，仍为了看清作业位置而故意摘下，可以判断为违规。
+> - **Human error**：员工本想抓稳零部件，却因手套过厚而失手掉落，属于无意的失误。
+> - **审题提醒**：题目问 Job factors 时，两例都要写出 PPE 怎样影响操作。判断是否违规时，要看员工是否明知要求仍有意偏离。仅凭“没戴安全帽”还无法确定原因。
+
+> **答题句型**
+> - The … made it difficult for workers to …, increasing the likelihood of …
+> - The … reduced the worker’s ability to …, which may have led to …
+> - The … may have encouraged workers to …, exposing them to …
+
+- For example, thick gloves eliminate tactile feedback, causing workers to fumble and drop dangerous components.（Studybook p369）

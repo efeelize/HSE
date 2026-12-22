@@ -246,9 +246,9 @@
 > 考试里怎么用：2.6 中层经理的职责（p226），两条正好一主动、一被动：
 > - **开展主动监测**：决定监测频率，通过检查和审核，在出事之前系统地核查安全规定是否得到遵守。值班经理定期按计划巡查现场、观察作业方式并直接和员工交谈，就是很有效的主动监测。
 > - **审查被动数据**：查看所有事故和险兆报告，找出背后的趋势和组织缺陷。
->
+
 > 易混：检查、审核、巡查 = 主动（active / proactive）；事故调查、事故统计 = 被动（reactive）。主动和被动监测是大纲考点，Element 4（p683–723）会详细学。
->
+
 > **题型：评价经理的监测是否有效**
 > 场景：值班经理只在出事后才看事故报告，从不去车间巡查。
 > 逻辑：只有被动监测 → 问题要等出事才发现 → 应加上定期、按计划的现场检查。
@@ -302,12 +302,6 @@
 - Some countries have a ‘no-fault workers’ compensation’ system. This is like insurance. In this system, workers give up the chance to sue their employer in exchange for a guaranteed payment for work-related injuries. [在这种制度下，工人放弃起诉雇主的机会，换来的是：只要因工受伤，就一定能拿到赔偿。]
 
 # 1.4 The ILO and Their Conventions/Recommendations（教材 p46–79）
-
-## ⭐⭐⭐ Liaison group  [liˈeɪzɑːn]联络小组
-
-> 考试里怎么用： 1.8 共用工作场所的核心建议。场景里几家单位共用一栋楼（比如写字楼），各管各的、互不沟通 → 建议成立联络小组，定期开会，统一应急预案、共享安全信息、分工协调。
-
-> English: The organisations sharing the building should set up a liaison group to share safety information, agree a single emergency plan and coordinate their activities.
 
 ## ⭐⭐⭐ Incident（事件） = Accident（事故，造成了伤害）+ Near miss（未遂，差点造成伤害）
 
@@ -467,35 +461,99 @@
 
 ## ⭐⭐ Safety equipment and devices 安全设备和装置 & ⭐⭐ PPE 个人防护装备
 
-> Safety equipment and devices = PPE + 机器上的安全装置（防护罩、联锁装置、急停按钮）+ 其他安全设备（灭火器、火警、护栏）
+> **Safety equipment and devices** 广义上包括：
+> - PPE 个人防护装备：安全帽、护目镜、防护手套等。
+> - Machine safety devices 机器安全装置：防护罩（guards）、联锁装置（interlocks）、急停按钮（emergency stop buttons）。
+> - Other safety equipment 其他安全设备：灭火器、火灾报警装置、护栏等。
 
-> 考试里怎么用： 两个都 ⭐⭐。场景里出现不安全行为时，先判断是哪一类：拆防护罩、绕过联锁、关掉急停 → safety devices；不戴安全帽、不戴护目镜 → PPE。提控制措施时，记住 PPE 是最后一道防线。
+> **考试里怎么用**
+> - 1.4 Workers’ duties 工人义务 → 是否正确使用安全设备和 PPE。
+> - 3.06 Human factors 人为因素 → PPE 是否影响员工的操作能力及安全行为。
+> - 3.11 Hierarchy of control 控制层级 → 为什么 PPE 是最后一道防线。
+> - Explain the limitations of PPE → PPE 有哪些局限，为什么不能完全依赖 PPE。
 
-English: The guard should be refitted and an interlock installed, as PPE such as gloves would only be a last resort.
+### 1. ⭐⭐ Safety equipment and devices 安全设备和装置（1.4）
 
-### Safety equipment 
-
-> 考试里怎么用：工人义务：正确使用、不得拆除防护装置。场景里拆防护罩、绕过联锁 → 指出违规，再分析原因（生产压力、监督不力）。
+> **题型：工人如何违反健康与安全义务？**
+> 工人应正确使用安全设备，不得擅自拆除、破坏或使安全装置失效。
 >
-> English: Workers must use safety devices correctly and must not remove machine guards.
+> 场景：员工为了提高生产速度，拆除机器防护罩或绕过联锁装置。
+> 逻辑：擅自拆除安全装置 → 失去机械防护 → 员工可能接触危险运动部件。
+> *The workers removed the machine guards, exposing themselves and others to dangerous moving parts.*
 
-- 工人既要正确使用 PPE，也不能拆防护罩、不能绕过联锁装置。use safety equipment and devices the right way. Also, avoid disabling or breaking safety devices. For example, workers shouldn’t use tools for the wrong purpose, like using a screwdriver[螺丝刀] as a chisel[凿子], or removing machine guards[机器防护罩].
+> 常见搭配：
+> - remove machine guards 拆除机器防护罩
+> - bypass interlocks 绕过联锁装置
+> - disable safety devices 使安全装置失效
+> - interfere with safety equipment 擅自干扰安全设备
+> - misuse safety equipment 错误使用安全设备
 
-### [PPE] Personal Protective Equipment
+- Use safety equipment and devices the right way. Also, avoid disabling or breaking safety devices. For example, workers shouldn’t use tools for the wrong purpose, like using a screwdriver as a chisel, or removing machine guards.
 
-> 考 PPE，最常见的就是一句话：PPE 是最后手段(PPE as a last resort )，而且有很多局限。
+### 2. ⭐⭐⭐ PPE as a last resort 个人防护装备是最后一道防线（3.11，p427–448）
 
-#### 1. ⭐⭐⭐ PPE 是"最后一道防线"（控制层级）
+> **题型：为什么组织不应该只依赖 PPE？**
+> 按照 Hierarchy of control（控制层级），优先考虑：
+>
+> 1. Elimination 消除
+> 2. Substitution 替代
+> 3. Engineering controls 工程控制
+> 4. Administrative controls 管理控制
+> 5. PPE 个人防护装备
+>
+> PPE 主要用于控制其他措施实施后仍然存在的剩余风险（residual risk）。
 
-> 教材 Element 3.11 会详细讲（p427–448）。场景里只给工人发了 PPE 就算完事 → 指出应该先考虑消除、替代、工程控制和管理控制，PPE 只是最后手段。
+> 场景：车间存在大量有害粉尘，公司只给员工发放呼吸防护装备。
+> 逻辑：没有从源头控制粉尘 → 员工仍然暴露于粉尘环境 → 应优先考虑更高层级的控制措施。
+> *The organisation relies too heavily on PPE. Engineering controls, such as local exhaust ventilation, should be considered to control dust at source, with suitable respiratory protection provided for any remaining risk.*
 
-> English: PPE should only be used as a last resort, after other controls such as guarding and ventilation have been considered.
+### 3. ⭐⭐⭐ Limitations of PPE 个人防护装备的局限
 
-#### 2. ⭐⭐⭐ PPE 的局限（为什么排在最后）
+> **题型：Explain why PPE should be considered a last resort.**
+>
+> 1. **Only protects the wearer** 只保护穿戴者，无法保护附近其他人员。
+> 2. **Does not eliminate the hazard** 无法消除危害本身，危害仍然存在。
+> 3. **Depends on human behaviour** 依赖员工持续、正确地佩戴。
+> 4. **Incorrect fit** 尺寸不合适或密合性不足会降低防护效果。
+> 5. **Damage and deterioration** 可能损坏、老化或失效，员工未必及时发现。
+> 6. **Discomfort** 长时间佩戴可能产生不适，降低员工佩戴意愿。
+> 7. **Introduces additional risks** 可能限制视野、听力、触觉和操作灵活性。
+> 8. **Requires maintenance and replacement** 需要定期检查、维护、清洁和更换。
+>
+> *PPE only protects the wearer and relies on workers wearing it correctly and consistently. Its effectiveness may also be reduced by poor fit, damage or deterioration.*
 
-> 常考 Explain 题。要点：只保护穿戴的人；不合身或戴错就没用；可能失效而没人发现；不舒服，工人不愿戴；可能带来新问题（比如看不清、听不见）；不消除危害本身。
+#### ⭐⭐ Restrictive or uncomfortable PPE 限制操作或佩戴不舒适的 PPE（3.06，p369）
 
-> English: PPE only protects the wearer, and it may not work if it does not fit properly or is not worn correctly.
+> **考试里怎么用：Job factors 工作因素**
+> PPE 的设计或选择不合理，可能影响员工的身体能力、操作表现和佩戴意愿，从而增加人为失误或违规行为的可能性。
+
+> **场景 1：厚手套影响触觉**
+> 厚手套 → 触觉反馈减少（reduced tactile feedback）→ 难以抓稳物件（fumble）→ 零部件掉落。
+> *Thick gloves may reduce tactile feedback, making it difficult for workers to grip components securely and increasing the risk of dropping them.*
+
+> **场景 2：安全帽遮挡上方视野**
+> 安全帽限制上方视野（restrict upward vision）→ 员工为了看清而摘下安全帽 → 暴露于头部受伤风险。
+> *The hard hat restricts the worker’s upward vision, which may encourage them to remove it and expose themselves to head injuries.*
+
+> **⚠️ 同一个场景，不同题型的答题角度**
+> - **Workers’ duties（1.4）**：员工没有按要求佩戴安全帽。
+> - **Job factors（3.06）**：安全帽限制视野，促使员工采取不安全行为。
+> - **Limitations of PPE（3.11）**：PPE 本身可能造成新的风险，并依赖员工正确佩戴。
+> - **Control measures**：选择适合任务、尺寸合适且不影响必要视野的安全帽，并让员工参与试用和选择。
+
+> 常见搭配：
+> - rely heavily on PPE 过度依赖 PPE
+> - wear PPE correctly and consistently 正确且持续地佩戴 PPE
+> - reduce tactile feedback 降低触觉反馈
+> - restrict the field of vision 限制视野
+> - restrict movement 限制活动
+> - encourage unsafe behaviour 促使员工采取不安全行为
+> - expose workers to additional risks 使员工面临额外风险
+
+> 笔记关联：
+> - ⭐ Ergonomic conditions 人体工学条件（2.2，原第 2269 行）：装备和工作任务应适合使用者的身体特点及操作能力。
+
+- For example, thick gloves eliminate tactile feedback, causing workers to fumble and drop dangerous components.（p369）
 
 ## ⭐ Office blocks 写字楼、办公楼
 
@@ -1570,7 +1628,11 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐⭐ Risk Assessment and Method Statement (RAMS) 风险评估与施工方案
 
 > 考试里怎么用：**RAMS** 通常指承包商针对具体作业任务提交的一组配套文件：**Risk Assessment** 识别危害、评估风险并定控制措施；**Method Statement** 说明具体按什么步骤、用什么设备和控制措施安全施工。考试中主要围绕“**交、审、改、查**”四个环节出题：
->
+
+> ⚠️ 易混：
+> - **Risk Assessment vs Method Statement**：RA 回答“有什么危害、风险多大、怎么控”；MS 回答“按什么顺序、方法、设备一步步安全完成”。两者配合使用，不是同一份东西的两个名字。
+> - **RAMS vs Project-specific safety and health management plan**：RAMS 针对**具体任务**；后者针对**整个项目**的总体安全健康管理计划（1.10，p118）。
+
 > **题型 1：承包商预选与开工前计划（1.10、2.6，p127、p133、p234）**
 > 场景：承包商进场就干活，没交方案；或只交了一份从网上/旧项目抄来的通用模板（generic）。
 > 逻辑：缺少针对本现场和具体任务的 RAMS → 无法确保控制措施合适 → 开工前必须提交并由双方审查商定（agreed）。
@@ -1596,10 +1658,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - **task- and site-specific RAMS** 针对具体任务和现场的 RAMS
 > - **follow the agreed method statement** 按商定的施工方案作业
 > - **treat RAMS as a tick-box exercise** 把 RAMS 当成走过场打勾存档
-
-> ⚠️ 易混：
-> - **Risk Assessment vs Method Statement**：RA 回答“有什么危害、风险多大、怎么控”；MS 回答“按什么顺序、方法、设备一步步安全完成”。两者配合使用，不是同一份东西的两个名字。
-> - **RAMS vs Project-specific safety and health management plan**：RAMS 针对**具体任务**；后者针对**整个项目**的总体安全健康管理计划（1.10，p118）。
 
 > 笔记关联：
 > - ⭐⭐ Scope creep 工作范围蔓延（1.10）：任务一变，RAMS 必须重审
@@ -1704,20 +1762,13 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 - Studybook 原句：Ensure Equipment Isolation (Lockout/Tagout): When contractors are required to maintain, clean, or repair client machinery (such as fixing a conveyor system), the client must coordinate the strict isolation of the equipment. All power supplies and potential energy sources must be securely disconnected and physically locked off by both the client and the contractor to prevent the machine from accidentally starting up while the contractor is exposed to moving parts.（新版教材 p134）
 
-## ⭐⭐ A point of contact 联系人、对接人
-
-> 考试里怎么用：常作为一条具体的建议。场景里「承包商不知道找谁」「几家单位之间没人对接」「出了问题不知道向谁报告」→ 建议指定一个具名联系人，并写清他负责什么：照看承包商、回答问题、批准作业、协调各方。没有联系人的后果：沟通混乱、延误、危害没有通报。共用场所（1.8）也适用：每家单位指定一个联系人。
-> *The client should nominate a named point of contact who is responsible for supervising the contractors, answering their questions and authorising their work.*
-
-- Clients should nominate a point of contact for contractors to liaise with during the work. This person is responsible for looking after them, supervising them, answering any questions, and giving any necessary work authorisations.（旧版教材）
-
 ## ⭐ Project-specific safety and health management plan 针对具体项目的安全与健康管理计划
 
 > 考试里怎么用：指承包商为**当前这个项目**编制的安全计划，而不是照搬其他项目的通用模板。计划要符合客户现场的安全管理体系，并结合本项目的风险、规则和应急安排；开工前应提交客户审查并获得批准。
 
-> English: The contractor must create a project-specific safety and health management plan that aligns with the client’s site OSH system and obtain approval before work begins.
-
 > ⚠️ 易混：**RAMS** 是针对具体任务的风险评估和施工方案；**project-specific safety and health management plan** 是针对整个项目的安全健康管理计划，范围通常更广，需与客户的现场体系衔接。
+
+> English: The contractor must create a project-specific safety and health management plan that aligns with the client’s site OSH system and obtain approval before work begins.
 
 - **Studybook 原句**：The Contractor will create a project-specific safety and health management plan that aligns with the client's overall site OSH system, and secure the client's approval before beginning any work.（新版教材 p118）
 
@@ -2087,7 +2138,7 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 > 考试里怎么用：万能答题短语，各 Element 都能用。*initial and refresher training, reviewed at appropriate intervals*。场景里"培训只在入职时做一次" → 写 *refresher training should be provided at appropriate intervals*。写检查、审核、维护、风险评估回顾时加上 at regular / planned intervals，答案更具体；频率取决于风险高低（*depending on the level of risk*）。
 
-- ⚠️ 答题提醒：如果场景显示风险较高、设备使用频繁或近期发生过事故，要说明为什么需要更频繁检查。不要只写“定期检查”，要尽可能结合场景给出理由。
+> ⚠️ 答题提醒：如果场景显示风险较高、设备使用频繁或近期发生过事故，要说明为什么需要更频繁检查。不要只写“定期检查”，要尽可能结合场景给出理由。
 
 > 常见搭配：
 > - at regular intervals 定期（间隔固定）——检查、维护
@@ -2109,14 +2160,14 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 > 考试里怎么用：当员工可能因工作接触某种危害而出现健康影响时，雇主应安排适当的 **health surveillance**，以便及早发现职业相关健康问题，并检查现有控制措施是否有效。是否需要健康监护，应根据具体风险决定。
 
+> ⚠️ 答题提醒：健康监护用于及早发现与工作有关的健康影响，也能提示控制措施是否有效；它不能代替对危害源的控制。发现异常时，应调查暴露情况并改进控制措施。
+
 > English: Workers exposed to substances or conditions that could adversely affect their health should receive appropriate health surveillance.
 
 > 常见搭配：
 > - **carry out / provide health surveillance** 开展／提供健康监护
 > - **identify early signs of work-related ill health** 及早发现职业相关健康损害迹象
 > - **review the effectiveness of control measures** 审查控制措施的有效性
-
-> ⚠️ 答题提醒：健康监护用于及早发现与工作有关的健康影响，也能提示控制措施是否有效；它不能代替对危害源的控制。发现异常时，应调查暴露情况并改进控制措施。
 
 - Health surveillance and exposure data;（教材 p157，OSH 文件记录要保存的记录之一）
 - Analyse data from health surveillance or other monitoring activities to detect early signs of harm.（教材 p159，Initial review）
@@ -2126,6 +2177,8 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 > 考试里怎么用：组织在建立或改进职业安全健康管理体系之前，先进行 **initial review**，了解现有管理安排、适用的法律要求、危害与风险，以及现有控制措施是否充分。它建立一个 **baseline（基准）**，帮助组织找出差距，并据此计划和衡量后续改进。
 
+> ⚠️ 答题提醒：Initial review 是建立或改进管理体系前的**现状盘点和基准评估**。若情景说明组织没有系统掌握现有风险、法律要求或控制措施，可以建议先开展评审，再根据发现制定改进计划。
+
 > English: Before developing or improving its OSH management system, an organisation must carry out an initial review.
 
 > 常见搭配：
@@ -2134,13 +2187,13 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - **identify gaps** 找出差距
 > - **review existing controls** 评审现有控制措施
 
-> ⚠️ 答题提醒：Initial review 是建立或改进管理体系前的**现状盘点和基准评估**。若情景说明组织没有系统掌握现有风险、法律要求或控制措施，可以建议先开展评审，再根据发现制定改进计划。
-
 - **Studybook 原句**：Before developing or improving its OSH management system, an organisation must carry out an initial review.（教材 p158）
 
 ## ⭐⭐ Performance criteria /kraɪˈtɪəriə/ 绩效标准；绩效判定标准
 
 > 考试里怎么用：**Performance criteria** 是用来衡量安全计划进展、判断目标是否达成的标准。答题时可以说明组织应设定清楚、可衡量的标准，并用它们检查进展。
+
+> ⚠️ 答题提醒：**Objective** 是“要达到什么目标”；**performance criteria** 是“用什么标准衡量进展或判断目标是否达成”。例如，目标是减少设备故障；判定标准可以是记录并比较故障次数。
 
 > English: The organisation should define performance criteria to measure progress and verify whether its health and safety objectives have been achieved.
 
@@ -2149,8 +2202,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - **measure progress against performance criteria** 对照绩效标准衡量进展
 > - **verify achievement of objectives** 核实目标是否达成
 > - **measurable objectives** 可衡量的目标
-
-> ⚠️ 答题提醒：**Objective** 是“要达到什么目标”；**performance criteria** 是“用什么标准衡量进展或判断目标是否达成”。例如，目标是减少设备故障；判定标准可以是记录并比较故障次数。
 
 > **笔记关联**：Studybook 中它位于 **Element 2.2，ILO-OSH 2001: Planning and Implementation**，建议和 **OSH objectives**、**action plans** 放在一起复习。
 
@@ -2222,9 +2273,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > *Night-shift workers should take part in a fire drill so they can practise evacuating to the assembly point. The supervisor should check that everyone can be accounted for there.*
 > 夜班员工应参加消防演练，练习疏散到集合点。主管应检查能否在集合点核实所有人员的去向。
 
-> **Studybook 相关原句**（按笔记摘录，教材 p160）
-> “Organisations must plan for foreseeable emergencies such as fire, chemical release, explosion, or natural disaster.”
-
 > **易混｜Prevention / Preparedness / Response**
 >
 > | 词汇 | 用同一个火灾场景区分 |
@@ -2234,6 +2282,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > | **Response 应急响应** | 真的起火后，**发出警报、组织疏散、在集合点清点人员**。 |
 >
 > **判断线索**　同样是 *evacuation*（疏散），演练时疏散属于 **preparedness**；实际火警中疏散属于 **response**。区分预防和准备时，要看措施的目的，因为两者都可以发生在事前。
+
+> **Studybook 相关原句**（按笔记摘录，教材 p160）
+> “Organisations must plan for foreseeable emergencies such as fire, chemical release, explosion, or natural disaster.”
 
 > **常见搭配**
 >
@@ -2245,14 +2296,14 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 
 > 考试里怎么用：这里的 **practical targets** 指把方针承诺转化为组织可以落实的具体目标。目标应结合组织的活动，具体、可实现，并能推动持续改进。Studybook 用它来解释 **OSH objectives**。
 
+> ⚠️ 答题提醒：这里的 *practical* 不是“实践课”的意思，而是“实际可行、能落实”。可以把它和 **OSH objectives** 一起理解：objective 是目标，practical targets 强调这些目标应具体而可执行。
+
 > English: OSH objectives translate the policy commitments into practical targets.
 
 > 常见搭配：
 > - **set practical targets** 制定实际目标
 > - **translate commitments into targets** 将承诺转化为目标
 > - **measurable targets** 可衡量的目标
-
-> ⚠️ 答题提醒：这里的 *practical* 不是“实践课”的意思，而是“实际可行、能落实”。可以把它和 **OSH objectives** 一起理解：objective 是目标，practical targets 强调这些目标应具体而可执行。
 
 - **Studybook 原句**：OSH objectives translate the policy commitments into practical targets.（教材 p159）
 
@@ -2475,7 +2526,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐ Embed [ɪmˈbed] 把……嵌入／融入（体系、日常工作、文化）
 
 > 考试里怎么用：核心含义是把安全要求、合规检查或安全行为“真正嵌进日常运行里”，而不是停留在纸面或口头上（与 *tick-box exercise*、*afterthought* 相反）。常用两种考场结构：**embed A into B**（把 A 融入 B）和 **embeds compliance checks**（把合规检查固定为日常环节）。
->
+
+> ⚠️ 易错：语法上 `embed` 是及物动词，考试时要写 **embed [A] into [B]** 或被动 **is embedded into [B]**，不要写成不带宾语的 `It embeds into...`。此外，写“嵌入了检查”后，还要看现场是否真执行，避免陷入 *tick-box*。
+
 > **题型 1：说服管理层申请 ISO 45001 认证（2.4）**
 > 场景：工人常为赶产量拆防护罩，主管睁一只眼闭一只眼。
 > 逻辑：认证体系把合规检查嵌入日常（embeds compliance checks）→ 主管例行核查安全作业制度（Do）是否落实（Check）→ 减少一线走捷径。
@@ -2504,8 +2557,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - on the shop floor 在一线现场
 > - take shortcuts / cut corners 走捷径、偷工减料
 
-> ⚠️ 易错：语法上 `embed` 是及物动词，考试时要写 **embed [A] into [B]** 或被动 **is embedded into [B]**，不要写成不带宾语的 `It embeds into...`。此外，写“嵌入了检查”后，还要看现场是否真执行，避免陷入 *tick-box*。
-
 > 笔记关联：
 > - ⭐⭐ Cutting corners 走捷径（1.9）：与 *unsafe shortcuts* 同义
 > - ⭐⭐⭐ Monitoring / Supervision / Inspection / Audit（1.6）：*compliance checks* 的具体手段
@@ -2516,7 +2567,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 - Ensuring health and safety is embedded into main governance structures...（p221）
 - ...embedded into everyday practice.（p227）
 - Training therefore plays a central role in improving health and safety culture. It helps embed safe...（p286）
-
 
 ## ⭐⭐ False sense of security 虚假的安全感
 
@@ -2742,7 +2792,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐ Quick wins 见效快、成本低的改进
 
 > 考试里怎么用：能很快、花很少的钱就做到，而且有明显效果的改进。教材在两处用它：
->
+
+> ⚠️ quick wins 往往是临时措施（PPE、加强监督），在控制层级里等级较低，不能代替长期的根本措施。答题写成「先做 quick wins，再做长期措施」。
+
 > **用法 1：方针的目标要分长短（2.5，p201）**
 >
 > | 短期目标 | 长期目标 |
@@ -2760,8 +2812,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > **用法 2：事故调查后的行动计划（Element 4，p666）**
 > 写整改建议时分短期和长期，考官会认为建议更完整。
 > *In the short term, quick wins such as a safety briefing and temporary guarding should be put in place; in the long term, the machine should be redesigned.*
->
-> ⚠️ quick wins 往往是临时措施（PPE、加强监督），在控制层级里等级较低，不能代替长期的根本措施。答题写成「先做 quick wins，再做长期措施」。
 
 > 常见搭配：
 > - quick wins 见效快的改进
@@ -3073,7 +3123,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐⭐ Reprisals [rɪˈpraɪz(ə)lz] 报复、打击报复
 
 > 考试里怎么用：评价安全文化（3.01）、直线经理沟通（2.6）以及鼓励报告事故/险兆（Element 4）的高频得分词。
->
+
+> ⚠️ 易错：`blame` 偏重“事后指责个人”，`reprisals` 偏重“因报告问题而遭到惩罚或打击报复”；评价或提建议时两者常连用（*protected from reprisals and blame*）。
+
 > **题型：评价安全文化／分析工人不报告险兆的原因（3.01、Element 4）**
 > 场景：工人担心上报隐患、险兆或提出安全顾虑后会遭到扣薪、排挤、解雇等惩罚，因此选择隐瞒不报。
 > 逻辑：担心报复（fear of reprisals）→ 工人不敢报告隐患/险兆 → 管理层看不到真实风险，无法提前控制 → 需建立保护机制，确保报告人不受报复与指责。
@@ -3086,8 +3138,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - protected from reprisals and blame 免受报复与指责
 > - no reprisals are taken against... 不对……采取报复
 
-> ⚠️ 易错：`blame` 偏重“事后指责个人”，`reprisals` 偏重“因报告问题而遭到惩罚或打击报复”；评价或提建议时两者常连用（*protected from reprisals and blame*）。
-
 > 笔记关联：
 > - ⭐⭐⭐ Lines of communication / Feedback loop（2.6）：反馈环闭合 + 免于报复，工人才会持续上报
 
@@ -3099,7 +3149,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐ Social ostracism [ˈɒstrəsɪzəm] 社交排斥、集体孤立（3.01）
 
 > 考试里怎么用：3.01 安全文化与负面同伴压力（peer pressure）的常见得分点。用来解释为什么本来受过培训、想守规矩的员工（尤其是新人）最终会放弃安全做法。
->
+
+> ⚠️ 易错：考场上如果担心 `ostracism` 拼错，可以直接用 `social exclusion` 或 `being excluded / isolated by colleagues` 替代，得分逻辑完全一样。
+
 > **题型：评价安全文化／分析员工违规原因（3.01）**
 > 场景：新员工按要求穿戴 PPE 或遵守安全程序，却被老员工排挤、不带其参加集体活动或日常交流。
 > 逻辑：因守规矩遭到社交排斥（负面同伴压力）→ 员工为重新获得群体接纳（fit in）而违规或破坏安全程序 → 反映负面安全文化；主管应介入制止负面同伴压力，以身作则并加强对新人的支持与监督。
@@ -3112,8 +3164,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - regain social acceptance / fit in 重新获得群体接纳／合群
 > - negative peer pressure 负面同伴压力
 
-> ⚠️ 易错：考场上如果担心 `ostracism` 拼错，可以直接用 `social exclusion` 或 `being excluded / isolated by colleagues` 替代，得分逻辑完全一样。
-
 > 笔记关联：
 > - 3.01 同伴压力（p274–275）：Charismatic / Informal safety leaders / Humour can backfire
 
@@ -3124,7 +3174,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐⭐ Moral implications ['ɪmplɪˈkeɪʃnz] 道德层面的影响、道德后果
 
 > 考试里怎么用：1.1（道德理由）和 3.01/3.02（说服管理层改善安全文化，p277）的核心表达。常和 legal implications、financial implications 并列使用，用来从三个维度说服高层重视安全。
->
+
+> ⚠️ 易错：题目如果明确只问 moral reasons / moral implications，千万不要把“罚款、起诉、停产损失”写进去；只写人身伤害、痛苦、道德责任与社会期望。
+
 > **题型：说服管理层重视安全／改善安全文化（Element 1.1、Element 3）**
 > 场景：管理层以预算紧、赶工期为由忽视安全隐患，或认为出了事故有保险兜底。
 > 逻辑：指出忽视安全会带来严重的道德后果（员工受伤害、家人承受痛苦、违背社会对雇主保护员工的基本期望）→ 管理层有道义做正确的事、保护好员工（doing the right thing and looking after people）。
@@ -3137,8 +3189,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - do the right thing and look after your people 做正确的事、照顾好员工
 > - pain and suffering to workers and their families 给工人及其家庭带来的痛苦
 
-> ⚠️ 易错：题目如果明确只问 moral reasons / moral implications，千万不要把“罚款、起诉、停产损失”写进去；只写人身伤害、痛苦、道德责任与社会期望。
-
 > 笔记关联：
 > - 1.1 Moral Expectations（p11–13）：Underpin / Compassion / Societal
 > - 1.2 Financial Costs / 1.3 Legal Reasons：与 financial、legal implications 配套使用
@@ -3149,7 +3199,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐⭐ Disciplinary procedures  纪律处分程序
 
 > 考试里怎么用：3.02 改善安全文化（p283–285）与 Element 4 事故调查处理（p648）的核心考点。用来评价组织对违规行为的处理是否公平、有效，或提出“什么时候该用、怎么用”的建议。
->
+
+> ⚠️ 易错：千万不要在培训、设备或监督明显缺失时直接建议“punish / discipline the worker”；先改管理体系，再谈处分。同时注意：董事也可以用纪律处分来对不履职的经理问责（2.6，p223）。
+
 > **题型 1：评价安全文化／处理违规行为（3.02）**
 > 场景 A（滥用处分）：工人没受过培训、缺少设备或因赶工期出错，管理层直接处分工人。
 > 逻辑：体系与资源没到位就罚工人 → 造成恐惧与责备文化（blame culture）→ 工人隐瞒险兆；处分只能作为最后手段（last resort），应先查培训、设备与监督。
@@ -3169,8 +3221,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - reckless or wilful violations 鲁莽或故意的违规行为
 > - reinforce safe standards rather than create fear 强化安全标准而非制造恐惧
 
-> ⚠️ 易错：千万不要在培训、设备或监督明显缺失时直接建议“punish / discipline the worker”；先改管理体系，再谈处分。同时注意：董事也可以用纪律处分来对不履职的经理问责（2.6，p223）。
-
 > 笔记关联：
 > - ⭐⭐ Reinforce（3.02）：纪律处分的目的是强化安全标准（p283–284）
 > - ⭐⭐⭐ Reprisals（3.01）：公平处分 ≠ 打击报复报告问题的人
@@ -3184,7 +3234,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐ Reinforce [ˌriːɪnˈfɔːs] 强化、巩固（信息／标准／文化）
 
 > 考试里怎么用：3.02 改善安全文化的高频动词，主要用在答题句的后半句（Explain），说明某项做法如何巩固安全意识或文化。
->
+
+> ⚠️ 易错：不要和 `enforce`（强制执行）混用。`enforce rules` 是“执行规定”，`reinforce culture / standards` 是“巩固文化／强化标准”；反义词或负面效果可用 `undermine`（削弱）。
+
 > **题型：如何改善安全文化／评价管理层措施的效果（3.02）**
 > 场景：高层以身作则戴 PPE、公开表扬安全行为、或公平公正地执行纪律处分。
 > 逻辑：具体做法（以身作则／表扬／公平纪律）→ 强化“安全很重要”的信号（reinforces the message / safe standards）→ 巩固正面安全文化，促使员工持续遵守。
@@ -3195,8 +3247,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - reinforce the message that... 强化“……”这一信息
 > - positively reinforce safe behaviour / the desired culture 正向强化安全行为／期望的文化
 > - reinforce safe standards 强化安全标准
-
-> ⚠️ 易错：不要和 `enforce`（强制执行）混用。`enforce rules` 是“执行规定”，`reinforce culture / standards` 是“巩固文化／强化标准”；反义词或负面效果可用 `undermine`（削弱）。
 
 > 笔记关联：
 > - Walk the talk（3.02）：高层言行一致能强化安全文化
@@ -3211,7 +3261,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐⭐ Agency workers / Agency staff  劳务派遣工、中介临时工
 
 > 考试里怎么用：横跨 Element 1（义务与审查）、3.03（入职与培训）、3.18（风险评估弱势群体）的高频场景角色。核心考法是“用工单位不能因为对方是临时派遣工就降低安全标准”。
->
+
+> ⚠️ 易错：不要在答案里顺着场景说“因为是中介派来的，所以由中介全权负责”；用工单位对现场工作环境、入职交底、任务培训和日常监督负有直接责任。
+
 > **题型 1：培训、入职与监督缺失（3.03、1.4）**
 > 场景：旺季找来几名劳务派遣工直接上手搬重物、开地牛或用机器，没做入职培训、没教安全操作方法，也没人看着。
 > 逻辑：派遣工不熟悉现场危害和规程 → 用工单位仍有责任提供免费培训、PPE、入职交底及充分监督，不能因“短期/中介人员”而省略。
@@ -3234,8 +3286,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - vet agency workers' competence 审查派遣人员的能力与资质
 > - pair agency workers with experienced staff 安排有经验的员工带教派遣工
 
-> ⚠️ 易错：不要在答案里顺着场景说“因为是中介派来的，所以由中介全权负责”；用工单位对现场工作环境、入职交底、任务培训和日常监督负有直接责任。
-
 > 笔记关联：
 > - ⭐⭐⭐ Inductions（1.1、3.03）：新人与派遣工上岗前必做入职培训
 > - ⭐⭐ Vetting（1.9，第 1455 行）：*the agency workers had not been properly vetted*
@@ -3249,7 +3299,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐⭐ Deterioration [dɪˌtɪəriəˈreɪʃ(ə)n] 恶化、下滑、退步（v. deteriorate）
 
 > 考试里怎么用：横跨 3.03（复训触发条件）、2.3/Element 4（安全标准下滑）和 3.22（急救 3P 原则之一）的高频核心词。
->
+
+> ⚠️ 易错：写“安全变差”时不要只写 `getting worse`，用 `a deterioration in standards` 或 `prevent deterioration` 更贴合教材得分表达；如果考场怕拼错 `deterioration`，在急救题里也可以写 `prevent the injury from getting worse`。
+
 > **题型 1：何时需要复训（Refresher training，3.03，p292）**
 > 场景：员工几年前培训过，但最近检查发现不戴 PPE、走捷径变多，或者险兆/事故率上升。
 > 逻辑：安全标准或安全行为出现下滑（deterioration in standards / behaviours）→ 说明原有培训效果衰减或出现不良习惯 → 应及时安排复训与监督。
@@ -3266,8 +3318,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - prevent deterioration (of the casualty's condition) 防止（伤者病情）恶化（急救 3P 之一）
 > - deteriorating safety standards 不断恶化的安全标准
 
-> ⚠️ 易错：写“安全变差”时不要只写 `getting worse`，用 `a deterioration in standards` 或 `prevent deterioration` 更贴合教材得分表达；如果考场怕拼错 `deterioration`，在急救题里也可以写 `prevent the injury from getting worse`。
-
 > 笔记关联：
 > - ⭐⭐ At … intervals（2.2）：*refresher training* 复训
 > - ⭐⭐ Embed（2.3/2.4）：Northwood 案例（p184–185）*What Deteriorated and Where it Fits in PDCA*
@@ -3280,7 +3330,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐⭐ Trade Union Safety Representatives 工会安全代表
 
 > 考试里怎么用：由工会任命或推选、代表一线员工参与安全健康沟通与协商的代表（无工会时为员工选举的 *elected worker representatives*）。贯穿 `1.4`（R164 权利）、`3.03`（培训）、`3.05`（协商与安全委员会）和 `Element 4`（检查、调查、审核）。
->
+
+> ⚠️ 易混：**Safety Representative（安全代表）** 来自一线员工，负责代表工人参与协商；**Safety Adviser（安全顾问）** 是专业安全人员，负责向管理层提供技术/法规建议。两者角色完全不同。
+
 > **题型 1：评价员工协商与安全委员会（3.05，p340、p344、p362）**
 > 场景：管理层自己闭门改制度、安全委员会只有经理没有员工代表，或管理层和工会代表互相指责（"us and them"）。
 > 逻辑：缺少通过安全代表的间接协商 → 员工声音没被听到、抵触新规 → 应让工会/员工安全代表加入安全委员会并共同培训，建立合作关系。
@@ -3303,8 +3355,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - **grant access to incident records / audit findings** 允许查阅事故记录／审核发现
 > - **adopt an "us and them" attitude** 采取“我们和他们”的对立态度（反面）
 
-> ⚠️ 易混：**Safety Representative（安全代表）** 来自一线员工，负责代表工人参与协商；**Safety Adviser（安全顾问）** 是专业安全人员，负责向管理层提供技术/法规建议。两者角色完全不同。
-
 > 笔记关联：
 > - ⭐⭐⭐ Consultation 协商 / Be part of discussions（1.8）：安全代表是实现间接协商的关键渠道
 > - ⭐ Business secrets 商业秘密（1.4）：代表可向工会咨询安全信息，但不得泄露商业秘密（p72）
@@ -3317,7 +3367,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐⭐ Safe system of work (SSoW) 安全作业制度、安全作业方法
 
 > 考试里怎么用：SSoW 说明“一项具体工作怎样安全完成”。先分析任务、找出危害并评估风险，再把控制措施落实到作业步骤里。读场景时可以问：谁来做？按什么顺序做？在哪一步要采取什么措施？（教材 3.20，p524）
->
+
+> 易混：**Risk assessment** 找出哪些环节会伤人、需要哪些控制；**SSoW** 把控制措施写进实际作业步骤；**permit to work (PTW)** 用来正式授权指定人员在规定条件和时限内开展特定高风险作业。（p524、p569）
+
 > **题型 1：应给员工提供什么培训？（本课 3.03，p305、p308）**
 > 场景：传送带卡住后，操作工不知道怎样安全处理。
 > 逻辑：指出谁需要培训 → 针对哪项任务 → 培训后应会做什么。只写 “provide SSoW training” 太笼统。
@@ -3332,8 +3384,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - train workers to follow the SSoW 培训员工按安全步骤作业
 > - monitor compliance with the SSoW 检查现场是否按规定步骤作业
 
-> 易混：**Risk assessment** 找出哪些环节会伤人、需要哪些控制；**SSoW** 把控制措施写进实际作业步骤；**permit to work (PTW)** 用来正式授权指定人员在规定条件和时限内开展特定高风险作业。（p524、p569）
-
 > 笔记关联：
 > - Isolation training 能源隔离培训（HSE_eng.md 第 2298 行；第 2311 行已有 SSoW 与 PTW 的对照）
 > - Departmental procedures 部门程序（2.6，HSE_eng.md 第 3018 行）：经理有职责确保本部门使用的安全作业文件保持最新。
@@ -3345,7 +3395,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > 考试里怎么用：对应工人的核心法律义务与职责（`1.4` R164、`2.6` p231、`3.03` p304）——不得**故意或鲁莽地**滥用或擅动破坏任何为健康与安全提供的设备。
 > - **Misuse（滥用）** = 用错用途/方式（如拿灭火器顶门、骑在叉车上）。
 > - **Interfere with（擅动破坏）** = 拆改、短接或使安全装置失效（如拆防护罩、短接联锁）。
->
+
+> ⚠️ 易错：如果场景显示工人是因为没领到合适工具或没受过培训才“凑合乱用”，不能直接把锅扣给工人，要先写**雇主未提供合适设备与培训**。
+
 > **题型 1：工人义务违反（1.4、2.6）**
 > 场景：工人故意拆掉机器防护罩或短接联锁以图省事，或拿安全设备当其他工具乱用。
 > 逻辑：工人故意/鲁莽擅动或滥用安全设施 → 违反个人安全义务 → 危及自身及他人安全（需结合是否存在管理层纵容或培训缺失）。
@@ -3362,8 +3414,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - **interfere with machine guards / interlocks** 擅动／破坏机器防护罩／联锁装置
 > - **interfere with the work of others** 干扰他人作业（`1.9/1.10` 承包商交叉作业语境）
 
-> ⚠️ 易错：如果场景显示工人是因为没领到合适工具或没受过培训才“凑合乱用”，不能直接把锅扣给工人，要先写**雇主未提供合适设备与培训**。
-
 > 笔记关联：
 > - ⭐⭐ Safety equipment and devices（1.4）：不得拆除或破坏防护装置（p77–78）
 > - ⭐⭐⭐ Disciplinary procedures（3.02）：故意/鲁莽违规（*reckless or wilful violations*）才适用正式纪律处分
@@ -3375,7 +3425,9 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 ## ⭐⭐ Visual impairment [ ɪmˈpeəmənt] 视力障碍、视觉障碍（adj. visually impaired）
 
 > 考试里怎么用：1.4（信息传达）、3.04（沟通方式）、3.18（残障员工风险评估）和 3.22（应急疏散 PEEP）的常见场景词。看到它就要想到“通用做法不够，必须做针对性调整”。
->
+
+> ⚠️ 易错：不要只写“提供盲文（Braille）”，因为很多视力障碍员工并不使用盲文，更稳妥的写法是“根据个人需求提供大字版、音频、口头传达并制定 PEEP”。
+
 > **题型 1：安全沟通与培训有效性（1.4、3.04，p72、p324）**
 > 场景：公司只在布告栏张贴小字安全规定，或仅靠颜色区分警示标识，没有照顾到视障或色盲员工。
 > 逻辑：单一视觉沟通方式无法让视障员工获取信息 → 员工不了解危害和规定 → 应结合口头讲解、大号高对比度文字、音频或辅助技术传达信息。
@@ -3392,8 +3444,6 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > - Personal Emergency Evacuation Plan (PEEP) 个人应急疏散计划
 > - individual risk assessment 个体化风险评估
 > - verbal briefings / large print / audio formats 口头简报／大字版／音频格式
-
-> ⚠️ 易错：不要只写“提供盲文（Braille）”，因为很多视力障碍员工并不使用盲文，更稳妥的写法是“根据个人需求提供大字版、音频、口头传达并制定 PEEP”。
 
 > 笔记关联：
 > - ⭐⭐ Expectant mother（1.1）：同属需要额外照顾的弱势/特殊人群（people with disabilities）
@@ -3449,14 +3499,226 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 > **笔记关联**  
 > - ⭐⭐⭐ Agency workers / Agency staff（3.3，本课第一条）：派遣工即使有同类工作经验，也可能不熟悉本场所的风险和规则。
 
-# 3.04 Good Communication Within the Organisation
+# 3.4 Good Communication Within the Organisation（教材 p315–338）
 
+## ⭐⭐ Shift handovers 班次交接、交接班
 
+> 考试里怎么用：3.4 怎样改善沟通（p336）。交接班是不同班次之间传递危险信息的关键时刻；场景里出现「上一班发现的问题，下一班不知道」就用它。
 
+> ⚠️ 易错：只写 improve shift handovers 太笼统。答题时写清：谁向谁交接、哪台设备有什么问题、接班人员需要怎么做。
 
+> **题型：怎样改善不同班次之间的安全沟通？（3.4）**
+> 场景：夜班发现叉车刹车有故障，早班司机准备使用这辆叉车。
+> 逻辑：交接班没有正式交底 → 接班人员不知道设备故障 → 继续使用可能出事 → 规范交接班，交班主管当面说明，并确认接班人员听懂了。
+> *At shift handover, the outgoing supervisor should tell the incoming team which forklift has faulty brakes and make clear that it must remain out of use until repaired.*
 
+> 常见搭配：
+> - at shift handover 在交接班时
+> - brief the incoming team on new hazards 向接班人员说明新出现的危险
 
+> 笔记关联：
+> - ⭐⭐⭐ Lines of communication / Feedback loop（2.6）：接班人员复述哪辆叉车已停用，交班人员就能确认关键信息已被理解。
 
+- Shift Handovers: Formalise the communication process during shift changes so that outgoing teams explicitly brief incoming teams on any new hazards, broken equipment, or safety alerts.（p336）
+
+## ⭐⭐ Rapport 融洽关系、信任感
+
+> 考试里怎么用：3.4 沟通（面对面沟通、倾听）和 Element 4 事故调查（访谈目击者，p641）的实用词。用来说明「先让对方放松、愿意说真话」，沟通和访谈才有效。
+
+> ⚠️ 易错：只写 build rapport 不得分，要接着写「所以对方会怎样」（愿意说真话、愿意报告问题）。
+
+> **题型：事故调查时怎样访谈目击者（Element 4，p641）**
+> 场景：调查员一进门就质问工人「谁的错」，工人紧张、害怕被处分，只说很少的信息。
+> 逻辑：没有先建立信任（rapport）→ 目击者紧张、怕被指责 → 不愿说出真实经过 → 调查拿不到准确信息；应先聊几句让对方放松，说明调查目的是找原因、不是追责。
+> *The investigator should build rapport with the witness by starting with light conversation and explaining that the aim is to find causes, not to blame, so that the witness feels at ease and gives an honest account.*
+
+> 常见搭配：
+> - build / establish rapport with workers 和工人建立信任
+> - put the witness at ease 让目击者放松
+> - good rapport between managers and workers 经理和工人关系融洽
+
+> 笔记关联：
+> - ⭐⭐⭐ Reprisals（3.1）：工人怕被报复，就不会说真话，访谈前要先建立信任
+
+- Build rapport: Start with light conversation to put the witness at ease. Consider their state of mind; they may be shocked or severely upset by the incident...（p641）
+
+# 3.5 Cooperation and Consultation With the Workforce and Contractors（教材 p339–362）
+
+## ⭐⭐⭐ Liaison group 联络小组 / ⭐⭐ A point of contact 联系人、对接人 / H&S Coordinator / Building Safety Lead 安全协调员／楼宇安全负责人
+
+> **考试里怎么用**
+> - **A point of contact** 是指定的对接人。遇到安全问题时，员工、租户或承包商知道该找谁。**H&S Coordinator / Building Safety Lead** 是教材在共用楼宇场景中举出的两种联系人职称。
+> - **Liaison group** 是由各单位代表组成的联络小组。小组定期开会，共享安全信息、明确公共区域的分工、协调作业和应急安排。
+
+> **题型 1｜共用工作场所怎样合作与协调？（1.8、3.05）**
+> 场景：几家租户共用一条疏散通道。通道被堵时，员工不知道向谁报告，也不清楚哪家单位负责清理。
+>
+> - **指定联系人**：每家租户指定一名具名联系人，负责向楼宇管理方报告共用通道的隐患，并跟进处理。
+>   *Each tenant should nominate a named point of contact to report blocked escape routes to building management and follow up on corrective action.*
+> - **成立联络小组**：各租户和楼宇管理方派代表定期开会，商定谁检查通道、谁负责清理，并统一应急安排。
+>   *The organisations sharing the building should set up a liaison group to share safety information, agree a single emergency plan and coordinate their activities.*
+
+> **题型 2｜发包方怎样管理在场作业的承包商？（1.10）**
+> 场景：承包商在有人办公的楼里施工，遇到安全问题时不知道找谁，也不清楚由谁批准作业。
+>
+> 建议发包方指定一名具名联系人，负责与承包商对接、回答现场安全问题、协调作业或安排监督。需要正式授权的作业，由有权限的人批准。
+>
+> *The client should nominate a named point of contact to answer the contractors’ safety questions, coordinate their work with building occupants and ensure that any necessary authorisations are obtained before work starts.*
+
+> **常见搭配**
+> - set up a liaison group 成立联络小组
+> - nominate a named point of contact 指定一名具名联系人
+> - liaise with building management 与楼宇管理方联络协调
+> - agree who is responsible for shared areas 商定谁负责共用区域
+> - coordinate emergency arrangements 协调应急安排
+
+> **笔记关联**
+> - **Coordination 协调**（1.8）：把共用区域的职责分到具体单位，确定谁负责检查、整改及跟进。
+> - **Define the interface 明确作业衔接点及职责分界**（3.5，本课）：先找出哪两方的作业会互相影响，再由联系人协调处理。
+
+- Each organisation should appoint a named person responsible for liaising on health and safety matters — often called the H&S Coordinator or Building Safety Lead.（Studybook 3.05，p350）
+- Clients should nominate a point of contact for contractors to liaise with during the work. This person is responsible for looking after them, supervising them, answering any questions, and giving any necessary work authorisations.（旧版教材）
+
+## ⭐⭐ Define the interface 明确作业衔接点及职责分界
+
+> 考试里怎么用：多个承包商在同一区域作业时，需要明确各自的职责、作业交叉点及相互影响，避免一方的活动给另一方带来风险。
+>
+> **题型：如何改善承包商之间的合作与协调？**
+> *The client should clearly define the interfaces between contractors’ activities and allocate responsibilities for controlling shared risks.*
+
+> 常见搭配：
+> - interface between activities 不同作业之间的交叉点
+> - overlapping activities 相互重叠的作业
+> - joint risk assessment 联合风险评估
+> - shared work areas 共用作业区域
+
+- It may be more effective to carry out a joint risk assessment covering the interface between their activities.（p350）
+
+## ⭐ Tiered structure [ˌtɪəd ˈstrʌktʃə] 分层架构（p358）
+
+> **考试里怎么用**
+> 大型组织可以在各场所或部门设置安全委员会，处理本地问题；集团层面的安全委员会负责协调全公司的安全方针，并让各场所互相分享经验。
+>
+> **题型｜怎样提高多场所组织的安全委员会有效性？**
+> 场景：几个仓库都发现叉车和行人混行的问题，但各仓库只在自己的会议上讨论。
+> 答题逻辑：由各仓库委员会跟进本地隐患，再把反复出现的问题提交集团委员会，由集团商定共同措施，并在各仓库分享有效做法。
+> *Each site committee could deal with local safety issues and report recurring problems to a group-level committee. The group committee could then agree a common approach to forklift and pedestrian safety and share it across the sites.*
+>
+> **掌握程度**
+> 看到“多个场所＋共同问题”，能写清两级委员会各负责什么，以及为什么要把共性问题提交集团处理。
+
+> **常见搭配**
+> - establish a tiered structure 建立分层架构
+> - deal with local safety issues 处理本地安全问题
+> - share lessons across sites 在各场所之间分享经验
+
+- Larger organisations often establish a tiered structure, with local committees at site or departmental level and a group or corporate committee to coordinate organisation-wide policy and share learning between sites.（Studybook p358）
+
+# 3.6 Human Factors（教材 p363–377）
+
+## ⭐⭐ Confusing displays and controls 容易引起混淆的显示装置和控制装置
+
+> 考试里怎么用：属于 Job factors（工作因素）。机器的显示和控制装置设计不合理、缺乏标准化，会增加员工的认知负担（cognitive load），使员工更容易误读仪表或操作错误。
+>
+> - Displays：显示信息的装置，如仪表盘、显示屏、指示灯。
+> - Controls：控制机器的装置，如按钮、开关、操作杆。
+> - Gauge：测量并显示数值的仪表，如压力表、温度表。
+>
+> **题型：哪些工作因素可能导致人为失误？**
+> 场景：不同机器的仪表设计不一致，一台机器的正常读数在中间，另一台却在最右侧。
+> 逻辑：缺乏标准化 → 员工需要额外判断 → 增加认知负担 → 容易误读仪表并操作错误。
+> *The inconsistent design of the control panels increases the workers’ cognitive load, making them more likely to misread the gauges and make operational errors.*
+
+> 常见搭配：
+> - poorly designed displays and controls 设计不合理的显示和控制装置
+> - lack of standardisation 缺乏标准化
+> - increase cognitive load 增加认知负担
+> - misread a gauge 误读仪表
+
+> 笔记关联：
+> - ⭐ Ergonomic conditions 人体工学条件（2.2）：设备、工作站和任务设计需要适应人的能力，包括人的信息处理能力。
+
+- This unnecessary cognitive load makes it very easy to misread a gauge at a quick glance and make a disastrous operational error.（p369）
+
+## ⭐⭐ Workarounds [ˈwɜːkəraʊndz] 变通做法、绕开原有程序的替代方法
+
+> 考试里怎么用：属于 Job factors（工作因素）。如果安全程序不清楚、不切实际或难以执行，员工可能自行寻找替代方法，这些方法可能没有经过风险评估。
+
+> 易混：
+> - Workarounds：为了完成工作而采取的替代方法。
+> - Cut corners：为了节省时间、金钱或精力而省略必要步骤。
+> - Improvise：根据现场情况临时想办法应对。
+
+> **题型：为什么员工没有遵守安全作业程序？**
+> 场景：管理人员制定的操作程序与现场实际工作情况不符。
+> 逻辑：程序不切实际 → 员工自行变通 → 新的风险没有经过评估 → 增加事故可能性。
+> *The impractical procedures encouraged workers to develop their own workarounds, exposing them to risks that had not been assessed.*
+
+> 笔记关联：
+> - ⭐⭐ Cutting corners 走捷径（1.9）：不合理的时间要求或工作压力可能使员工省略安全步骤。
+> - ⭐⭐⭐ Safe system of work（3.3）：安全作业方法需要符合现场实际情况，制定时应让实际操作人员参与。
+
+- This actively forces workers to improvise, cut corners, and invent their own unchecked workarounds, which directly leads to unassessed risks and mistakes.（p369）
+
+## ⭐⭐ Cognitive load 认知负荷 / Cognitive overload 认知超负荷 / Cognitive underload 认知负荷过低
+
+> Cognitive [ˈkɒɡnətɪv] 与思考、理解、判断、记忆和处理信息有关的。
+>
+> 考试里怎么用：属于 Job factors 中的工作负荷问题。工作对大脑的要求过高或过低，都可能影响员工的注意力、判断能力和安全表现。
+
+### Cognitive overload 认知超负荷
+
+> 场景：员工同时监控多台机器、处理报警信息，还要应对频繁打断。
+> 逻辑：需要处理的信息过多 → 注意力分散 → 遗漏重要信息、判断错误。
+> *The excessive mental workload may overwhelm the operator and increase the likelihood of missing critical safety warnings.*
+
+### Cognitive underload 认知负荷过低
+
+> 场景：高度自动化的设备承担了大部分操作，员工长时间只需要观察机器运行。
+> 逻辑：大脑缺少刺激 → 警觉性下降 → 走神 → 未能及时发现异常。
+> *The highly automated task may reduce the operator’s alertness, making them less likely to notice and respond to equipment faults.*
+
+> 教材案例：列车的速度和刹车由自动化系统控制，司机需要主动处理的事情减少，可能导致警觉性下降。（p371）
+
+### Repetitive and monotonous tasks 重复、单调的工作
+
+> 长时间重复相同操作 → 大脑逐渐停止主动思考（disengage）→ 凭习惯机械操作（auto-pilot）→ 容易忽略突然出现的危险。
+> *Repetitive and monotonous tasks can reduce workers’ concentration, causing them to overlook unexpected hazards.*
+
+> 常见搭配：
+> - excessive mental workload 过重的脑力工作负荷
+> - reduced alertness 警觉性下降
+> - loss of concentration 注意力下降
+> - sudden spikes in workload 工作量突然激增
+> - rely on auto-pilot 凭习惯机械操作
+
+> 审题提醒：自动化程度高、工作重复单调属于 Job factors；员工个人因睡眠不足而疲劳属于 Individual factors。根据场景中造成问题的原因进行分类。
+
+- Cognitive 'underload' in highly automated jobs, where a worker's mental workload is actually too low, causing their arousal levels to drop and their performance to suffer.（p370）
+- This happens when a driver's mental work is too low, causing their alertness to decrease and performance to worsen.（p371）
+
+### 易混：Complacency / Complacent / Compliant / Conscientious（3.06，p373–374）
+
+> **Complacency** [kəmˈpleɪsənsi] n. 麻痹大意、掉以轻心  
+> **Complacent** [kəmˈpleɪsənt] adj. 麻痹大意的、掉以轻心的
+>
+> 两个词表达同一种心态，答题时看句子怎么写：
+> - lead to complacency 导致麻痹大意
+>   *Overfamiliarity with the task can lead to complacency.*（教材原句，p373）
+> - become complacent 变得麻痹大意
+>   *The worker may have become complacent after years of doing the same task without an incident.*
+
+> **Compliant** [kəmˈplaɪənt] adj. 愿意遵守规定的  
+> **Conscientious** [ˌkɒnʃiˈenʃəs] adj. 认真负责的、做事仔细的
+>
+> **用同一个场景区分：机器启动前的安全检查**
+> - Complacent：觉得“这么多年都没出事”，就省略了检查。
+> - Compliant：按规定完成启动前的检查。
+> - Conscientious：逐项仔细检查，发现异常后主动报告并跟进。
+
+> **考试里怎么用**
+> 题目问 individual factors 时，如果场景既提到员工认为“不会出事”，又提到他跳过检查，就可以把心态和行为连起来写：
+> *The worker’s complacency may have led them to underestimate the risk and skip the pre-start checks.*
 
 # 读懂即可的词（不用于答题表达）
 
@@ -3513,20 +3775,63 @@ English: The guard should be refitted and an interlock installed, as PPE such as
 | 2.6 | Corporate manslaughter | 企业过失致人死亡 | 英国法条不考；可用于 Element 1：组织被起诉、无上限罚款、声誉受损 | p220 |
 | 2.6 | Overarching | 总体的 | 答题写 overall；董事签署总方针声明 | p221 |
 | 2.6 | Erect / Erecting / Erection | 搭建、竖起 | 承包商要搭建围挡，把施工区和公众、客户区域隔开 | p235 |
-| 3.01 | Emanates from | 源自、来自 | 教材说健康与安全文化源自工作场所的整体文化；读懂时可替换为 comes from | p263 |
-| 3.01 | Rivalry | 竞争、较劲 | unhealthy rivalry 指不良竞争；例如班组为了争第一而不愿分享安全信息 | p263 |
-| 3.01 | Nepotistic cultures | 任人唯亲的文化 | 招聘或晋升时偏袒亲属；如果场景显示获任者能力不足，可评价其对安全履职的影响 | 待核对 |
-| 3.01 | Proficiency | 熟练程度、胜任程度 | 安全文化定义中，style 指组织怎样管理安全，proficiency 指管理这件事做得有多熟练 | p264 |
-| 3.01 | Humour can backfire | 开玩笑提醒安全可能会适得其反 | 对应同伴压力（peer pressure）：用打趣/嘲笑纠正违规容易伤和气、让安全显得不严肃，或演变成嘲笑守规矩的人；答题写 negative peer pressure / ridicule，不直接写 backfire | p275 |
-| 3.01 | Flout | 公然无视、公然违反（规则） | 负面安全文化线索（p267、p273）：经理或同事公然无视安全规定，会带动他人轻视安全；答题写 openly ignore / fail to comply with rules | p267、p273 |
-| 3.01 | Charismatic | 有魅力的、有号召力的 | 同伴压力（p274）：一线有号召力的员工即使没官职也会影响工友安全行为；答题写 influential / respected workers 或 informal safety leaders | p274 |
-| 3.01 | Rub off (on) | 潜移默化地影响、传染给 | 安全文化（p274）：管理层或关键人物对安全的态度会逐渐影响全员；答题写 influence others' attitudes and behaviour | p274 |
-| 3.01 | Emulate | 效仿、模仿（好榜样） | 正面同伴压力（p275）：表扬安全行为会带动他人效仿；答题写 follow / copy / adopt safe behaviours | p275 |
-| 3.02 | Walk the talk | 言行一致、以身作则 | 改善安全文化（p279）：高层不能只说不做，要自己遵守规则（如进现场戴 PPE）；答题写 lead by example，关联 1.7 Practise what they preach | p279 |
-| 3.02 | Integral | 不可或缺的、构成整体的 | 正面安全文化（p279）：安全是做好本职工作不可或缺的一部分，而非额外负担；答题可写 integral to good work 或 an essential part of everyday work | p279 |
-| 3.02 | Afterthought | 事后才想到的附带品、次要考虑 | 2.6（p213）、3.02（p281）：正面文化中安全应是日常工作一部分，而非事后补救的次要事项；答题可写 treated as an afterthought 或 given low priority | p213、p281 |
-| 3.03、3.18 | Laboratory technicians | 实验室技术员 | 场景常见岗位：1）属于 specialist staff，不能只靠通用入职培训，需岗位专项培训；2）常在独立房间作业，易涉及 lone working（单独作业）联络与应急控制 | p297、p484 |
-| 2.6、3.03、4.x | RIDDOR | 英国《工伤、疾病和危险事件报告条例》 | 英国本土法规例子，GIC1 不考；看到它对应「法定外部报告（statutory reporting）」考点，答题改写 reportable / notifiable incidents 或 report to the enforcement agency | p73、p237、p300、p585、p617 |
-| 3.03 | Roofers | 屋顶维修工／屋面工 | 场景常见外部施工工种：出现它通常考 1）按承包商管理（vetting、RAMS、入职培训），不能当普通访客放行；2）高处/易碎屋顶（fragile roof）高风险作业与作业许可（PTW）控制 | p301 |
-| 3.03 | The pace is frantic | 工作节奏非常紧，忙得手忙脚乱 | 提示员工在赶时间。若题目问培训需求，可引用“一次搬三箱、扭身传重箱”，说明需要人工搬运培训 | p307 |
-| 3.04 | Prevent over-familiarisation | 避免对安全提醒习以为常 | 同一张海报看久了容易被忽略；可通过班前讲解、图示和演示重复传达同一条安全信息 | p313、p317 |
+| 3.1 | Emanates from | 源自、来自 | 教材说健康与安全文化源自工作场所的整体文化；读懂时可替换为 comes from | p263 |
+| 3.1 | Rivalry | 竞争、较劲 | unhealthy rivalry 指不良竞争；例如班组为了争第一而不愿分享安全信息 | p263 |
+| 3.1 | Nepotistic cultures | 任人唯亲的文化 | 招聘或晋升时偏袒亲属；如果场景显示获任者能力不足，可评价其对安全履职的影响 | p263 |
+| 3.1 | Proficiency | 熟练程度、胜任程度 | 安全文化定义中，style 指组织怎样管理安全，proficiency 指管理这件事做得有多熟练 | p264 |
+| 3.1 | Humour can backfire | 开玩笑提醒安全可能会适得其反 | 对应同伴压力（peer pressure）：用打趣/嘲笑纠正违规容易伤和气、让安全显得不严肃，或演变成嘲笑守规矩的人；答题写 negative peer pressure / ridicule，不直接写 backfire | p275 |
+| 3.1 | Flout | 公然无视、公然违反（规则） | 负面安全文化线索（p267、p273）：经理或同事公然无视安全规定，会带动他人轻视安全；答题写 openly ignore / fail to comply with rules | p267、p273 |
+| 3.1 | Charismatic | 有魅力的、有号召力的 | 同伴压力（p274）：一线有号召力的员工即使没官职也会影响工友安全行为；答题写 influential / respected workers 或 informal safety leaders | p274 |
+| 3.1 | Rub off (on) | 潜移默化地影响、传染给 | 安全文化（p274）：管理层或关键人物对安全的态度会逐渐影响全员；答题写 influence others' attitudes and behaviour | p274 |
+| 3.1 | Emulate | 效仿、模仿（好榜样） | 正面同伴压力（p275）：表扬安全行为会带动他人效仿；答题写 follow / copy / adopt safe behaviours | p275 |
+| 3.2 | Walk the talk | 言行一致、以身作则 | 改善安全文化（p279）：高层不能只说不做，要自己遵守规则（如进现场戴 PPE）；答题写 lead by example，关联 1.7 Practise what they preach | p279 |
+| 3.2 | Integral | 不可或缺的、构成整体的 | 正面安全文化（p279）：安全是做好本职工作不可或缺的一部分，而非额外负担；答题可写 integral to good work 或 an essential part of everyday work | p279 |
+| 3.2 | Afterthought | 事后才想到的附带品、次要考虑 | 2.6（p213）、3.02（p281）：正面文化中安全应是日常工作一部分，而非事后补救的次要事项；答题可写 treated as an afterthought 或 given low priority | p213、p281 |
+| 3.3、3.18 | Laboratory technicians | 实验室技术员 | 场景常见岗位：1）属于 specialist staff，不能只靠通用入职培训，需岗位专项培训；2）常在独立房间作业，易涉及 lone working（单独作业）联络与应急控制 | p297、p484 |
+| 2.6、3.3、4.x | RIDDOR | 英国《工伤、疾病和危险事件报告条例》 | 英国本土法规例子，GIC1 不考；看到它对应「法定外部报告（statutory reporting）」考点，答题改写 reportable / notifiable incidents 或 report to the enforcement agency | p73、p237、p300、p585、p617 |
+| 3.3 | Roofers | 屋顶维修工／屋面工 | 场景常见外部施工工种：出现它通常考 1）按承包商管理（vetting、RAMS、入职培训），不能当普通访客放行；2）高处/易碎屋顶（fragile roof）高风险作业与作业许可（PTW）控制 | p301 |
+| 3.3 | The pace is frantic | 工作节奏非常紧，忙得手忙脚乱 | 提示员工在赶时间。若题目问培训需求，可引用“一次搬三箱、扭身传重箱”，说明需要人工搬运培训 | p307 |
+| 3.4 | Prevent over-familiarisation | 避免对安全提醒习以为常 | 同一张海报看久了容易被忽略；可通过班前讲解、图示和演示重复传达同一条安全信息 | p313、p317 |
+| 3.4 | Intranet pages | 公司内网页面 | 属于书面沟通。员工可在安全专页查找程序和事故报告表；发布更新时，可用邮件附上直达链接，提醒员工查看 | p329–331 |
+| 3.4 | Dyslexia | 阅读障碍 | 评价书面沟通的局限：员工可能难以读懂长篇安全指令。可用分步图片或现场示范辅助讲解，再请员工演示以确认理解 | p313、p318、p322 |
+| 3.4 | Stimuli（单数 stimulus） | 刺激、信号 | 不同员工对口头讲解、图片或示范的反应可能不同。结合多种方式传达同一条安全信息，有助于员工理解 | p317 |
+| 3.4 | Decipher | 辨认、弄懂 | 读懂即可。存在语言障碍时，员工可能借助配图看懂书面安全指令；答题可写 pictures can help workers understand written instructions | p318 |
+| 3.4 | Transmitter | 信息发送者（sender） | 读懂即可。评价沟通效果时，可看发送者有没有确认接收者理解了安全指令。答题可直接用 sender | p318 |
+| 3.4 | Hearing impairments | 听力障碍、听力受损 | 员工可能听不清口头安全指令。可用分步图示或现场示范辅助讲解，再确认员工理解 | p320 |
+| 3.4 | Webchat | 在线文字聊天 | 双方通过打字和阅读传递信息，属于 written communication；即使能实时问答，仍是书面沟通 | p322 |
+| 3.4 | Defaced | 被涂污、被涂改 | 安全标志仍在原处，但图案被涂花，员工可能认不出警示内容 | p324 |
+| 3.4 | Ripped down | 被扯下、被撕掉 | 安全标志被人从墙上扯下，经过的人看不到警示 | p324 |
+| 3.4 | Fade in the sunshine | 在阳光下逐渐褪色 | 户外标志长期受日晒，颜色变淡，图案可能难以看清 | p324 |
+| 3.4 | Clutter / a cluttered noticeboard | 杂乱堆放的东西／内容过多、杂乱的公告栏 | 菜单和广告挤占版面，重要安全通知容易被忽略，降低书面沟通的效果 | p327（公告栏案例） |
+| 3.4 | Communal areas | 共用区域，如员工休息区 | 公告栏应设在员工经常经过或停留的显眼位置，提高安全通知被看到的机会 | p326 |
+| 3.4 | Congregate | 聚集、聚在一起 | 如果各班组在不同的休息区聚集，只设一块公告栏可能漏掉部分员工，可在各休息区分别设置公告栏 | p327 |
+| 3.4 | Demean | 贬低、使……显得不重要 | 班前会只让人签名，员工会觉得开会是为了防索赔、走形式，会议就失去了价值；答题写 *box-ticking exercise* 即可 | p333 |
+| 3.5 | A “town hall” type discussion | 全员大会式讨论、开放式员工座谈会 | 员工协商的方式之一，管理层与员工直接交流，听取安全顾虑和改进建议；答题可写 hold meetings with workers to discuss H&S concerns | p341 |
+| 3.5 | Labour inspectors | 劳动监察员、政府执法人员 | 安全代表有权自由联系劳动监察员（contact labour inspectors freely），管理层不应阻挠 | p343 |
+| 3.5 | A talking shop | 只讨论、很少有实际成果的会议或组织 | 评价安全委员会时，若场景显示同一隐患被反复讨论却迟迟未处理，可指出会议没有推动整改 | p357 |
+| 3.5 | Seniority [ˌsiːniˈɒrəti] | 资历、职级；这里指管理职级 | 在 enough seniority and authority 中，指管理层代表的职级和权限足以作决定、调配资源并落实委员会商定的措施 | p358 |
+| 3.5 | Dysfunctional | 运转失灵的、关系失调的 | p362 案例：安全委员会里管理层和工会代表「us and them」对立，开不出成果；答题写 the committee is ineffective，改进写联合培训、只谈安全的议程、共同定行为准则 | p362 |
+| 3.6 | Trickle down | 由上往下逐层传递、影响到下层 | 高层不重视安全，这种态度可能影响基层主管，使他们不愿严格执行安全规程。答题时写清高层做了什么，以及基层主管的行为怎样受到影响 | p365 |
+| 3.6 | Exasperated | 非常恼火、忍无可忍 | be exasperated by 对……感到恼火。场景中关注管理者的情绪及其沟通方式对员工安全行为的影响 | p367 |
+| 3.6 | Clutter / Cluttered | 杂物／堆满杂物的、杂乱的 | Job factors：杂乱的工作环境可能掩盖危险，员工容易绊倒或漏看安全提示 | p369 |
+| 3.6 | Displays | 显示装置、仪表、显示屏 | 向操作人员提供设备运行信息；设计混乱容易造成误读 | p369 |
+| 3.6 | Decipher | 辨认、费力理解 | 仪表设计不统一，员工需要额外思考才能理解读数，增加认知负担。关联 3.4 | p369 |
+| 3.6 | Cognitive | 认知的、与思考和判断有关的 | cognitive load 认知负荷；cognitive errors 认知错误 | p369 |
+| 3.6 | Gauge [ɡeɪdʒ] | 仪表、计量表 | misread a gauge 误读仪表，可能导致操作错误 | p369 |
+| 3.6 | Disastrous | 灾难性的、后果严重的 | a disastrous operational error 后果严重的操作失误；答题可用 serious | p369 |
+| 3.6 | Deplete | 消耗、耗尽 | deplete muscle strength 消耗肌肉力量，疲劳会降低安全搬运能力 | p369 |
+| 3.6 | Spine | 脊柱、脊椎 | 肌肉疲劳后无法有效支撑负荷，脊柱承受更大压力，增加搬运损伤风险 | p369 |
+| 3.6 | Tactile [ˈtæktaɪl] | 触觉的 | tactile feedback 触觉反馈；厚手套可能降低触觉和操作灵活性 | p369 |
+| 3.6 | Fumble | 笨拙地操作、抓不稳 | PPE 影响触觉，导致员工抓不稳工具或零部件，造成掉落 | p369 |
+| 3.6 | Upward vision | 向上看的视野 | 安全帽可能遮挡上方视线，导致员工为了看清而摘下安全帽 | p369 |
+| 3.6 | Impedes | 妨碍、阻碍 | Poor lighting impedes vision. 照明不足影响视力，使员工难以发现绊倒危险 | p369 |
+| 3.6 | Monotonous [məˈnɒtənəs] | 单调乏味的 | 重复单调的工作使警觉性下降，容易忽略异常情况 | p369 |
+| 3.6 | Disengage | 注意力脱离、停止主动投入 | the brain disengages 大脑走神，员工凭习惯机械操作 | p369 |
+| 3.6 | Spikes | 突然激增、骤升 | sudden spikes in workload 工作量突然激增，例如代替缺勤同事工作，导致时间压力和走捷径 | p370 |
+| 3.6 | Clumsiness [ˈklʌmzinəs] | 动作笨拙、不灵活 | 缺乏经验或练习，可能导致操作不熟练、反应迟缓和操作失误 | p373 |
+| 3.6 | Insomnia [ɪnˈsɒmniə] | 失眠 | 失眠导致疲劳，降低注意力、判断能力和反应速度 | p373 |
+| 3.6 | Susceptible [səˈseptəbl] | 容易受到影响的、易于……的 | be susceptible to + 名词/doing；疲劳使员工更容易犯错或遗漏安全步骤，答题可用 be more likely to | p373 |
+| 3.6 | Migraine [ˈmiːɡreɪn] | 偏头痛 | 身体不适可能分散注意力，影响安全操作能力 | p373 |
+| 3.6 | Nauseous [ˈnɔːziəs] | 感到恶心、想吐的 | 身体不适导致注意力下降，增加操作失误的可能性 | p373 |
+| 3.6 | Perceptual [pəˈseptʃuəl] | 感知方面的、知觉的 | perceptual disability 感知障碍，例如听力障碍可能使员工听不到车辆倒车警报 | p373 |
+| 3.6 | Impede [ɪmˈpiːd] | 妨碍、阻碍 | impede safe performance 妨碍安全操作；impede communication 妨碍沟通 | p373–374 |
