@@ -23,17 +23,228 @@
 
 - 老师建议：把这张图打印出来，考试当天贴在电脑旁边。
 
-# 二、交卷前检查清单（每次 mock 的丢分点汇总）
+# 二、我的错题（按考试整理，考前重点看这里）
 
-- [ ] 点数比分数多吗？分小问的，每个小问都比分数多 1 个点吗？
-- [ ] 一个点只讲一件事吗？能拆的拆开了吗？
-- [ ] 每点都有 Point、Evidence、Explain 吗？
-- [ ] 义务的主体写对了吗？受影响的人写了吗？
-- [ ] 场景证据具体到一件事了吗？例子是场景里的行业吗？
-- [ ] 评价题（comment on the effectiveness）正反两面都写了吗？还是只写了「应该怎么做」？
-- [ ] 有没有写场景里没说的结果或事实？有没有夸大？
-- [ ] 每句都有动词吗？场景里已经发生的事用过去时了吗？
-- [ ] 记录用时了吗？
+> 每道错题都可以单独看懂，不用回头翻场景：场景 → 题目 → 我写的 → 错在哪（带教材页码）→ 怎么改 → 换个场景。
+
+## Mock 1：Element 1（2026-11-13，17 / 20，老师评分）
+
+- 题目：Task 1 雇主和工人违反 R164 的哪些义务（10 分）；Task 2 财务论据（10 分）
+
+![Mock 1 老师点评：Grade breakdown](img/mock1-grade-breakdown.png)
+
+### 错题 1：该写「雇主」，我写成了「主管」
+
+**场景：** IT 公司的呼叫中心，员工把包放在桌边，经常有人绊倒。安全顾问多次提醒，主管们说：「员工的东西放哪儿不归我们管。」
+
+**题目：** 雇主和工人分别可能违反了 R164 的哪些义务？
+
+**我写的：** *Under R164 para 10, **the team leader** should implement effective supervision of work and controls, but they stated they are not responsible for what workers do.*
+
+**错在哪：**
+- 题目问的是「**雇主**违反了什么」，我却用「**主管**」开头，写成了主管违反义务。
+- 教材 p64 说，监督是雇主的义务：*"**Employers** cannot just write rules and hope staff follow them. **They must provide competent supervisors** on the shop floor to oversee the work…"*（雇主不能只定规则，必须安排称职的主管去现场监督。）
+- 所以主管不管事，说明的是**雇主没做到监督**。主管说的那句话是证据，放在后半句。
+
+**怎么改：**
+1. 先写雇主没做到什么：*The employer failed to provide adequate supervision,*
+2. 再写怎么看出来的（as = 因为）：*as team leaders said they were not responsible for where their teams store personal belongings.*
+
+> 雇主没有提供充分的监督，**因为**主管们说员工的东西放哪儿不归他们管。
+
+**换个场景：** 经理看到工人没戴安全帽却不管 →
+*The employer failed to provide adequate supervision, as the manager saw workers without hard hats and did nothing.*
+
+### 错题 2：只写了工人乱放包，没写会伤到谁
+
+**场景：** 同一家公司。入职培训讲过，包要放在桌子底下，不能放在通道上，但员工还是把包放在桌边。
+
+**题目：** 同上，这一点写的是**工人**违反的义务。
+
+**我写的：** *Under R164 para 16, the workers should take care of **the work environment**; but they put the bags next to desks.*
+
+**错在哪：**
+- 我写的是「照顾**工作环境**」，但教材 p75 写的是照顾**人**：*"take reasonable care for **their own safety and that of other persons** who may be affected by their acts or omissions at work"*（合理注意自己的安全，以及可能受自己行为影响的其他人的安全）。
+- 我只写到「包放在桌边」就停了，没说谁会因此受伤。老师的点评就是这一条：要说明包危及了**谁**的安全。
+
+**怎么改：**
+1. 先写工人没做到什么：*Workers failed to take reasonable care for the safety of others,*
+2. 再写他们做了什么、会伤到谁：*as they left bags next to desks, where colleagues could trip over them.*
+
+> 工人没有合理注意他人的安全，因为他们把包放在桌边，同事可能会被绊倒。
+
+**换个场景：** 工人把没盖好的电线拉过商场通道 →
+*The worker failed to take reasonable care for the safety of others, as visitors could trip over the cable.*
+
+### 漏掉的点（老师的标准答案里有，我没写）
+- Task 1
+  - 箱子和文件夹放在地上和通道上、用便携电暖器取暖 → 雇主没有提供安全的工作场所和工作方法
+  - 经理说「不归我管」→ 他们不了解自己的职责 → 雇主没有提供必要的培训
+  - 工人的义务可以拆成两点写：照顾自己 / 照顾他人
+- Task 2
+  - 预防和合理性的 5 个论据（见答题规则第 6 条）
+  - 保费上涨、法院费用、急救的时间和耗材、设备和电路损坏
+
+### 老师说我写得好的
+- Task 1：工时、防护服、开除代表，都清楚地连上了场景。
+- Task 2：财务论据范围很广；「IT 支持中断会丢订单」和「调查占用管理时间」连场景连得好。
+
+## Mock 2：NorthBridge Engineering（2026-11-26，估分 11 / 12）
+
+- 题目：按 PDCA 写 NorthBridge 被 Structura 收购后，安全管理体系有哪些改进（Plan 3 分、Do 5 分、Check 2 分、Act 2 分），**只用场景**
+- 估分：Plan 2/3、Do 5/5、Check 2/2、Act 2/2
+- 文件：`QUIZ/Element 2/NorthBridge-GIC1-Answer-Sheet.docx`（我的答案）、`QUIZ/Element 2/NorthBridge-GIC1-Reviewed.docx`（逐点复核）
+
+### 错题 1：两个点写得太像，可能只算 1 分
+
+**场景：** 一家钢构小公司以前靠「常识」管安全。被大集团收购后，制定了新的安全方针，由集团董事会签署。
+
+**题目：** Plan 部分有哪些改进？(3)
+
+**我写的：**
+- 第 1 点：*The company **set up** a new H&S policy…*
+- 第 2 点：*The policy was **developed and signed** by the board, it help **the policy was established** and supported by top management.*
+
+**错在哪：**
+- 第 2 点又写了一遍「制定方针、建立方针」，和第 1 点重复。真正的新内容只有「董事会签署」，却没有单独讲它说明什么。
+- 教材 p199 说，签署有自己的作用：*"By putting that commitment into words, **signed by the most senior person**, the organisation makes its intentions **visible and clear to all employees**…"*（由最高负责人签署，让全体员工清楚看到组织的承诺。）
+
+**怎么改：** 一点只讲一件事。
+1. 有了方针：*A written health and safety policy replaced the old "common sense" approach.*
+2. 董事会签署：*The policy was signed by the board, which showed senior management's commitment to health and safety.*
+
+> 1. 书面的安全方针取代了以前靠「常识」的做法。
+> 2. 方针由董事会签署，体现了高层对安全的承诺。
+
+**换个场景：** 公司给司机做了培训，还发了新的安全鞋 → 写成两点，不要合成一句：
+1. *Drivers were trained to secure vehicle loads.*
+2. *Drivers were given new safety shoes.*
+
+### 错题 2：后半句写了场景里没有的事
+
+**场景：** 主管们要记录安全目标的进展，并在定期的管理会议上汇报。
+
+**题目：** Check 部分有哪些改进？(2)
+
+**我写的：** *Supervisors were asked to record progress and report back at regular management meetings. **This management review helped ensure that resources are sufficient**…*
+
+**错在哪：**
+- 前半句是场景事实，能得分。后半句说「资源充足」，场景里没有提到，而这道题要求**只用场景**。
+- 我把普通例会叫成了 management review（管理评审）。教材 p165 说，管理评审是由最高负责人做的：*"**The most senior accountable person** should conduct reviews at planned intervals"*。场景只说主管在会上汇报进展。
+
+**怎么改：** 后半句只写这件事本身有什么用。
+*Supervisors recorded progress and reported it at regular management meetings, so managers could check whether the objectives were being met.*
+
+> 主管们记录进展并在管理例会上汇报，这样管理层就能检查目标有没有达到。
+
+**换个场景：** 公司开始每周检查并做记录 →
+- ❌ *…so all hazards were removed.*（场景没说隐患都消除了）
+- ✅ *…so managers could see which hazards needed action.*
+
+### PDCA 归类（视频讲解，我容易分错的）
+- 差距分析、和员工一起巡查车间 → **Check**（检查原有做法和集团要求的差距）
+- 方针由董事会签署 → Plan；在现场张贴 → Do
+- 主管记录进展并在例会汇报 → Check
+- 每周检查并记录 → Check；在月度会议分享 → Act
+- 发现损坏的排烟系统并及时更换 → Act / Do
+- 调查找到根本原因 → Check；采取纠正措施、向全员分享结果、改变监督做法 → Act
+- 把审核和调查的教训纳入明年的目标 → Act
+
+## Element 3 QUIZ 1（2026-12-23，4.53 / 5，90.67%）
+
+- 选择题和归类题，一共 5 题，错了 4 题里的个别选项，第 5 题全对
+- 文件：`QUIZ/Element 3/GIC1 - Element 3 QUIZ (No. 1)_ Attempt review _ Compassa.pdf`
+
+### 错题 1：题目问坏影响，我选了写成好事的选项
+
+**场景：** 建筑工地上，新人 Hasan 想融入团队。老员工不挂安全带、摘安全帽，还拿安全规则开玩笑，说主管「只在乎纸上的规定」。Hasan 跟着学，也不再检查自己的安全带。
+
+**题目：** *How did the team **negatively** influence Hasan's behaviour?*（团队怎样**带坏**了 Hasan？）
+
+**我多选的：**
+1. 开安全规则的玩笑，*encouraged a relaxed and positive team atmosphere*（营造了轻松、积极的氛围）
+2. 无视主管的提醒，*helped Hasan gain confidence and independence*（让他更自信、独立）
+3. 新人跟着老员工学，*it was natural*（很自然）
+
+**错在哪：**
+- 前半句确实是坏行为，但**后半句的结果写成了好事**，或者只说「这很正常」。题目要的是 Hasan 的行为怎样**变坏**。
+- 教材 p274 说，同伴的影响是这样的：*"they **might break the rules** if they see people breaking the rules"*（看到别人违规，自己也可能违规）。
+
+**怎么改：** 同一个开头，结果要写成不安全的行为：
+*Joking about ignoring safety rules made Hasan feel pressured to fit in by adopting unsafe practices.*
+
+> 拿安全规则开玩笑，让 Hasan 为了合群也开始做不安全的事。
+
+**换个场景：** 老员工笑新人戴耳罩「胆小」→
+*Experienced workers laughed at the new worker for wearing ear defenders, so he stopped wearing them to fit in.*
+
+### 错题 2：题目问该怎么做，我选了替她找理由的选项
+
+**场景：** 生产经理 Zara 只关心产量，看到地上有洒漏、出口被堵，也直接走过去。
+
+**题目：** *What can Zara do to promote better H&S standards?*（Zara 可以怎么做，来提高安全标准？）
+
+**我多选的：** *Not stopping for minor hazards like spills or blocked exits **helps Zara stay focused on the broader workflow and avoid distractions**.*
+
+**错在哪：**
+- 我没看到后半句。整句话的意思是「不管小隐患，能让她专心工作」，是在替她不作为找理由，不是改进办法。
+- 教材 p279 正好相反，管理者应该：*"**Never walking past unsafe conditions** (e.g., blocked fire exits, missing PPE, defective machines) without acting"*（看到不安全的情况，不能走过去不管）。
+
+**怎么改：**
+*Zara should stop and deal with spills and blocked exits when she sees them, which shows workers that safety matters.*
+
+> Zara 看到洒漏和出口被堵时，应该停下来处理，让工人看到安全很重要。
+
+**换个场景：** 主管看到机器防护罩坏了，继续让工人用 →
+*The supervisor should stop the machine and have the guard repaired before work continues.*
+
+### 错题 3：场景里的危害，没有写进入职培训
+
+**场景：** Karolina 是商店仓库的新员工，入职培训缩短了，没教过她怎样用梯子、怎样搬东西。她站在梯子上搬重箱子时摔下来，手腕骨折。
+
+**题目：** *What topics should be included in the health and safety induction training?*（入职安全培训应该包括哪些内容？）
+
+**我漏选的：** ***Manual Handling and Lifting Techniques***（人工搬运和举升方法）
+
+**错在哪：**
+- 我选了梯子，漏了搬运。但场景里两件事都写了：没学过用梯子，**也没学过搬东西**，而且她正是搬箱子时摔的。
+- 教材 p294 列的是基本内容，还说：*"**Additional topics may be needed** depending on the organisation's **unique hazards** and procedures"*（还要根据组织特有的危害增加内容）。这家店特有的危害就是梯子和搬重物。
+
+**怎么改：** 基本内容（应急、急救、PPE、报告事故、联系人）写完后，再把场景里的危害逐个加进去：
+*The induction should cover manual handling, as Karolina was lifting a heavy box when she fell and had not been trained in lifting techniques.*
+
+> 入职培训应包括人工搬运，因为 Karolina 摔下来时正在搬重箱子，而她没学过怎样搬。
+
+**换个场景：** 新来的清洁工没人教，把两种清洁剂混在一起，吸入了有害气体 →
+*The induction should cover the safe use of cleaning chemicals, as the new cleaner mixed two products without knowing the danger.*
+
+### 错题 4：检查没做是管理层的原因，我归成了工作因素
+
+**场景：** 仓库叉车司机撞倒了一堆箱子。调查发现，叉车的安全检查经常没做。
+
+**题目：** 判断每句话属于组织因素、工作因素还是个人因素。
+
+**原句：** *Forklift safety checks were not always done, **because management failed to enforce this procedure**.*（叉车安全检查经常没做，因为管理层没有执行这项规定。）
+
+**我选的：** Job（工作因素）　**正确答案：** Organisational（组织因素）
+
+**错在哪：**
+- 我看到「叉车检查」就想到设备，选了工作因素。但这句话后半句说了原因：**管理层**没有执行规定。
+- 教材 p365 说，组织因素是关于组织 *"how it is **run, led, and managed**"*（怎样运营、领导和管理）。管理层不执行规定，正是管理问题。
+
+**怎么改：** 同一件事「检查没做」，原因不同，归类就不同：
+
+| 检查为什么没做 | 归类 |
+|---|---|
+| 管理层没有执行规定 | 组织因素 Organisational |
+| 司机觉得没必要检查 | 个人因素 Individual |
+
+笔试可以这样写：
+*Management failed to enforce the forklift checks, which is an organisational factor.*
+
+**换个场景：** 工人很累 →
+- 公司排了太长的班 → 排班是组织因素
+- 工人晚上失眠 → 个人因素
 
 # 三、我的答题规则
 
@@ -200,49 +411,3 @@
 - **First-line Supervisor（监督失职/瞒报）**：*The employer failed to ensure adequate supervision, as shift supervisors allowed unsafe shortcuts to meet targets and failed to record near misses.*
 - **Workers（只在管理到位时才能写个人违规；否则先写管理缺失）**：*The worker failed to take reasonable care of others by [specific act], which put colleagues at risk of [specific harm].*
 - **H&S Adviser vs Line Manager（推诿责任）**：*Line managers treated health and safety as the H&S adviser's responsibility, whereas the adviser only provides competent advice and line managers remain accountable for compliance in their areas.*
-
-# 六、Mock 记录
-
-## Mock 1：Element 1（2026-11-13）
-- 题目：Task 1 R164 雇主和工人的违反（10 分）；Task 2 财务论据（10 分）
-- 成绩：**17 / 20（85%）**
-- 用时：没有计时，前后改了 7 版。下次先限时写初稿。
-
-![Mock 1 老师点评：Grade breakdown](img/mock1-grade-breakdown.png)
-
-### 老师的点评
-- ✅ Task 1：工时、防护服、开除代表，都清楚地连上了场景。
-- ✅ Task 2：财务论据范围很广；「IT 支持中断会丢订单」和「调查占用管理时间」连场景连得好。
-- ❌ 监督：要先写**雇主**有提供充分监督的义务，再解释 team leaders 没有执行储物规定。
-- ❌ 合理注意：要说明这些包**危及了谁的安全**。
-
-### 对照标准答案，我漏掉的点
-- Task 1
-  - 安全的工作方法：办公用品放在不安全的位置、用便携电暖器取暖（雇主的问题）
-  - 培训：经理不了解自己的职责，说明雇主没有提供必要的培训
-  - 工人义务拆成两点：照顾自己 / 照顾他人
-- Task 2
-  - 预防和合理性的 5 个论据（见答题规则第 6 条）
-  - 保费上涨、法院费用、急救的时间和耗材、设备和电路损坏
-
-## Mock 2：NorthBridge Engineering（2026-11-26）
-- 题目：Task 1 按 PDCA 评价 NorthBridge 被 Structura 收购后体系的改进（Plan 3、Do 5、Check 2、Act 2，共 12 分），**只用场景**
-- 成绩：**复核估分 11 / 12**（Plan 2/3、Do 5/5、Check 2/2、Act 2/2）
-- 文件：`QUIZ/NorthBridge-GIC1-Answer-Sheet.docx`（我的答案）、`QUIZ/NorthBridge-GIC1-Reviewed.docx`（逐点复核）
-
-### 复核指出的问题
-- Plan 只拿 2 分：「制定方针」和「董事会签署」被当作一个点。**能拆的要写成两个独立的点**：方针取代常识做法；董事会签署 → 高层承诺。
-- 目标那点写早了：场景说设定了目标，没说伤害已经减少。
-- 缺动词：*The HSM supervisors individually…* 少了 *met with*，这点没得分。
-- 夸大：把普通的例会写成管理评审，还加了「资源充足」。
-- Check 最后一句没写完（*The company…*）。
-- 拼写：Structure → **Structura**，PPT → **PPE**，a group of HSM → **a group health and safety manager**（只有一名）。
-
-### 视频的归类（和我容易错的地方）
-- 差距分析、和员工一起巡查车间 → **Check**（检查原有做法和集团要求的差距）
-- 方针由董事会签署 → Plan；在现场张贴 → Do
-- 主管记录进展并在例会汇报 → Check
-- 每周检查并记录 → Check；在月度会议分享 → Act
-- 发现损坏的排烟系统并及时更换 → Act / Do
-- 调查找到根本原因 → Check；采取纠正措施、向全员分享结果、改变监督做法 → Act
-- 把审核和调查的教训纳入明年的目标 → Act

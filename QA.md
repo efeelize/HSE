@@ -1474,6 +1474,7 @@ QA.md
 - 现场安全规定；PPE（穿什么、谁穿、何时穿、怎么穿、怎么保管和更换）
 - 福利设施位置；限制区域和限制活动
 - 协商安排（工人代表、安全委员会）；怎样提出安全顾虑；去哪里找更多安全信息
+- **这个岗位的具体危害和安全要求**：场景里点名的危害都要加进入职培训，例如人工搬运和举升方法、梯子的安全使用、哪些货物只有授权人员才能取
 
 #### ⭐⭐ 怎样评估能力（p288–290）
 - 招聘时：培训记录、资格证书、以往经验、前雇主推荐、专业团体会员（如 IOSH）、能力面试题、测试、现场观察
@@ -1707,6 +1708,8 @@ QA.md
 **常考问法：**
 - *What organisational factors could have contributed to the accident? (12)*（Compassa 视频例题）
 - *What individual human factors of workers could have contributed to the accident? (6)*（Compassa 视频例题）
+- *To what extent do organisational factors appear to influence health and safety behaviour **positively** at Garden Space? (13)*（Compassa 视频例题 Task 7a）
+- *What individual factors are likely to have influenced the behaviour of worker X? (8)*（Compassa 视频例题 Task 7b）
 - 可能问法：*What job factors may have contributed to the worker's unsafe behaviour?*
 
 #### ⭐⭐⭐ Human factors = 三类因素（p363–364）
@@ -1740,6 +1743,7 @@ QA.md
 - 组织和工作因素的区别看离任务多远：组织因素涉及管理层和整个组织；工作因素涉及直线经理、设备、环境和做事方法（p368）
 - 题目问 organisational factors 就别写个人因素；12 分的题要从场景里找很多组织层面的原因
 - 场景里有人出错或违规，先找组织和工作原因，别只怪个人；和 Element 4 事故调查找根本原因是同一个思路
+- 问 **positively** / **to what extent** 时，写组织因素**好的一面**（有培训、有监督、管理层重视），也可以指出不足来说明「程度」；不要只写问题
 
 #### 答题句
 - *Production targets were set without considering the time needed to clear jams safely, which is an organisational factor that encouraged workers to cut corners.*
@@ -1760,6 +1764,13 @@ QA.md
 > 视频例题：(a) What **organisational** factors could have contributed to the accident? (12)；(b) What **individual** human factors of workers could have contributed to the accident? (6)
 > - 两问都要结合场景；分开问组织和个人，就别混着写
 > - 对应教材：p365–375
+
+![3.6 视频：Task 7 人的因素考题（Garden Space）](img/3.6-video-exam-task7-garden-space.png)
+
+> 视频例题（Task 7）：(a) To what extent do **organisational** factors appear to influence H&S behaviour **positively** at Garden Space? (13)；(b) What **individual** factors are likely to have influenced the behaviour of worker X? (8)
+> - (a) 问的是**正面**影响和「程度」：从场景里找做得好的组织安排，每点说明它怎样促进了安全行为
+> - (b) 只写工人 X 的个人特点（经验、疲劳、态度、健康等），不写组织因素
+> - 两问都有 Note：要结合场景
 
 ### 我的题目和案例
 
