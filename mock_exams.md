@@ -246,6 +246,58 @@
 - 公司排了太长的班 → 排班是组织因素
 - 工人晚上失眠 → 个人因素
 
+## 场景练习：咖啡馆（官方考官反馈 2023 年 NG1，Task 6a）
+
+> 考前重新判断一遍：每句先自己想「能不能写、为什么」，再点开答案。
+
+**发生了什么：** 咖啡馆很忙，员工端着一托盘热饮，为了躲开坐在临时加出来的桌子旁的客人，急忙转身，被通往第二座位区的台阶绊倒，热饮洒在手和手臂上，烫伤，休假 5 周。
+
+**题目：** *What **organisational** factors could have contributed to the accident? (12)*
+（公司管理上的哪些原因，可能导致了这次事故？）
+
+**场景里的 9 句话：**
+1. *A month ago, the café changed to operating from 5 days to 7 days a week.*（营业从每周 5 天改成 7 天）
+2. *A worker raised concerns about the increase in workload. The SM angrily told them that it was "good for the business; that is what matters most."*（员工说活太多，经理生气地说「这对生意好，这才最重要」）
+3. *Customers and new workers have often tripped over this step… the owner has hung a "mind the step" sign.*（台阶常绊倒人，老板只挂了「小心台阶」的牌子）
+4. *You tell the SM you do not think there is enough space… They tell you to "get on with the job before we lose any customers."*（员工说地方不够放桌子，经理说「快去弄，别把客人弄丢了」）
+5. *The other workers are too busy serving customers to help.*（其他员工忙着招呼客人，没空帮忙）
+6. *They quickly turn to avoid the customer.*（员工急忙转身躲开客人）
+7. *The SM insists that tasks must be completed quickly, so that more customers can be served.*（经理要求活必须快点干完，好多接待客人）
+8. *After the accident, the SM does not know what to do and begins to panic.*（事故后经理不知道怎么办，慌了）
+9. *The owner leaves a voice message telling the SM to supervise the contractor. The SM did not return the call.*（老板留言让经理监督承包商，经理没回电话）
+
+<details>
+<summary>答案（点开看）</summary>
+
+| 句子 | 能不能写 | 为什么 |
+|---|---|---|
+| 1 | ✅ | 营业天数增加，人手没变，工作量变大 |
+| 2 | ✅ | 管理层把生意放在安全前面，还骂提意见的人，以后没人敢说 |
+| 3 | ✅ | 老板知道台阶危险，只挂牌子，没有真正解决 |
+| 4 | ✅ | 经理不听员工意见，硬在通道上加桌子，通道变窄，直接导致事故 |
+| 5 | ✅ | 人手不够，员工只能赶着干 |
+| 6 | ❌ | 这是员工当时的动作，不是公司管理上的原因 |
+| 7 | ✅ | 催大家快点干，员工端着热饮走得急，来不及注意危险 |
+| 8 | ❌ | 发生在事故之后，不会导致摔倒。可以写在「职责」题里 |
+| 9 | ❌ | 说的是承包商，和台阶、桌子无关。可以写在「承包商管理」「沟通」题里 |
+
+**判断两步：**
+1. 没有这件事，员工还会不会这样摔倒？（排除 8、9）
+2. 换一个员工来干，问题还在吗？还在 → 组织因素。（排除 6）
+
+**英文这样写（谁做了什么，so 结果怎样）：**
+- 句 4：*The staff told the SM there was not enough space, but the SM insisted on putting tables in the walkways, so workers had less room to move and were more likely to trip.*
+- 句 7：*The SM insisted that tasks were completed quickly, so workers were rushing and had less time to notice hazards.*
+- 句 3：*The owner knew people had tripped on the step but only put up a sign, so the hazard remained.*
+- 句 2：*The SM put business before safety and reacted angrily to concerns, so workers were less likely to speak up.*
+
+</details>
+
+**我做的时候：**
+- **第一轮漏了 2、3、4**：只看到活多人少，没想到经理的态度和决定也是组织因素。
+- **第二轮多选了 8、9**：看到经理做得不好就写，没核对和这次事故有没有关系。
+- **写英文时没写结果**：只写了「员工说地方不够，经理坚持放桌子」，没写 so 后面的「所以更容易绊倒」。考官反馈说，照抄场景、不加解释会丢分。
+
 # 三、我的答题规则
 
 ## 1. 按分值写点
@@ -380,6 +432,15 @@
 
 - *In addition, … / Furthermore, … / not to mention …*
 - *Whereas …*（对比两种体系、两个角色）
+
+## 10. 人的因素（3.6）
+
+- *…, which is an organisational factor that encouraged workers to cut corners.*
+- *…, a job factor that made it easy for the operator to misread the display.*
+- *…, an individual factor that made him less able to recognise the fault.*
+- *The … made it difficult for workers to …, increasing the likelihood of …*
+- *The … reduced the worker's ability to …, which may have led to …*
+- *The … may have encouraged workers to …, exposing them to …*
 
 # 五、场景职务 ↔ 教材角色速查（Element 1–4 Mock 通用）
 

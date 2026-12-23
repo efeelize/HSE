@@ -1,6 +1,67 @@
 QA.md
 
-# 题型速查（Element 1–2，考试时先查这里）
+# 一、题型与对应课程
+
+> 读题 → 在这里找到题型，看从哪几个角度写、翻哪几课哪几页 → 翻到那几课，看「考试重点」和「易错点」→ 回到场景里找对应的事。
+> 每学完一课，把新的角度补进相关题型。
+
+## 安全文化 Health and safety culture
+
+**官方样卷 Task 5（15 分）：** *Based on the scenario only, comment on the current health and safety culture in the company.*
+
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 管理承诺 | 管理层去不去现场；自己守不守规矩、戴不戴 PPE；看到隐患管不管；开会先谈安全还是先谈产量 | 3.2 Management Commitment and Leadership Involvement，p279、p282 |
+| 资源 | 给不给钱、人手、时间；是不是总说没预算 | 3.1 Health and Safety Culture，p267、p270 |
+| 遵守规则 | 有没有人公然违规；老员工带好还是带坏新人；守规矩的人会不会被嘲笑 | 3.1 Health and Safety Culture，p267、p273–275 |
+| 报告和反馈 | 工人敢不敢报；报了有没有人管；处理完有没有告诉报告的人 | 2.6 Roles and Responsibilities of People Within the Organisation，p216；3.1 Health and Safety Culture，p267 |
+| 事故处理 | 同类事故是不是反复发生；有没有调查整改；是找原因还是怪工人 | 3.1 Health and Safety Culture，p267–268、p270；3.2 Management Commitment and Leadership Involvement，p279 |
+| 培训和能力 | 新人有没有入职培训；有没有复训；有没有确认工人真的会做 | 3.3 Competent Workers，p289、p292、p294 |
+| 沟通 | 双向还是单向；交接班说不说隐患；有没有确认听懂 | 3.4 Good Communication Within the Organisation，p335–336 |
+| 协商 | 改变之前问没问工人；有没有安全代表、安全委员会；委员会有没有用 | 3.5 Cooperation and Consultation With the Workforce and Contractors，p339–341、p355–360 |
+| 工作压力 | 目标是不是不现实；排班累不累；夜班有没有人监督 | 3.6 Human Factors，p366–367 |
+
+**相关易错点：** 3.1、3.6
+
+## 职责 Roles and responsibilities
+
+**官方考官反馈 Task 2（10 分）：** *Comment on the effectiveness of roles and responsibilities in relation to health and safety management at the café.*
+Note：只写职责，**不写管理体系，也不写法律义务**。
+
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 职责是否清楚、权限是否匹配 | 有没有人知道自己该管什么；几个人互相推；有责任却没有权限 | 2.6 Roles and Responsibilities of People Within the Organisation，p213–214 |
+| 董事、老板、高层 | 给不给资源；有没有带头；把事交出去后有没有确认对方明白；最终责任还在不在 | 2.6 Roles and Responsibilities of People Within the Organisation，p220–223；1.6 Roles of Directors, Managers, and Supervisors，p84–86；1.7 How Top Management Can Demonstrate Commitment，p89 |
+| 中层经理 | 风险评估有没有更新；有没有安排培训和监督；变更前有没有评估 | 2.6 Roles and Responsibilities of People Within the Organisation，p224–226；1.6 Roles of Directors, Managers, and Supervisors，p86–88 |
+| 直线经理、主管 | 在不在现场；看到违规管不管；自己有没有带头；有没有被产量压过安全 | 2.6 Roles and Responsibilities of People Within the Organisation，p227–229；1.6 Roles of Directors, Managers, and Supervisors，p88 |
+| 工人 | 有没有按程序做；有没有报告隐患 | 2.6 Roles and Responsibilities of People Within the Organisation，p230–232 |
+| 承包商 | 有没有按现场规定作业；有没有影响别人 | 2.6 Roles and Responsibilities of People Within the Organisation，p233–237 |
+| 安全顾问 | 是不是所有安全工作都推给了顾问；顾问职位太低、说话没人听 | 2.6 Roles and Responsibilities of People Within the Organisation，p214、p217 |
+| 沟通和反馈环 | 报告有没有人处理；处理结果有没有告诉报告的人 | 2.6 Roles and Responsibilities of People Within the Organisation，p215–217 |
+
+**改进题**（*What could be done to help ensure everyone carries out their roles effectively?*）：2.6 Roles and Responsibilities of People Within the Organisation，p242–244
+
+**相关易错点：** 1.6、2.6
+
+## 人的因素 Human factors
+
+**官方考官反馈 Task 6：**
+- (a) *What organisational factors could have contributed to the accident?* (12)
+- (b) *What individual human factors of workers could have contributed to the accident?* (8)
+
+**Compassa 视频例题 Task 7：** *To what extent do organisational factors appear to influence health and safety behaviour positively…?* (13)
+
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 组织因素 | 管理层的态度和决定；目标和工作压力；监督；资源；排班；以前出事有没有处理 | 3.6 Human Factors，p365–367；3.2 Management Commitment and Leadership Involvement，p279 |
+| 工作因素 | 现场环境和布局；设备和工具；程序是否实际；PPE 是否影响操作 | 3.6 Human Factors，p368–371 |
+| 个人因素 | 疲劳；经验和能力；危险意识；态度；健康；年龄；语言 | 3.6 Human Factors，p372–375；3.3 Competent Workers，p286–287 |
+| 同伴影响 | 老员工带坏新人；守规矩的人被嘲笑 | 3.1 Health and Safety Culture，p273–275 |
+| 三者联系、怎样改进 | 组织因素怎样导致工作和个人因素 | 3.6 Human Factors，p376–377 |
+
+**相关易错点：** 3.6
+
+# 题型速查（旧版，待整理）
 
 > 用法：① 用题目里的词在第一张表找到第几条 → ② 用第二张表看动词决定怎么写 → ③ 按那一条的「得分点」列提纲（点数比分数多），每点按 P.E.E. 写，去「查」后面的地方找页码和表达。
 > 答题方法、句型（答题表达库）、扣分点见 mock_exams.md。
@@ -1701,109 +1762,34 @@ QA.md
 
 ## 3.6 Human Factors（教材 p363–377）
 
+**大纲：** *Outline how human factors influence behaviour in a way that can affect health and safety*
+
 ### 考试重点
 
-**大纲：** 3.3 概述人的因素怎样影响行为，进而影响安全（Outline how human factors influence behaviour in a way that can affect health and safety）。
+- **human factors 包括三类**（p363–364）：organisational、job、individual。工人出错（*mistakes*）或违规（*violations*），背后都可以从这三类找原因。
+- **organisational 组织因素**（p365–367）：*lack of management commitment* 管理层不重视、*management behaviour* 管理层的言行、*unrealistic targets and deadlines* 目标和期限不现实、*lack of resources* 资源不足、*shift patterns* 排班、*lack of supervision* 缺乏监督、*one-way communication* 单向沟通、*blame culture* 指责文化、*lack of systems and procedures* 缺少制度
+- **job 工作因素**（p368–371）：*cluttered work area* 现场杂乱、*environment* 温度照明噪声、*confusing displays and controls* 仪表和控制难懂、*impractical procedures* 程序不实际、*unsuitable tools* 工具不合适、*uncomfortable PPE* PPE 影响操作（安全帽挡住上方视线 → 工人摘掉；厚手套没有触觉 → 抓不稳零件，p369）、*interruptions* 经常被打断、*spikes in workload* 工作量突然增加
+- **individual 个人因素**（p372–375）：*lack of competence / experience* 能力经验不足、*fatigue* 疲劳、*ill health* 生病、*attitude* 态度、*personality* 性格、*age* 年龄、*language barriers* 语言障碍、*poor hazard awareness* 危险意识不足、*complacency* 麻痹大意
+- **三者联系**（p376–377）：通常是组织因素导致工作因素和个人因素，例如 *poor shift patterns → fatigue*、*cheap PPE → workers remove it*。个人因素管不了，但能用组织和工作上的安排减轻：*drug and alcohol testing*、*changing shift patterns*、*job rotation*。
 
-**常考问法：**
-- *What organisational factors could have contributed to the accident? (12)*（Compassa 视频例题）
-- *What individual human factors of workers could have contributed to the accident? (6)*（Compassa 视频例题）
-- *To what extent do organisational factors appear to influence health and safety behaviour **positively** at Garden Space? (13)*（Compassa 视频例题 Task 7a）
-- *What individual factors are likely to have influenced the behaviour of worker X? (8)*（Compassa 视频例题 Task 7b）
-- 可能问法：*What job factors may have contributed to the worker's unsafe behaviour?*
+### 易错点
 
-#### ⭐⭐⭐ Human factors = 三类因素（p363–364）
-定义：影响工作行为、进而影响安全的环境、组织和工作因素，以及人的个人特点。
-- **组织因素**：组织怎么领导和管理，大多数事故的根源
-- **工作因素**：离具体任务更近，包括任务、设备、环境、程序
-- **个人因素**：人本身的特点，可以是长期的，也可以是暂时的
-
-#### ⭐⭐⭐ 三类因素的例子
-
-| 类别 | 例子（教材页码） |
-|---|---|
-| **组织因素**（p365–367） | 管理层不重视、不承担安全责任；高层态度层层往下影响；经理自己违规；倒班安排（4 天 4 夜轮班比朝九晚五累）；只强调产量和期限，不谈安全；单向沟通；目标和期限不现实 → 赶工、走捷径；缺乏监督（尤其夜班）；缺少制度（事故报告、培训、风险评估、承包商选择） |
-| **工作因素**（p368–371） | 现场脏乱；恶劣天气；仪表和控制设计不统一；程序脱离实际 → 员工自己变通；任务复杂或要求高度专注；姿势别扭；自动化导致认知负荷过低；不给合适工具；工具设计差或维护差；控制装置够不着；要专注的工作却经常被打断；工作量突然增加；PPE 影响操作（厚手套、安全帽挡视线） |
-| **个人因素**（p372–375） | 能力、知识、经验不足；疲劳；生病；性格（冲动、不认真、容易无聊）；态度消极；药物、酒精；语言障碍、不识字；年龄；感知障碍；危险意识不足；习惯性预期（看不到没想到的东西）；不清楚自己的能力极限 |
-
-#### ⭐⭐⭐ 三类因素之间的联系（p376–377）
-通常是**组织因素导致工作因素和个人因素**：
-- 工资低、招不到合适的人（组织）→ 员工能力不够（个人）
-- 不给新升职的经理培训（组织）→ 经理不会管人（个人）
-- 倒班安排不合理、休息不够（组织）→ 工人疲劳（个人）
-- 维修预算不够、不安排停机维修（组织）→ 机器故障（工作）
-- 买便宜的 PPE（组织）→ 戴着不舒服就摘掉（工作）
-- 人手不够（组织）→ 赶工、现场杂乱（工作）→ 士气低、态度消极（个人）
-
-答题逻辑：个人因素管不了，但组织和工作因素可以改，并用制度减轻个人因素的影响：酒精药物检测、调整班次减少疲劳、轮岗减少单调。
-
-#### ⚠️ 易错
-- human factors ≠ individual factors，三类都包括（p364）
-- **个人因素是人的特点，不是行为或感受**：「一时分心」不算，「容易分心的人」才算（p372）
-- 组织和工作因素的区别看离任务多远：组织因素涉及管理层和整个组织；工作因素涉及直线经理、设备、环境和做事方法（p368）
-- 题目问 organisational factors 就别写个人因素；12 分的题要从场景里找很多组织层面的原因
-- 场景里有人出错或违规，先找组织和工作原因，别只怪个人；和 Element 4 事故调查找根本原因是同一个思路
-- 问 **positively** / **to what extent** 时，写组织因素**好的一面**（有培训、有监督、管理层重视），也可以指出不足来说明「程度」；不要只写问题
-
-#### 答题句
-- *Production targets were set without considering the time needed to clear jams safely, which is an organisational factor that encouraged workers to cut corners.*
-- *The gauges on the two machines showed the safe range in different positions, a job factor that made it easy for the operator to misread the display.*
-- *The operator had only two weeks' experience on the machine, an individual factor that made him less able to recognise the fault.*
+1. **题目问哪一类，只写哪一类。** 考官反馈：很多人答 organisational 时写到了个人因素。（官方考官反馈 Task 6）
+2. **同一件事按原因分类。** 「检查没做，*because management failed to enforce*」是 organisational；「司机觉得检查没必要」是 individual。（Element 3 QUIZ 1 错题）
+3. **经理的态度和决定也是组织因素**，不只是活多人少。例如经理说「生意最重要」、不听员工意见硬加桌子。（咖啡馆练习漏选）
+4. **只写导致这次事故的事。** 事故发生后经理慌了、和事故无关的承包商问题，都不写在这道题里。（咖啡馆练习多选）
+5. 「员工有视力障碍」是 **individual**，不是 job；「没有承包商入职程序」是 **organisational**，缺的是公司的制度。（视频练习）
+6. **个人因素是人的特点，不是一时的行为或感受**：「一时分心」不算，「容易分心」才算（p372）。但考官给过分的有：工人灰心（*disheartened*）、怕受处分（*fear of being disciplined*），场景里有就写，并说明它怎样影响了行为。（教材 p372；官方考官反馈 Task 6）
+7. **human factors ≠ individual factors**，三类都包括（p364）。
+8. **组织和工作因素看离任务多远**：涉及管理层和整个公司的是 organisational；涉及现场、设备、做事方法的是 job（p368）。
+9. 问 ***positively* / *to what extent*** 时，要写做得好的组织安排，再用不足说明「程度」，不要只写问题。（Compassa 视频 Task 7）
+10. 每点写完 **so** 后面的结果，不要只复述场景。（咖啡馆练习）
+11. **违规还是失误，要看是不是明知故犯。** 工人知道必须戴安全帽，为了看清头顶故意摘掉 = 违规 *violation*；本想抓稳零件，因手套太厚失手 = 失误 *mistake*。场景只说「没戴安全帽」，判断不了是哪种（p364）。（我的笔记）
 
 ### 视频练习截图
 
 ![3.6 视频练习：哪些是工作因素](img/3.6-quiz-job-factors.png)
 
-> 视频练习要点：
-> - ✅ 工作场所杂乱无序；✅ 机器控制装置不容易调节
-> - ❌「员工有视力障碍」= 个人因素；「没有承包商入职程序」= 组织因素（缺少制度）
-> - 对应教材：p368–370
-
 ![3.6 视频：怎样答人的因素的考题](img/3.6-video-exam-questions-human-factors.png)
 
-> 视频例题：(a) What **organisational** factors could have contributed to the accident? (12)；(b) What **individual** human factors of workers could have contributed to the accident? (6)
-> - 两问都要结合场景；分开问组织和个人，就别混着写
-> - 对应教材：p365–375
-
 ![3.6 视频：Task 7 人的因素考题（Garden Space）](img/3.6-video-exam-task7-garden-space.png)
-
-> 视频例题（Task 7）：(a) To what extent do **organisational** factors appear to influence H&S behaviour **positively** at Garden Space? (13)；(b) What **individual** factors are likely to have influenced the behaviour of worker X? (8)
-> - (a) 问的是**正面**影响和「程度」：从场景里找做得好的组织安排，每点说明它怎样促进了安全行为
-> - (b) 只写工人 X 的个人特点（经验、疲劳、态度、健康等），不写组织因素
-> - 两问都有 Note：要结合场景
-
-### 我的题目和案例
-
-- Individual factors are NOT behaviours or feelings.what the person does or did, or how they were feeling,NOT the mistakes the person made.Individual factors are personal characteristics, permanent or temporary.
-- For example, "being distracted" is NOT an individual factor. It is just a passing feeling.But being someone who is "easily distracted" is a personal characteristic. And that IS an individual factor.
-
-#### ⭐⭐⭐ Job factors 工作因素怎样影响人的行为（3.06，p369）
-
-> **题型：What job factors may have contributed to the worker’s unsafe behaviour?**
->
-> 答题逻辑：工作因素 → 对人的影响 → 行为或失误 → 潜在后果  
-> 写 PPE 时，先指出装备的哪个特点影响了操作，再解释员工因此做了什么，或在哪一步容易出错。
-
-> **场景 1｜安全帽限制上方视野**
->
-> 安全帽挡住上方视线 → 员工难以看清头顶的作业位置 → 为了看清而主动摘下安全帽 → 增加头部受伤风险。
->
-> *The hard hat restricted the worker’s upward vision, making it difficult to see the work area overhead. This may have encouraged the worker to remove it, increasing the risk of head injury.*
-
-> **场景 2｜防护手套过厚**
->
-> 手套过厚 → 触觉反馈减少（reduced tactile feedback）→ 员工难以判断是否抓稳零部件 → 零部件可能掉落并砸伤人员。
->
-> *The thick gloves reduced tactile feedback, making it difficult for workers to grip components securely. This increased the risk of dropping a component and injuring someone.*
-
-> **易混｜Violation 违规 / Human error 人为失误**
-> - **Violation**：如果场景说明员工知道必须佩戴安全帽，仍为了看清作业位置而故意摘下，可以判断为违规。
-> - **Human error**：员工本想抓稳零部件，却因手套过厚而失手掉落，属于无意的失误。
-> - **审题提醒**：题目问 Job factors 时，两例都要写出 PPE 怎样影响操作。判断是否违规时，要看员工是否明知要求仍有意偏离。仅凭“没戴安全帽”还无法确定原因。
-
-> **答题句型**
-> - The … made it difficult for workers to …, increasing the likelihood of …
-> - The … reduced the worker’s ability to …, which may have led to …
-> - The … may have encouraged workers to …, exposing them to …
-
-- For example, thick gloves eliminate tactile feedback, causing workers to fumble and drop dangerous components.（Studybook p369）
