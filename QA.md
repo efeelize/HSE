@@ -62,541 +62,793 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 
 **相关易错点：** 3.6
 
-# 题型速查（旧版，待整理）
+## 管理承诺 Management commitment and leadership
 
-> 用法：① 用题目里的词在第一张表找到第几条 → ② 用第二张表看动词决定怎么写 → ③ 按那一条的「得分点」列提纲（点数比分数多），每点按 P.E.E. 写，去「查」后面的地方找页码和表达。
-> 答题方法、句型（答题表达库）、扣分点见 mock_exams.md。
-> 先看清两件事：① **based on the scenario only**（只用场景，不加理论）还是 **support your answer using the scenario**（理论 + 场景）；② 题目后面的 **Note**（不要写什么）。
+**问法：** *What can the manager do to promote better H&S standards?*（Element 3 QUIZ 1）；*How could top management better demonstrate their commitment?*（Element 1 QUIZ）
 
-> 来源图标：📋 大纲评估标准 ｜ 🧪 官方样卷 ｜ 📣 官方考试反馈 ｜ 📖 教材给的可能考题 ｜ ✏️ 我做过的 mock。官方明确考过的（🧪 📣）先复习。
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 以身作则 | 自己戴不戴 PPE、守不守规矩；看到隐患管不管 | 3.2 Management Commitment and Leadership Involvement，p279；2.6 Roles and Responsibilities of People Within the Organisation，p243 |
+| 亲自参与 | 安全巡视、主持委员会、主导调查、设安全 KPI | 3.2 Management Commitment and Leadership Involvement，p282；1.7 How Top Management Can Demonstrate Commitment，p89 |
+| 资源 | 预算、人手、培训时间；是不是总说没钱 | 3.2 Management Commitment and Leadership Involvement，p279；1.7 How Top Management Can Demonstrate Commitment，p89 |
+| 产量和安全 | 是不是为赶产量牺牲安全；开会先谈什么 | 3.2 Management Commitment and Leadership Involvement，p279 |
+| 处分 | 是不是一出事就罚人；对谁都一样吗 | 3.2 Management Commitment and Leadership Involvement，p283–284 |
+| 怎样争取管理层 | 用法律、道德、财务理由；双赢方案 | 3.2 Management Commitment and Leadership Involvement，p277–278 |
 
-### 第一步：从题目里的词找到第几条
+**相关易错点：** 3.2
 
-| 题目里出现 | 看第几条 |
-|---|---|
-| morals / care / attitude / moral reasons | 1 |
-| costs / insured / uninsured / financial | 2 |
-| justify / persuade / convince / arguments | 3（再配 2 或 14） |
-| inspector / enforcement / powers / notice | 4 |
-| breach / C155 / R164 / duties of the employer / workers | 5 |
-| reasonably practicable / national standards / sources of information | 6 |
-| roles and responsibilities / directors / managers / supervisors | 7 |
-| commitment / top management / leadership | 8 |
-| shared workplace / other employers / landlord / tenants | 9 |
-| contractor / select / competent / client | 10 |
-| PDCA / Plan-Do-Check-Act / management system improved | 11 |
-| ILO-OSH / policy, organising, planning, evaluation | 12 |
-| near miss / investigate / investigation | 13 |
-| ISO 45001 / certified / certification / informal system | 14 |
-| policy / objectives / targets / sign the policy | 15 |
-| how effectively the policy has been implemented | 16 |
+## 培训和能力 Training and competence
 
-### 第二步：看问法的动词，决定怎么写
+**教材例题：** *Based on the scenario only, suggest what types of training should be provided … to prevent this incident from reoccurring. (10)*（p293）；*What contents should you include in induction training? (10)*（p295）；*What types of training should be provided for each of the different types of worker?*（p297）
 
-| 问法 | 要写什么 |
-|---|---|
-| **comment on the effectiveness / how effectively** | 评价：做到没有、做得好不好，正反两面都写，每点落到场景里的一件事 |
-| **comment on the positive aspects** | 只写做得好的，每点说明为什么好 |
-| **explain how … could improve** | 建议：每点写一个具体做法，再写为什么能改善 |
-| **identify / comment on breaches** | 找违反：义务的主体 → 场景里的事实 → 危及谁 |
-| **justify / persuade / what arguments** | 说服：先写预防和合理性，再列成本或好处，最后回到建议 |
-| **explain why** | 给理由：每点写原因和后果 |
-| **outline / describe** | 写要点：outline 每点一两句，describe 写得更详细 |
-| **based on the scenario only** | 只写场景事实 + 一句说明它的作用，不写理论 |
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 什么时候需要培训 | 新人、新设备、升职、标准下滑、很久没复训 | 3.3 Competent Workers，p291–292 |
+| 入职培训缺什么 | 入职培训被缩短；新人、派遣工不知道规定 | 3.3 Competent Workers，p294 |
+| 不同人群缺什么培训 | 主管发现不了隐患；经理不懂变更管理；工人不会报险兆 | 3.3 Competent Workers，p296–309 |
+| 有没有确认真的会 | 只看证书；资历长就以为没问题 | 3.3 Competent Workers，p288–290 |
+| 身体条件 | 体力、视力不适合这项工作 | 3.3 Competent Workers，p287 |
+| 雇主的培训义务 | 雇主没提供培训 | 1.4 The ILO and Their Conventions/Recommendations，p64 |
 
-### 第三步：按题型列提纲
+**相关易错点：** 3.3
 
-## 1. 评价组织的道德／是否关心员工（1.1） 📋 📖
-- 问法：*Comment on the organisation's health and safety morals / attitude*
-- 得分点：从**行动**推断态度，正反两面都写。好：风险评估落实、投入时间和钱、培训、领导露面、事后跟进伤者、鼓励报告。差：为赶工吼人、出事怪员工、坏设备照用、新人无人监督、忽视险兆（p16–22）
-- 写法：*The organisation appears to care about …, as shown by … / Management do not appear to value …, as …*
-- ⚠️ 只是守法 ≠ 关心（p18–19）；道德题不要写成本和罚款
-- 查：QA 1.1；HSE ⭐⭐⭐ Inference
+## 沟通 Communication
 
-## 2. 事故成本（1.2） 📋 ✏️
-- 问法：*What are the possible costs / uninsured costs …? (10/20)*
-- 得分点：先分 **insured / uninsured**，再写具体项。未投保：罚款（不能投保）、辩护律师费、停工、病假工资、调查时间、管理层时间、免赔额以下的维修、临时工和培训、加班、丢订单、声誉、士气、保费上涨。投保：员工赔偿（ELI）、公众索赔（PLI）、财产损坏（p28–35）
-- 写法：每个成本连到场景里的一件事
-- ⚠️ 罚款不是投保成本；几分写几点以上
-- 查：QA 1.2；HSE ⭐⭐⭐ ELI / PLI、⭐⭐ Downtime
+**官方考官反馈 Task 3（11 分）：** *Based on the scenario only, give examples of how verbal communication between all workers at the café could be improved.*
+**教材例题：** *How could health and safety communication be improved at this organisation? (10)*（p319）
 
-## 3. 说服管理层投入（财务和法律理由）（1.2–1.3） 📋 ✏️
-- 问法：*Justify / persuade management to implement …*
-- 得分点：**先写预防和合理性**（建议能避免成本、合理可行、不作为代价更大、对投诉不作为会加重罚款），**再列成本**，每项回到 *This can be avoided if the proposals are implemented.*
-- 查：mock_exams.md 答题表达库第 8 类；Mock 1 Task 2
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 谁和谁之间没说清 | 老板→经理、经理→员工、经理→承包商；交接班 | 3.4 Good Communication Within the Organisation，p335–338 |
+| 是不是双向、有没有确认听懂 | 员工提意见被骂；交代完没确认；报告了没回音 | 3.4 Good Communication Within the Organisation，p318、p336、p338；2.6 Roles and Responsibilities of People Within the Organisation，p215–217 |
+| 方式适不适合这些人 | 听力或视力障碍、语言、识字；环境吵 | 3.4 Good Communication Within the Organisation，p317–324 |
+| 渠道用得好不好 | 公告栏、内网、邮件、班前会 | 3.4 Good Communication Within the Organisation，p326–334、p337–338 |
+| 管理层的态度 | 经理难接近、骂人；有没有开门政策 | 3.4 Good Communication Within the Organisation，p335–336；3.2 Management Commitment and Leadership Involvement，p279 |
 
-## 4. 执法机构：powers vs actions（1.3） 📋
-- 问法：*Comment on the application of powers by the inspector / What actions could the inspector take?*
-- 得分点：powers = 进入、检查、取样拍照、保持现场不动、询问、查阅复印文件、要求清除危险物品；actions = 整改通知（违法不紧急）、禁止令（严重且迫在眉睫的危险）、起诉
-- ⚠️ 两类写反不得分；based on the scenario only 时只写场景里实际出现的
-- 查：QA 1.3；HSE ⭐⭐⭐ Imminent、⭐⭐⭐ Served a notice
+**相关易错点：** 3.4
 
-## 5. 找雇主和工人违反了哪些义务（C155 / R164）（1.4） 📋 ✏️
-- 问法：*Identify / comment on breaches of the employer's and workers' duties*
-- 得分点：雇主（C155 第 16–21 条、R164 第 10 段）：设备和场所安全、PPE 免费且合适、指示和培训、**充分监督**、工时和休息、消除疲劳、应急和急救；工人（R164 第 16 段）：照顾**自己** / 照顾**他人**（拆成两点）、遵守程序、正确使用安全装置和 PPE、报告危险、报告事故
-- 写法：义务主体写雇主 → 场景里谁、哪件事没做到 → 危及谁
-- 查：QA 1.4；Mock 1 Task 1（17/20）
+## 协商 Consultation
 
-## 6. 义务等级、国家标准信息来源（1.5） 📋
-- 得分点：absolute / practicable / reasonably practicable（权衡风险和成本）/ reasonable care；信息来源：法律法规、工作守则、指引、执法机构、法院判例、专业团体和保险公司（p80–83）
-- 查：QA 1.5；HSE ⭐⭐⭐ So far as is reasonably practicable
+**官方样卷 Task 4（5 分）：** *What formal meetings could you plan, that are likely to help improve consultation in this workplace?*
+**教材例题：** *Suggest a possible agenda for future health and safety committee meetings. (10)*（p356）
 
-## 7. 评价职责分配是否有效（1.6、2.6）⭐⭐⭐ 📋 📣
-- 问法：*Comment on the effectiveness of roles and responsibilities …*（官方考试反馈 Task 2，咖啡馆，10 分）
-- 得分点：**按角色逐个评价**，每个角色写做到的和没做到的：董事（资源、方针、以身作则、问责）、经理（风险评估更新、监督、培训、反馈）、主管（现场检查、纠正）、工人（合理注意、报告）、承包商、安全顾问（只提建议）（p220–237）
-- ⚠️ 考官扣分最多的：只列「应该负责什么」、只写理想做法、没写 effectiveness、违反 Note 去写体系或法律
-- 查：QA 2.6 速查表；HSE ⭐⭐⭐ Responsibility / Accountability、⭐⭐⭐ Lines of communication / Feedback loop
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 先问再决定 | 改排班、买新设备之前问没问员工 | 3.5 Cooperation and Consultation With the Workforce and Contractors，p339 |
+| 正式会议 | 有没有安全委员会、班组例会谈不谈安全 | 3.5 Cooperation and Consultation With the Workforce and Contractors，p340–341 |
+| 委员会是否有效 | 人数是否均衡、有没有权限、行动有没有落实 | 3.5 Cooperation and Consultation With the Workforce and Contractors，p355–360 |
+| 安全代表 | 有没有代表、有没有受到保护和培训 | 3.5 Cooperation and Consultation With the Workforce and Contractors，p342–343；1.4 The ILO and Their Conventions/Recommendations，p68–69 |
+| 员工参与 | 有没有让员工参与风险评估、试用新 PPE | 3.5 Cooperation and Consultation With the Workforce and Contractors，p344–347 |
 
-## 8. 高层怎样展现承诺（1.7） 📋
-- 得分点：教材 5 个方法（p89）：给资源、明确职责、指定 champion 并以身作则、任命有能力的安全团队、参与绩效审查；可用 4P 展开（Policy / Provide / Practise / Performance）
-- 查：QA 1.7；HSE ⭐⭐ Practise what they preach、⭐⭐ Visible advocates
+**相关易错点：** 3.5
 
-## 9. 共用场所怎样合作（1.8） 📋
-- 得分点：三个 C（communicate / coordinate / collaborate）→ 联络小组、书面协议、统一应急预案和消防安全员、联合检查、联合入职培训、共享资源、指定联系人；合作不免除各自对员工的责任（p103–107）
-- 查：QA 1.8；HSE ⭐⭐⭐ Liaison group、⭐⭐ Joint inspections
+## 管理体系和 PDCA Management systems and PDCA
 
-## 10. 承包商：选择和管理是否有效（1.9–1.10） 📋 📖
-- 问法：*Comment on the effectiveness of the process for selecting competent contractors / Comment on the positive aspects of the management of the contractor*
-- 得分点：按阶段写：**预选**（方针、风险评估、事故统计、资质、保险、业绩、分包商管理）→ **计划**（RAMS、现场危害信息、交叉作业点）→ **入场**（入职培训、签到）→ **施工中**（监督、叫停、范围变化要重评）→ **完工评价**（记入合格名单）（p125–142）
-- 查：QA 1.10；HSE ⭐⭐⭐ RAMS、⭐⭐ Vetting、⭐⭐ Scope creep、⭐⭐ Site rules
+**问法：** *Using PDCA, comment on how the management system has improved / deteriorated*（Mock 2 NorthBridge；教材 p183 Northwood）；*Which part of PDCA does each action belong to?*（视频练习）
 
-## 11. 按 PDCA 评价一个管理体系／归类（2.1、2.3） 📋 ✏️
-- 问法：*Using PDCA, comment on … / Which part of PDCA is …?*
-- 得分点：Plan（风险评估、法规清单、目标）、Do（培训、沟通、采购和承包商、运行控制）、Check（检查、险兆分析、内审、管理评审）、Act（纠正措施、持续改进）；每部分都要有点
-- ⚠️ 管理评审和事故调查：ISO 45001 放 Check，HSG65 放 Act，写明依据
-- 查：QA 2.3（Northwood 案例）；Mock 2 NorthBridge；mock_exams.md「PDCA 归类」
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| Plan | 风险评估、法规清单、可衡量的目标、方针、职责、培训矩阵和维护计划 | 2.3 ISO45001 - An International H&S Management System Standard，p174–175；2.2 ILO-OSH 2001，p151–152、p158–161 |
+| Do | 培训、沟通和班前会、资源和设备、承包商、安全作业制度、应急演练 | 2.3 ISO45001 - An International H&S Management System Standard，p176–179；2.2 ILO-OSH 2001，p156–157 |
+| Check | 检查、险兆和事故数据、内审、管理评审 | 2.3 ISO45001 - An International H&S Management System Standard，p180–181；2.2 ILO-OSH 2001，p162–165 |
+| Act | 纠正措施、分享教训、改进进入明年的目标 | 2.3 ISO45001 - An International H&S Management System Standard，p182；2.2 ILO-OSH 2001，p166–168 |
+| 领导 | 高层参不参与、给不给资源 | 2.3 ISO45001 - An International H&S Management System Standard，p173–174 |
 
-## 12. ILO-OSH 某个要素要做什么（2.2） 📋
-- 得分点：5 要素 Policy / Organising / Planning & implementation / Evaluation / Action for improvement，中心是 Audit；每个要素的具体要求见 QA 2.2
-- 查：QA 2.2；HSE ⭐⭐ Initial Review、⭐⭐⭐ Audit / Management review
+**相关易错点：** 2.2、2.3
 
-## 13. 为什么要调查险兆（官方样卷 Task 2） 🧪
-- 得分点：险兆和事故原因相同，只是运气好；能在出事前找到并消除根本原因；体现管理层重视、鼓励报告；守法和体系要求（p163）。Element 4 还会细讲
-- 查：HSE ⭐⭐⭐ Incident / Accident / Near miss（1.4）、⭐⭐⭐ Investigation（1.6）
+## 认证体系和非正式体系 Certified vs informal systems
 
-## 14. 认证体系 vs 非正式体系；说服采用 ISO 45001（2.4） 📋 📖
-- 得分点：四格表（认证的好处 p188–190、局限 p191；非正式的好处和局限 p193–194）；说服题先承认困难，再写好处并连场景
-- 查：QA 2.4；HSE ⭐⭐⭐ Tick-box mentality、⭐⭐ False sense of security、⭐⭐ Dependence on individuals
+**教材例题：** *You have convened a meeting to persuade senior management to implement a certified ISO 45001 OH&S Management System. What arguments could you use? (10)*（p190）
 
-## 15. 方针：有效方针、目标、为什么签字（2.5） 📋
-- 得分点：四个组成部分（p195）、有效方针的六个特征（p198）、SMART 目标（p201）、最高层签字的理由（p207–208）、方针怎样才有效（p209–210）
-- 查：QA 2.5；HSE ⭐⭐ Endorsement、⭐⭐ Deliverable、⭐⭐ Zero Harm
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 商业 | 客户要求认证、投标、声誉 | 2.4 Benefits/Limitations of Certified/Informal H&S Management Systems，p188–190 |
+| 风险控制和守法 | 事故多、被罚款、记录不全 | 2.4 Benefits/Limitations of Certified/Informal H&S Management Systems，p188–190 |
+| 监测和改进 | 没有审核、没有数据分析 | 2.4 Benefits/Limitations of Certified/Informal H&S Management Systems，p188–190 |
+| 认证的局限 | 成本、文件多、为过审补文件、风险评估草草了事 | 2.4 Benefits/Limitations of Certified/Informal H&S Management Systems，p191 |
+| 非正式体系 | 小公司、灵活；依赖某一个人；客户不认可 | 2.4 Benefits/Limitations of Certified/Informal H&S Management Systems，p193–194 |
+| 怎样说服管理层 | 老板嫌费钱 | 3.2 Management Commitment and Leadership Involvement，p277–278；1.2 The Financial Costs of Incidents，p28–35 |
 
-## 16. 评价方针落实得怎么样（官方样卷 Task 3） 🧪
-- 周五先限时做样卷 Task 3，做完再补这一条，先不剧透。
-- 查：QA 2.5；HSE ⭐⭐ Benchmark（用法 1）
+**相关易错点：** 2.4
 
-> 待补：协商（样卷 Task 4）、安全文化（样卷 Task 5）学完 Element 3 再加。
+## 安全方针 Health and safety policy
+
+**官方样卷 Task 3（10 分）：** *Based on the scenario only, comment on how effectively this policy has been implemented.*
+**教材例题：** 怎样让方针更有效 (5)（p197）；为什么设目标 (10)（p204）；为什么总经理签字 (3)（p207）；场景里有哪些实际安排（p250）
+
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 承诺有没有做到 | 方针里每句承诺，到场景里找证据 | 2.5 The General Statement of Policy，p198、p209–210 |
+| 传达 | 有没有张贴、内网有没有、员工知不知道写了什么 | 2.5 The General Statement of Policy，p209 |
+| 签字和权威 | 谁签的；高层认不认 | 2.5 The General Statement of Policy，p199、p207–208 |
+| 目标 | 有没有 SMART 目标、有没有负责人 | 2.5 The General Statement of Policy，p200–204 |
+| 职责 | 经理以为安全是顾问的事 | 2.6 Roles and Responsibilities of People Within the Organisation，p213–214、p220–229 |
+| 实际安排 | 检查、培训、委员会、风险评估 | 2.7 Practical Arrangements for Making it Work，p249–250 |
+| 保持最新 | 多年没审查；搬迁、新领导、新业务 | 2.8 Keeping it Current，p253–255 |
+
+**相关易错点：** 2.5、2.7、2.8
+
+## 道德理由 Moral reasons
+
+**官方样卷 Task 1（10 分）：** *Prepare notes of the moral arguments you will use at the meeting.*
+**评价问法：** *What can we say about this organisation's health and safety morals?*（Element 1 QUIZ）
+
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 注意义务 | 谁可能受伤：员工、承包商、访客、公众 | 1.1 Moral Expectations，p14 |
+| 人身后果 | 差点被撞、被烫伤：疼痛、收入、家庭、心理 | 1.1 Moral Expectations，p15–16 |
+| 弱势人群 | 听力受损、新人、年轻人 | 1.1 Moral Expectations，p14；3.6 Human Factors，p374 |
+| 社会期望 | 为了钱、为了方便牺牲安全 | 1.1 Moral Expectations，p14 |
+| 守法还是关心 | 只做法律底线，还是跟进伤者、超标准投入 | 1.1 Moral Expectations，p18–22 |
+| 规模 | ILO：每年超过 278 万人死于工作相关原因 | 1.1 Moral Expectations，p15–16 |
+
+**相关易错点：** 1.1
+
+## 财务理由和事故成本 Financial reasons and costs
+
+**Element 1 Mock Task 2（10 分）：** *What financial arguments could you use to justify your proposals?*
+**教材例题：** 事故的成本 (20)；未投保成本 (10)；投保成本 (2)
+
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 预防和合理性 | 措施便宜、合理可行；不作为代价更大；投诉没人管 | 1.5 Where You Can Find Information on National Standards，p81；mock_exams.md 答题表达库第 8 类 |
+| 未投保成本 | 罚款、刑事律师费、病假、加班和临时工、停工、丢客户、声誉 | 1.2 The Financial Costs of Incidents，p29–34 |
+| 投保成本 | 工伤赔偿、第三方索赔、财产损坏；保费会涨 | 1.2 The Financial Costs of Incidents，p29–32 |
+| 说服管理层 | 高层只看成本 | 3.2 Management Commitment and Leadership Involvement，p277–278 |
+
+**相关易错点：** 1.2
+
+## 执法 Enforcement
+
+**教材例题：** *Based on the scenario only, comment on the application of powers by the enforcement agency inspector. (10)*（p39）；*What actions could the enforcement inspector take? (4)*（p42）
+
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| powers | 检查员进入、拍照取样、面谈、查文件、要求保持现场 | 1.3 What Enforcement Agencies Do and What Happens If You Don't Comply，p40–41 |
+| actions | 建议、整改通知、禁止令、起诉 | 1.3 What Enforcement Agencies Do and What Happens If You Don't Comply，p42–43 |
+
+**相关易错点：** 1.3
+
+## 违反义务 Breaches of duties
+
+**Element 1 Mock Task 1（10 分）：** *What are the possible breaches of ILO Recommendation 164 by both the employer and the workers?*
+**官方考官反馈 Task 5（15 分，IG1）：** *Which of these employer obligations (R164 Recommendation 10, C155 Article 16) are likely to have been contravened at the café?*
+
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 场所、设备、工作方法 | 绊倒隐患、坏设备、拆了护罩 | 1.4 The ILO and Their Conventions/Recommendations，p50–54、p64 |
+| 指示、培训、监督 | 经理不知道自己的职责；主管不管；新人没培训 | 1.4 The ILO and Their Conventions/Recommendations，p64 |
+| PPE 免费且合适 | 员工自己掏钱；口罩不合适 | 1.4 The ILO and Their Conventions/Recommendations，p52、p61、p65 |
+| 工时和疲劳 | 长班、休息少、工作量突增 | 1.4 The ILO and Their Conventions/Recommendations，p65 |
+| 信息、协商、安全代表 | 员工不知道情况；代表被开除 | 1.4 The ILO and Their Conventions/Recommendations，p57–59、p68 |
+| 合作 | 承包商、其他雇主的投诉没人管 | 1.4 The ILO and Their Conventions/Recommendations，p55、p66–67 |
+| 工人的义务 | 乱放东西、不按指示、不报告 | 1.4 The ILO and Their Conventions/Recommendations，p75–79 |
+
+**相关易错点：** 1.4
+
+## 承包商 Contractors
+
+**官方考官反馈 Task 1（10 分）：** *What was ineffective about how the SM managed the contractor while on site at the café?*
+**教材例题：** 评价选择承包商的过程 (10)（p129）；怎样改进对承包商的管理 (10)（p131）；管理中做得好的方面 (10)（p140）
+
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 选择 | 只看价格；没查保险、资质、事故记录、RAMS | 1.10 Pre-selection and Management of Contractors，p128–131 |
+| 计划 | 有没有商定 RAMS；有没有告诉承包商现场危害；交叉作业 | 1.10 Pre-selection and Management of Contractors，p132–133 |
+| 入场 | 入职培训、签到、联系人、隔离作业区 | 1.10 Pre-selection and Management of Contractors，p133–134 |
+| 施工中 | 有没有人监督；监督的人有没有能力；不安全有没有叫停 | 1.10 Pre-selection and Management of Contractors，p134–140 |
+| 完工后 | 有没有评价、记入合格名单 | 1.10 Pre-selection and Management of Contractors，p141–142 |
+| 双方的责任 | 发包方签了合同就不管；借设备给承包商 | 1.9 How Clients and Contractors Should Work Together，p111–121 |
+
+**相关易错点：** 1.9、1.10
+
+## 共用场所 Shared workplaces
+
+**问法：** *How should organisations sharing a workplace cooperate?*
+
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 告知和共享信息 | 一家的作业会影响另一家（动火和易燃物） | 1.8 Organisations Who Share Workplaces，p104–106 |
+| 协调 | 公共区域没人管；各家一套疏散计划；出口被其他租户堵 | 1.8 Organisations Who Share Workplaces，p104–105 |
+| 合作 | 联络小组、联合检查、联合培训、联系人 | 1.8 Organisations Who Share Workplaces，p105–107 |
+
+**相关易错点：** 1.8
+
+## 险兆调查 Near miss investigation
+
+**官方样卷 Task 2（10 分）：** *What arguments can you give to convince the committee to investigate this car park near miss?*
+**官方考官反馈 Task 4（9 分）：** *How could an investigation of these near misses have helped prevent the accident?*
+
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 险兆和事故原因相同，只是运气好 | 差点被撞；事故簿里多次绊倒 | 2.2 ILO-OSH 2001，p163 |
+| 出事前找到根本原因、采取控制措施 | 停车场没做风险评估；台阶只挂了牌子 | 2.2 ILO-OSH 2001，p163 |
+| 不追责，鼓励报告 | 工人怕被怪罪不报 | 2.2 ILO-OSH 2001，p163；3.1 Health and Safety Culture，p267 |
+| 发现趋势 | 同类险兆反复发生 | Element 4（学完再补） |
+
+考官说：很多人把这题写成了「怎样调查事故」，或者写成风险评估。要写的是调查险兆**能怎样防止事故**：吸取教训、发现可能的后果、找到合适的控制措施。
 
 # ELEMENT 1:WHY
 
 ## 1.1 Moral Expectations（教材 p11–27）
 
+**大纲：** *Discuss the moral, financial and legal reasons for managing health and safety*（这一课是道德理由，道德题里不写成本和罚款）
+
 ### 考试重点
 
-**大纲：** 讨论管理安全的**道德**理由（Discuss the moral, financial and legal reasons）。道德、经济、法律三个理由分开写，道德题里不写成本和罚款。
+#### ⭐⭐⭐ 道德理由（p13–16）
+1. *moral duty of care*：雇主对员工，以及所有可能受影响的人（承包商、访客、公众）负有注意义务（p14）
+2. 社会越来越不接受 *sacrifice health and safety standards in the pursuit of profit*（p14）
+3. 法律只是底线，社会期望雇主做得更多（p14）
+4. 事故的人身后果（p15）：
+   - 短期：疼痛、死亡、收入减少、看病和交通等额外开支、永久残疾
+   - 长期：心理伤害、失去身份认同、生活质量下降、影响家庭
+5. 规模：ILO 估计每年 *more than 2.78 million people die each year from work-related causes*，*most … occupational diseases*；损失约占全球 GDP 的 3.94%（p15–16）
+6. 影响更广：同事内疚、士气低落；社会承担医疗和福利成本（p16）
 
-**常考问法：**
-- *Comment on the organisation's health and safety morals / attitude towards health and safety.*（p21–25）
-- *Outline the moral reasons for managing health and safety.*
+#### ⭐⭐⭐ 评价组织的道德：看行动，不看口号（p18–22）
+- *Actions speak louder than words*：问的是「怎样照顾员工才对」，不是「怎样不被起诉」（p18）
+- 守法 vs 超出法律（p19）：
 
-#### ⭐⭐⭐ 评价题：从行动判断「在不在乎人」（看行动，不看口号）
-
-| 关心员工的表现（p16–20） | 不关心的表现（p21–22） |
+| 法律底线 | 道德做法（超出法律） |
 |---|---|
-| 风险评估做了并落实 | 为赶进度对员工吼叫 |
-| 投入时间和钱，做培训和入职培训 | 员工求助就威胁他的饭碗 |
-| 领导经常到现场，和员工交流 | 一句「用常识、小心点」打发安全问题 |
-| 事后跟进伤者的身体和心理状况，发全薪、分阶段复工 | 出了事不查原因，直接怪员工 |
-| 鼓励报告，重视险兆 | 继续用坏掉的设备 |
-| 员工觉得不安全可以停工，不受处罚 | 新人第一天无人监督 |
-| 事故趋势上升时主动加预算 | 方针锁在柜子里，只给检查员看 |
+| 在事故簿上登记 | 跟进伤者的身体和心理状况 |
+| 发法定病假工资 | 恢复期发全薪、提供理疗 |
+| 现场有急救员 | 急救员安抚伤者、保护伤者的尊严 |
+| 调查找根本原因 | 问目击者受到什么影响，提供支持 |
 
-#### ⭐⭐ 答题框架：道德理由的 5 个要点
-1. 雇主对员工和**所有受影响的人**（承包商、访客、公众）负有注意义务
-2. **人的生命比产量和利润重要**，社会不接受用安全换利润
-3. 要特别照顾弱势人群：孕妇、年轻工人、残障人士、独自作业的人
-4. 事故给员工和家属带来痛苦：
-   - 短期：疼痛、死亡、收入减少、额外开支
-   - 长期：残疾、心理伤害、失去身份认同、影响家庭（p14–16）
-5. 规模：ILO 估计每年**超过 278 万人**死于工作相关原因，**大多数死于职业病**，约占全球 GDP 的 3.94%（p15–16）
+- 负面表现（p21–22）：为赶进度吼员工；员工求助就威胁饭碗；一句「用常识、小心点」打发；出事直接怪员工；继续用坏设备；新人无人监督；方针只给检查员看
 
-#### ⚠️ 易错
-- **守法 ≠ 关心**（p18–19）：做风险评估、记录事故、配急救员只是法律底线。超出法律要求的做法（跟进伤者、心理支持）才说明真正关心
-- 评价题正反两面都写，每个判断都要有场景证据
+#### ⭐⭐ 案例：Amity 岛（p23–24）
+市长为了旅游收入不关海滩、不听专家意见、让没资质的人去处理危害 → 负面；警长 Brody 先关海滩、争取资源、亲自承担责任 → 正面。
 
-#### 答题句
-- *The organisation appears to care about worker safety, as shown by its investment in training and supervision.*
-- *Management do not appear to value worker safety, as the broken guard was left in use to meet production targets.*
-- *Following up with the injured worker shows care that goes beyond legal compliance.*
+### 易错点
+
+1. **守法 ≠ 关心。** 风险评估、事故登记、有急救员只是法律底线，超出法律的做法才说明真正关心。（p18–19）
+2. **道德题不写成本和罚款**，那是财务和法律理由。（大纲把三个理由分开）
+3. **评价题正反两面都写，每个判断都要有场景证据。** 定期检查、有安全议程、超标准投入，都是正面证据。（Element 1 QUIZ 第 2 题）
+4. **「每周才检查一次」不是不关心的证据**，这类说法是干扰项。（Element 1 QUIZ 第 2 题）
+
+### 练习题
+
+#### Q1 ⭐⭐⭐ *Prepare notes of the moral arguments you will use at the meeting. (10)* Note: *You should support your answer, where applicable, using relevant information from the scenario.*（官方样卷 Task 1）
+
+**场景：** 官方样卷，建筑公司办公楼（场景细节见 3.1 Q1）。20 名办公室员工（其中一人听力受损）、合同经理、20 名流动施工人员。停车场车位不够，有人把车横停堵住别人；最近一名分心的工人鲁莽倒车，差点撞到对面走向自己车的同事，两人随后发生争吵。以前也有过险兆和轻微碰撞，工人怕被怪罪不报，报了也没人管。运营经理说「这些年一直这样，没人受过重伤」。天黑后停车场光线差，泛光灯坏了。你要主持安全委员会，开场先讲道德理由。
+
+**问什么：** 准备开会用的**道德理由**。结合场景，不写钱和罚款。
+
+**涉及哪些方面：**
+- 道德理由：1.1 Moral Expectations，p13–16
+- 法律底线和道德做法：1.1，p18–19
+
+**怎么写：** 一个道德理由 → 落到场景里的人和事 → 为什么不能接受。
+
+**示范：**
+1. *The company owes a moral duty of care to everyone using the car park, including workers walking to their vehicles.*
+2. *A worker was nearly struck by a reversing vehicle; if hit, they could suffer serious injury or death.*
+3. *An injury could cause pain, loss of income and hardship for the worker's family.*
+4. *Longer-term effects could include disability, psychological harm and being unable to work again.*
+5. *Witnesses and colleagues could suffer distress or guilt after a serious accident.*
+6. *The worker with impaired hearing may not hear a vehicle reversing, so they are more vulnerable and need extra care.*
+7. *The operations manager's view that "no one has been seriously hurt" is not acceptable; luck is not a reason to tolerate risk.*
+8. *Workers have raised concerns but no one listened, which shows they are not being treated with care.*
+9. *Society no longer accepts organisations that put convenience or profit before people's safety.*
+10. *The ILO estimates over 2.78 million people die each year from work-related causes, so employers have a moral duty to prevent harm.*
+11. *Doing only the legal minimum is not enough; the company should do what is right to protect people.*
+
+#### Q2 ⭐⭐ *What can we say about this organisation's health and safety morals?*（Element 1 QUIZ 第 2 题，原题是选择题，已做对）
+
+**场景：** EcoBuild 建筑公司约 100 人。方针张贴在各工地公告栏，每年审查；安全经理 Sarah 和项目经理、主管一起把安全融入日常。所有员工开工前做入职培训，讲工地危害、应急程序和 PPE，并定期复训。鼓励报告隐患，主管每周检查，Sarah 审阅检查报告，没解决的问题拿到月度管理会，安全是会议的固定议题。接到大项目后，Sarah 和团队一起做风险评估，公司投资了防坠系统和起重设备，**超出同类项目的最低要求**。有工人在湿地面滑倒，Sarah 马上调查，改善了排水，并把事故摘要和新措施告诉全体员工和承包商。
+
+**问什么：** 这家公司的安全**道德**怎么样。
+
+**涉及哪些方面：** 评价组织的道德：1.1 Moral Expectations，p18–22
+
+**怎么写：** 场景里的行动 → 说明在不在乎人 → 是法律底线还是超出法律。
+
+**示范：**
+1. *EcoBuild invested in fall-arrest systems and lifting equipment beyond the minimum requirements, which shows it values workers' safety beyond compliance.*
+2. *All employees receive site-specific inductions and refresher training, which shows care for workers.*
+3. *Health and safety is a standing item at monthly management meetings, so management deals with issues proactively.*
+4. *The policy is displayed and reviewed every year, and the risk assessment involved the team.*
+5. *After the slip, Sarah investigated immediately, improved drainage and shared the lessons with employees and contractors.*
 
 ## 1.2 The Financial Costs of Incidents（教材 p28–35）
 
+**大纲：** *Discuss the moral, financial and legal reasons for managing health and safety*（这一课是财务理由）
+
 ### 考试重点
 
-**大纲：** 讨论管理安全的**财务**理由。
+#### ⭐⭐⭐ 投保成本和未投保成本（p29–33）
+*HSE research has calculated that the uninsured costs of incidents are between 8 to 36 times greater than the insured costs*（p29）
 
-**常考问法：**
-- *What are the possible costs / uninsured costs of a workplace accident? (10 / 20)*
-- *What costs might be insured? (2)*
-- *Justify / persuade management to spend money on …*（见题型速查第 3 条）
-
-#### ⭐⭐⭐ 答题框架：先分投保和未投保，再写具体项
-
-| 投保成本（insured） | 未投保成本（uninsured，通常远大于投保成本，「冰山」） |
+| 投保成本 *insured* | 未投保成本 *uninsured* |
 |---|---|
-| 员工工伤和职业病赔偿（ELI 雇主责任险，可能有免赔额） | **罚款**（不能投保） |
-| 公众和第三方的索赔（PLI 公众责任险） | **刑事辩护律师费**（通常没有保险，p32） |
+| 员工工伤和职业病赔偿（*Employers' Liability Insurance*，可能有免赔额） | **罚款**：*fines cannot be insured*（p32） |
+| 公众和第三方的索赔（*Public Liability Insurance*） | **刑事辩护律师费**：*Criminal legal defence costs are also often not insured*（p32） |
 | 建筑、厂房、设备损坏（财产险） | 停工、生产损失 |
-| 民事诉讼的辩护费 | 病假工资；临时工的工资和培训；加班 |
-| | 调查时间、**管理层的时间** |
-| | 免赔额以下的维修和损失 |
-| | 丢订单、丢客户、声誉受损 |
-| | 士气低落、效率下降 |
-| | **保费上涨** |
+| 民事索赔的辩护费 | 病假工资；临时工的工资和培训；加班 |
+| | 急救的时间和耗材；调查时间、管理层的时间 |
+| | 免赔额；免赔额以下的维修 |
+| | 丢订单、丢客户、声誉受损；士气低落、效率下降；招人 |
+| | **保费上涨**（p32） |
 
-直接成本和间接成本（p34）：
-- **直接**：马上看得见的账单，如医疗、病假工资、维修、清理、免赔额、罚款、律师费
-- **间接**：之后才感受到的，如停工、效率下降、管理层时间、招人和培训、声誉、丢客户、士气
+#### ⭐⭐ 直接成本和间接成本（p34）
+- *direct*：马上看得见的账单，如医疗、病假工资、维修、清理、免赔额、罚款、律师费
+- *indirect*：之后才感受到的，如停工、效率下降、管理层时间、招人和培训、声誉、丢客户、士气
 
-#### ⚠️ 易错
-- 罚款不是投保成本
-- 刑事辩护律师费一般没有保险（教材 p32 更正）
-- 2 分题写 3 点就够；10 分题写 12 点，一个成本一段，每个连到场景里的一件事
+#### ⭐⭐ 案例：叉车致死事故（p32）
+一名员工被叉车压死：工厂停工一天；执法机构和警方调查；十几名目击者因创伤请病假一周，公司出钱做心理辅导；士气低落数月、效率下降；错过几个交货期，丢了一个大客户；请临时工，还要额外培训和监督；罚款约 £300k，保险公司向家属赔了一大笔，律师费 £55k；总经理被查出无视安全团队的多次警告，名誉受损后离开公司。
 
-#### 答题句
-- *Uninsured costs could include lost production while the incident is investigated, sick pay for the injured worker, and fines, which cannot be insured.*
-- *Compensation paid to the injured employee is usually covered by employers' liability insurance, although the organisation may have to pay the excess.*
+### 易错点
 
-### 我的题目和案例
+1. **罚款不能投保**，不写成投保成本。（p32）
+2. **刑事辩护律师费通常没有保险**，叉车案例里的 £55k 要归入未投保成本。（p32 教材更正）
+3. **说服管理层的财务题，先写预防和合理性，再列成本。** 我在 Mock 1 漏掉了这 5 个论据：建议能避免成本、合理可行、不作为代价更大、对投诉不作为会加重罚款、严重事故随时可能发生。（Mock 1 Task 2，见 mock_exams.md 答题表达库第 8 类）
+4. **保费上涨、法院费用、急救的时间和耗材、设备和电路损坏**也是成本，Mock 1 里漏写了。（Mock 1 Task 2）
+5. **每个成本连到场景里的一件事**，不要只列清单。（Mock 1 老师点评）
 
-#### Q.List possible costs of workplace accidents that are insured. (2)
+### 练习题
 
-- 1.工伤或职业病赔偿金 Compensation for employee injuries or ill-health: Payouts awarded to injured workers or their families (covered by Employers' Liability Insurance).
-- 2.医疗与康复费用 Medical and rehabilitation expenses: Costs for hospital treatment, surgeries, or physical therapy covered under insurance policies.
-- 3.建筑、厂房或设备损坏 Damage to buildings, plant, or equipment: Repair or replacement costs for physical assets damaged during an incident (covered by property/equipment insurance).
-- 4.第三方财产损失或人身伤害 Third-party property damage or personal injury: Claims made by members of the public or outside contractors who are hurt or suffer losses due to the company's operations (covered by Public Liability Insurance).
-- 5.法律辩护费用 Legal defense costs: Fees associated with legal representation during insurance claims or civil lawsuits.
+#### Q1 ⭐⭐⭐ *You are preparing to make recommendations to the Senior Management Team to improve the organisation's health and safety performance. What financial arguments could you use to justify your proposals? (10)*（Element 1 Mock Task 2，我得了 7 分左右）
 
-#### Q:In the event of a failure of the crane, what financial costs to the organisation might be insured? (2)
+**场景：** IT 服务公司总部约 450 人，大多在呼叫中心。绊倒占报告事故的一半以上：包和背包放在桌边，箱子和文件夹堆在地上和通道上。暖气长期坏着，便携电暖器的电线拉过地面和通道；员工冷得穿着外套上班，12 小时班只有一次 20 分钟休息，病假越来越多。员工说向管理层投诉过很多次，但没有记录。安全代表因为投诉温度被开除了。运营总监拒绝为保暖衣服付钱，理由是成本。
 
-- 1.起重机自身及公司财产损坏 Damage to the crane itself and company property: Repair or replacement costs for the damaged crane, lifting gear, or surrounding site structures (covered by plant/equipment or property insurance).
-- 2.第三方财产损失 Third-party property damage: Costs to repair or replace property belonging to others that was damaged when the crane failed (e.g., hitting a neighboring building, vehicles, or public infrastructure), covered by Public Liability Insurance.
-- 3.第三方人身伤害或死亡索赔 Third-party personal injury or fatal claims: Compensation payouts, medical bills, and legal defense costs if members of the public or outside contractors are injured or killed by the crane collapse (covered by Public Liability Insurance).
-- 4.员工工伤或死亡索赔 Employee injury or fatal claims: Compensation and medical expenses if company workers are injured or killed, covered by Employers' Liability Insurance.
+**问什么：** 用**钱**的理由说服高层采纳你的建议。
 
-#### case study:A Forklift Fatality Witnessed By a Dozen People
+**涉及哪些方面：**
+- 投保和未投保成本：1.2 The Financial Costs of Incidents，p29–34
+- 合理可行：1.5 Where You Can Find Information on National Standards，p81
+- 说服管理层：3.2 Management Commitment and Leadership Involvement，p277–278；mock_exams.md 答题表达库第 8 类
 
-> A manufacturing organisation suffered a fatality when an employee was crushed by a forklift.The site was shut down for the rest of the day. The enforcement agency and police investigated.A dozen witnesses were off sick for a week due to the trauma. Counselling was arranged at the company’s expense.Morale was low for months and productivity was reduced. The organisation missed several production deadlines and lost one key account.Temporary labour was brought in to help and these people needed additional training and supervision.The company was eventually fined the equivalent of £300k and the insurance paid a substantial sum to the victim’s family. Legal fees amounted to £55k. The prosecution found the Managing Director had ignored several warnings from the H&S Team and subsequently left the company with his reputation damaged.
+**怎么写：** 先写预防和合理性，再写成本。每项成本连到场景，最后回到「采纳建议就能避免」。
 
-- Insured Costs: Payouts to the victim’s family (covered by Employers' Liability Insurance) and legal defense fees (£55k).
-- ⚠️ 教材更正（p32）：刑事辩护律师费（£55k）**通常没有保险**，应归入 uninsured costs。
-- Uninsured (Hidden) Costs: Fines (£300k - note: while legal fines are technically financial penalties, NEBOSH classifies them and prosecution costs as uninsured), lost production deadlines, loss of a key account, hiring and training temporary labor, sick pay for witnesses suffering from trauma, counselling expenses, and management turnover with reputational damage.
-- Management Failure: The Managing Director ignoring warnings highlights a severe lack of leadership commitment and a breakdown in the safety management system.
+**示范：**
+1. *Clearing the floors and rerouting the cables is low-cost, so the cost of acting is far less than the cost of further accidents.*
+2. *These measures would be considered reasonably practicable; failing to take them could lead to legal action.*
+3. *Uninsured costs are estimated at 8 to 36 times the insured costs, so preventing trips would save the company money.*
+4. *Fines cannot be insured, and could be higher because the company ignored repeated complaints.*
+5. *Criminal legal defence costs are often not insured.*
+6. *Injured workers could make compensation claims; even if insured, premiums would rise.*
+7. *Sick pay must be paid to workers absent after trips, and sickness absence is already high and rising.*
+8. *Overtime or temporary staff would be needed to cover absence, and temps need training and supervision.*
+9. *Managers' time spent investigating accidents is lost from productive work.*
+10. *First aid treatment uses the first aider's time and materials.*
+11. *Disruption to IT support could lead to lost customers and damage the company's reputation.*
+12. *Poor conditions and the dismissal of the representative could increase staff turnover and recruitment costs.*
 
-#### Q:Imagine that your organisation has had a terrible accident. What might have happened?What could it cost the organisation?
+#### Q2 ⭐⭐ *What are the possible costs of workplace accidents? (20)*（教材例题；同类：*What are the possible uninsured costs of a workplace accident? (10)*、*Comment on the possible uninsured costs of poor standards of workplace health and safety. (10)*）
 
-#### Q:What are the possible costs of workplace accidents? (20)(Please note, the answer could also include the insured costs). 
+**场景：** 借用教材 p32 的叉车致死案例（见上面考试重点）。
 
-#### Q:Comment on the possible uninsured costs of poor standards of workplace health and safety. (10) 
+**问什么：** 事故会带来**哪些成本**。问 uninsured 时只写未投保的。
 
-#### Q:What are the possible uninsured costs of a workplace accident? (10)
+**涉及哪些方面：** 1.2 The Financial Costs of Incidents，p29–34
 
-## 1.3 What Enforcement Agencies Do and What Happens If You Don’t Comply（教材 p36–45）
+**怎么写：** 先分投保和未投保，每个成本连到案例里的一件事。
+
+**示范：**
+1. *Insured: compensation paid to the victim's family, covered by employers' liability insurance.*
+2. *Uninsured: the fine of about £300k, which cannot be insured.*
+3. *Uninsured: legal fees of £55k, as criminal defence costs are often not insured.*
+4. *Uninsured: lost production when the site was shut down for the rest of the day.*
+5. *Uninsured: sick pay for a dozen witnesses who were off for a week due to trauma.*
+6. *Uninsured: the cost of counselling for the witnesses.*
+7. *Uninsured: reduced productivity because morale was low for months.*
+8. *Uninsured: missed production deadlines and the loss of a key account.*
+9. *Uninsured: wages, training and supervision of temporary labour.*
+10. *Uninsured: management time spent dealing with the investigation by the enforcement agency and police.*
+11. *Uninsured: damage to reputation, including the managing director's, and the cost of replacing him.*
+12. *Uninsured: likely increase in insurance premiums after a large claim.*
+
+#### Q3 ⭐ *In the event of a failure of the crane, what financial costs to the organisation might be insured? (2)*（教材例题）
+
+**问什么：** 只写**投保**的成本，2 分写 3 点。
+
+**涉及哪些方面：** 1.2 The Financial Costs of Incidents，p29–32
+
+**怎么写：** 起重机和公司财产的损坏（财产险）；第三方的财产损失和人身伤害索赔（公众责任险）；员工的工伤赔偿（雇主责任险）。不写罚款和刑事律师费。
+
+## 1.3 What Enforcement Agencies Do and What Happens If You Don't Comply（教材 p36–45）
+
+**大纲：** *Recognise how health and safety is regulated*
 
 ### 考试重点
 
-**大纲：** 认识安全是怎样被**监管**的（Recognise how health and safety is regulated），也是法律理由的一部分。
+#### ⭐⭐⭐ powers：检查员检查时能做什么（p40–41）
+- *enter premises at any reasonable time*，不需要搜查令；被拒可以带警察回来；可以带专家和设备
+- *examine and investigate*
+- *take photographs, measurements, samples*
+- 要求现场 *left undisturbed*
+- *interview* 相关人员，不能说「无可奉告」
+- 查阅文件（风险评估、程序、会议记录、事故和培训记录），可以复印，原件一般不拿走
+- 要求销毁、拆除或测试危险物品；扣押物品作证据
+- 要求提供协助
 
-**常考问法：**
-- *Based on the scenario only, comment on the application of powers by the enforcement agency inspector. (10)*
-- *What actions could the inspector take against the organisation? (4)*
+#### ⭐⭐⭐ actions：查出问题后的处理（p42–43，从轻到重）
+- 口头或书面建议
+- *improvement notice*：在规定时间内整改
+- *prohibition notice*：*stop work if the inspector thinks there's a big risk of someone getting hurt*
+- *prosecution*：罚款甚至监禁
+- 受伤的人还可能提起民事索赔
 
-#### ⭐⭐⭐ 答题框架：先分清 powers 和 actions（写反不得分）
+#### ⭐⭐ 执法机构的职能（p38）
+向政府提供立法建议；编写合规指南；主动检查工作场所；调查严重事故；采取执法行动
 
-| powers：检查时能做的事（p40–41） | actions：查出问题后的处理（从轻到重） |
-|---|---|
-| 进入工作场所（可以不事先通知） | 口头建议或警告 |
-| 检查和调查 | **整改通知**（improvement notice）：违法但不紧急，限期整改 |
-| 测量、取样、拍照 | **禁止令**（prohibition notice）：有严重且迫在眉睫的危险，立即停止 |
-| 要求保持现场不动 | **起诉**（prosecution）：严重违法或不执行通知 |
-| 询问人员、录口供 | |
-| 查阅并复印文件 | |
-| 要求清除危险物品、要求协助、要求体检 | |
+### 易错点
 
-执法机构的 5 项职能（p38）：
-1. 向政府提供立法建议
-2. 编写合规指南
-3. 主动检查工作场所
-4. 事后调查严重事故
-5. 采取执法行动，必要时起诉
+1. **powers 和 actions 写反不得分。** 问 powers 写检查时能做的事，问 actions 写整改通知、禁止令、起诉。（p40 Will's Insights：*It is a very common mistake*）
+2. **based on the scenario only 时，只写检查员在场景里实际用了的 power**，加一句它的作用。（p39 例题）
+3. **整改通知还是禁止令，看危险是不是迫在眉睫。**（p42–43）
 
-#### ⚠️ 易错
-- 题目写 based on the scenario only：只写场景里检查员**实际用了**的 power，加一句它的作用
-- 选整改通知还是禁止令，看危险是不是**迫在眉睫**
+### 练习题
 
-#### 答题句
-- *The inspector used the power to enter the site without notice and to examine the vehicle.*
-- *As there was no imminent danger, an improvement notice was appropriate rather than a prohibition notice.*
+#### Q1 ⭐⭐ *Based on the scenario only, comment on the application of powers by the enforcement agency inspector. (10)*（教材 p39 例题）
 
-### 我的题目和案例
+**问什么：** 只用场景，评价检查员**用了哪些 power、用得对不对**。教材没给场景。
 
-#### Q:Based on the scenario only, comment on the application of powers by the enforcement agency inspector. (10) 
+**涉及哪些方面：** 检查员的 powers：1.3 What Enforcement Agencies Do and What Happens If You Don't Comply，p40–41
 
-#### Q:For exam purposes, it is important to draw a distinction between the powers and the enforcement actions they can take.It is a very common mistake to list the enforcement actions instead of the powers, and vice versa.Read the question carefully, and know what the words mean.
+**怎么写：** 场景里检查员做了什么 → 对应哪项 power → 用得合不合适（时间是否合理、有没有带专家、有没有面谈相关的人、有没有要求保持现场）。
 
-#### Q:Imagine an enforcement agency inspector visiting your site by surprise. What would happen? What health and safety issues do you think they might spot?what happens if you don't comply?
+#### Q2 ⭐⭐ *What actions could the enforcement inspector take against the organisation? (4)*（教材 p42 例题；同类：*Describe the enforcement actions … (4)*）
 
-#### Q:What actions could the enforcement inspector take against the organisation? (4) 
+**场景：** 教材 p43 案例。执法机构突击检查时，检查员发现一台小拖拉机没人看管，钥匙还插在点火开关上，于是下了通知，要求公司「改进对现场车辆的管理」「采取措施防止未经授权的人使用车辆」。
 
-#### Q:Describe the enforcement actions an enforcement agency could take against an employer who is not meeting his/her responsibilities. (4)
+**问什么：** 检查员可以采取**哪些执法行动**。
 
-#### Q:case study
+**涉及哪些方面：** 1.3 What Enforcement Agencies Do and What Happens If You Don't Comply，p42–43
 
-> During a surprise enforcement agency inspection, the inspector spotted a small tractor left unoccupied with the keys still in the ignition. The inspector served a notice which instructed the organisation to “make improvements to our management of on-site vehicles” and “take measures to prevent the use of vehicles by unauthorised persons”.
+**怎么写：** 按从轻到重写，每种说明什么情况用。
+
+**示范：**
+1. *The inspector could give verbal or written advice on how to manage site vehicles.*
+2. *They could serve an improvement notice requiring the company to improve vehicle management within a set time, as happened here.*
+3. *If there was a serious risk of someone being hurt, they could serve a prohibition notice to stop the activity immediately.*
+4. *They could prosecute the company, which could lead to fines or imprisonment.*
 
 ## 1.4 The ILO and Their Conventions/Recommendations（教材 p46–79）
 
+**大纲：** *Recognise how health and safety is regulated*；*Recognise the main health and safety duties of different groups of people at work*
+
 ### 考试重点
-
-**大纲：** 认识安全怎样被监管；认识不同人群的主要义务（Recognise the main health and safety duties of different groups of people at work）。
-
-**常考问法：**
-- *Identify / comment on how the employer and workers have breached their duties under C155 / R164.*（Mock 1 Task 1）
 
 #### ⭐⭐⭐ 雇主的义务
 
 | 出处 | 内容 |
 |---|---|
-| C155 第 16 条 | 场所、机器、设备、工艺安全；化学、物理、生物因素不危害健康；提供**充足的 PPE**（合身、针对具体危害、能和其他 PPE 同时用、妥善存放保养）。以 SFAIRP 为限 |
-| C155 第 17 条 | 两个以上雇主同一场所同时作业，要协作（连 1.8） |
-| C155 第 18 条 | 应急和急救安排：书面程序、报警、演练、每个班次都有急救员 |
-| C155 第 19 条 | 工人配合；工人获得信息、培训、被协商；**遇到严重且迫在眉睫的危险可以撤离** |
-| C155 第 20 条 | 管理层和工人合作是必不可少的要素 |
-| C155 第 21 条 | 安全措施**不得让工人花钱** |
-| R164 第 10 段 | (a) 场所和设备持续维护，建立安全作业方法；(b) 指示和培训；(c) **监督**；(d) 管理安排与规模和风险相称；(e) **免费 PPE**；(f) 工时和休息不影响安全；(g) 消除过度疲劳；(h) **跟上新知识** |
-| R164 第 11 段 | 共用场所要合作，但各家仍对自己的员工负责 |
-| R164 第 12 段 | 安全代表和联合安全委员会（工人代表至少一半） |
-| R164 第 14 段 | 书面安全方针，用工人能看懂的方式传达 |
-| R164 第 15 段 | 定期核查，保存事故、健康监护、接触数据的记录 |
-| R164 第 17 段 | 工人善意投诉不得受到不利对待 |
+| C155 第 16 条（p50–54） | (1) 场所、机器、设备、工艺安全；(2) 化学、物理、生物因素不危害健康；(3) *adequate protective clothing and equipment*（合身、针对具体危害、能和其他 PPE 同时用、妥善存放保养）。以 SFAIRP 为限 |
+| C155 第 17 条（p55） | 两个以上雇主同时在一个场所作业，要合作 |
+| C155 第 18 条（p56） | 应急和急救安排 |
+| C155 第 19 条（p57–59） | 工人配合；工人获得信息、培训、被协商；**遇到严重且迫在眉睫的危险可以撤离** |
+| C155 第 21 条（p61） | *Occupational safety and health measures shall not involve any expenditure for the workers* |
+| R164 第 10 段（p64–66） | (a) 安全的场所、机器、设备和工作方法；(b) 指示和培训；(c) *adequate supervision*；(d) 管理安排与规模和风险相称；(e) **免费 PPE**，作为最后手段；(f)(g) 工时和休息不影响安全、消除过度疲劳；(h) 跟上新知识 |
+| R164 第 11 段（p66–67） | 共用场所要合作，各家仍对自己的员工负责 |
+| R164 第 12 段（p68） | 安全代表和安全委员会；*protected from dismissal* |
+| R164 第 14 段（p71） | 书面安全方针，用工人能看懂的方式传达 |
+| R164 第 15 段（p72） | 定期核查，保存事故、健康监护等记录 |
+| R164 第 17 段（p74） | 工人善意投诉不受不利对待 |
 
 #### ⭐⭐⭐ 工人的义务（R164 第 16 段，p75–79）
-1. 合理注意**自己**和**他人**的安全，作为和不作为都算（答题拆成两点）
+1. *take reasonable care for their own safety and that of other persons who may be affected by their acts or omissions*（答题拆成「自己」和「他人」两点）
 2. 遵守指示和安全程序
 3. 正确使用安全装置和 PPE，不得让它们失效
-4. 自己处理不了的危险**立即报告**主管
+4. 自己处理不了的危险立即报告主管
 5. 报告与工作有关的事故和健康损害
 
 #### ⭐⭐ 先分清两份文件
-- **C155 公约**：对**批准的国家**有约束力，不直接约束企业
-- **R164 建议书**：没有约束力，补充细节
+- *C155 Convention*：对批准的国家有约束力
+- *R164 Recommendation*：没有约束力，补充细节
 - 题目点名问哪份，就只写那份
 
-#### ⭐⭐ 工人的权利（C155）
-- 遇到严重且迫在眉睫的危险可以撤离，**不受处罚**；危险没消除前不被要求回去
-- 获得信息、培训、被协商
+### 易错点
 
-#### ⚠️ 易错
-- 义务的主体是**雇主**：写 *the employer should provide adequate supervision, but the team leader failed to …*，不写 *the team leader should …*
-- 工人义务要写清危及谁（自己和他人），不是「工作环境」
-- 条款编号可写可不写，义务的措辞要准
+1. **问雇主违反了什么，主语写 the employer。** 主管的表现是证据，放在后半句：*The employer failed to provide adequate supervision, as team leaders said …*（p64；Mock 1 错题 1，见 mock_exams.md）
+2. **工人义务要写清会伤到谁**：照顾的是自己和他人，不是「工作环境」。（p75；Mock 1 错题 2，见 mock_exams.md）
+3. **经理说「不归我管」→ 说明经理不了解职责 → 雇主没提供必要的培训。** Mock 1 漏了这一点。（Mock 1）
+4. **只说义务、不连场景，或者只解释义务、不说怎么违反，都拿不到分。**（官方考官反馈 Task 5）
+5. **场景没提的义务不写**：考官说有人写了协商代表、方针，但场景没提，不得分。（官方考官反馈 Task 5）
+6. **「在工作中学」「主管负责监督」不等于履行了培训和监督义务**，要看有没有实际做到。（Element 1 QUIZ 第 3 题）
 
-#### 答题句
-- *The employer failed to provide adequate supervision, as team leaders did not enforce the storage instruction given at induction.*
-- *Removing the broken guard and telling workers to "be careful" breaches Article 16 of C155, because a physical guard was reasonably practicable.*
-- *The worker failed to take reasonable care of others, as the bags blocked the walkway and could cause colleagues to trip.*
+### 练习题
 
-### 我的题目和案例
+#### Q1 ⭐⭐⭐ *What are the possible breaches of ILO Recommendation 164 by both the employer and the workers? (10)*（Element 1 Mock Task 1，我得了 8 分左右）
 
-#### case study
+**场景：** 和 1.2 Q1 是同一个 IT 公司（场景见 1.2 Q1）。另外：入职培训要求包放在桌下、不放在通道上；主管们说员工的东西放哪儿不归他们管；常驻的保安和设施承包商也受冷，运营总监同意他们穿厚衣服，条件是必须穿公司品牌的，钱由承包商员工自己出；员工不知道暖气为什么坏、什么时候修好；总监拒绝成立安全委员会，说「上一个代表是个麻烦制造者」。
 
-> In South African mines, there are health and safety representatives (HSRs) chosen by workers and a joint committee[联合委员会] made up of both employer and worker members. These groups help the employer talk to workers and sometimes make decisions together about health and safety at work.HSRs are usually part of trade unions and report to these unions. They are chosen as the mine health and safety agreement says. This agreement is signed by both the trade unions at the mine and the employer, as required by the Mine Health and Safety Act.HSRs play a key role, especially when it comes to the right of workers to refuse to work in dangerous conditions. Workers are more likely to leave a risky workplace if an HSR tells them to, rather than deciding to leave on their own.HSRs who have technical knowledge and are committed to getting reliable information can talk more effectively with employers about health and safety. They can bring their expertise to higher-level discussions about these issues.
+**问什么：** 雇主和工人**分别**违反了 R164 的哪些义务。
+
+**涉及哪些方面：**
+- 雇主的义务：1.4 The ILO and Their Conventions/Recommendations，p64–66（第 10 段）、p68（第 12 段）、p66–67（第 11 段）
+- 工人的义务：1.4，p75–79（第 16 段）
+
+**怎么写：** 义务主体 → 违反了哪项义务 → 场景证据 → 会伤到谁。
+
+**示范：**
+1. *The employer failed to provide a safe workplace, as trailing cables, bags and boxes created trip hazards and trips are over half of all incidents.*
+2. *The employer failed to use safe work methods, as portable heaters with trailing cables were used to heat the building.*
+3. *The employer failed to provide adequate supervision, as team leaders said they were not responsible for where their teams store belongings.*
+4. *The employer failed to provide training, as managers did not understand their responsibility to enforce housekeeping.*
+5. *The employer failed to provide protective clothing free of charge, as contractors had to pay for branded warm clothing.*
+6. *The employer failed to ensure working hours do not affect safety, as workers do 12-hour shifts with one 20-minute break in the cold and find it exhausting.*
+7. *Workers were not given information or consulted, as they do not know why the heating is not working or when it will be fixed.*
+8. *The employer dismissed the health and safety representative for complaining about the temperature and refused to set up a committee.*
+9. *The employer failed to cooperate with the contractors, ignoring their repeated complaints.*
+10. *Workers failed to take reasonable care of themselves, as they could trip over their own bags.*
+11. *Workers failed to take reasonable care of others, as colleagues could trip over bags left next to desks.*
+12. *Workers failed to follow the instruction given at induction to store bags under their desks.*
+
+#### Q2 ⭐⭐⭐ *Employers have obligations under Recommendation 10 of ILO R164 and under Article 16 of C155. Which of these employer obligations are likely to have been contravened at the café? (15)*（官方考官反馈 Task 5，IG1 版本）
+
+**场景：** 官方考官反馈的咖啡馆（场景见 3.4 Q1）。
+
+**问什么：** 只写**雇主**，按 R164 第 10 段和 C155 第 16 条逐项找违反。15 分，范围要广。
+
+**涉及哪些方面：**
+- C155 第 16 条：1.4 The ILO and Their Conventions/Recommendations，p50–54
+- R164 第 10 段：1.4，p64–66
+
+**怎么写：** 逐项对照义务 → 场景证据 → 会伤到谁。
+
+**示范：**
+1. *The employer failed to keep the workplace safe, as customers and new workers had often tripped over the step and only a sign was put up.*
+2. *Placing extra tables in the walkways made the café more crowded and increased the risk of collisions and trips.*
+3. *The faulty coffee machine was repaired while the café was open and busy, without considering the risk to workers and customers.*
+4. *The employer did not use safe work methods, as workers had to carry hot drinks through crowded areas and past the step.*
+5. *The SM was not given adequate instruction, as they did not know where the accident book was or what to do after the accident.*
+6. *The worker left to supervise the contractor had not been told the contractor was coming or what they would repair.*
+7. *There was inadequate supervision of the contractor, as the SM delegated it to a worker who was busy serving.*
+8. *The employer did not make arrangements proportionate to the change to seven-day opening, such as briefing the part-time SM fully.*
+9. *Work organisation affected safety, as moving to seven days increased workload and sick days rose substantially.*
+10. *Workers were under pressure to complete tasks quickly, which could cause fatigue and mistakes.*
+11. *The SM ignored workers' concerns about workload and space, so hazards were not addressed.*
+12. *The previous trips recorded in the accident book were not acted on, so the hazard remained.*
+
+#### Q3 ⭐⭐ *Why is Article 16 of C155 breached at the furniture workshop?*（教材 p52–54 案例）
+
+**场景：** 一家 5 人的家具作坊赶几个急单。台锯的护罩裂了卡住，订新件要耽误三天，车间经理就把护罩拆了，让木工「小心点」继续用。锯台周围堆满木屑和边角料，没人有时间清扫；工作台上方两根灯管坏了，切割区很暗。隔壁打磨房整天用大功率砂光机，再喷溶剂型清漆；局部排风系统坏了两个月没修，空气里都是木粉尘和溶剂蒸气；砂光机一直开着，没做噪声评估，也没限制振动工具的使用时间。经理买了一盒便宜的纸口罩，对有毒蒸气没用，两个留胡子的工人也戴不严。5 个人只有 3 副耳罩，其中 2 副密封圈已经裂了。
+
+**问什么：** 按第 16 条三款找**违反**。
+
+**涉及哪些方面：** C155 第 16 条：1.4 The ILO and Their Conventions/Recommendations，p50–54
+
+**怎么写：** 按第 16(1)、16(2)、16(3) 三款分别写，每款落到场景。
+
+**示范：**
+1. *Article 16(1): sawdust on the floor and blown lights made the workplace unsafe next to dangerous machinery.*
+2. *Article 16(1): removing the broken guard and telling workers to "be careful" made the machine unsafe, when a guard was reasonably practicable.*
+3. *Article 16(2): the broken extraction system left wood dust and solvent vapour in the air, risking asthma and other illness.*
+4. *Article 16(2): noise and vibration from the sanders were not assessed or limited.*
+5. *Article 16(3): paper masks give no protection against solvent vapours and do not fit workers with facial hair.*
+6. *Article 16(3): only three pairs of ear defenders for five workers, two with split seals, is not adequate PPE.*
 
 ## 1.5 Where You Can Find Information on National Standards（教材 p80–83）
 
+**大纲：** *Recognise how health and safety is regulated*（分值不高，多作为其他题的一个点）
+
 ### 考试重点
 
-**大纲：** 认识安全怎样被监管。这一课分值不高，多作为其他题的一个点。
+#### ⭐⭐ 义务的等级（p81）
+- *absolute*：必须做到，不论成本
+- *qualified*：有判断空间，包括 *practicable*（技术上可行就要做）、*reasonably practicable*（把风险和成本、时间、麻烦放在一起权衡）、*reasonable*（普通人在同样情况下会采取的注意）
 
-**常考问法：**
-- *Identify sources of information on national standards.*
-- 答题时用 SFAIRP 论证一项措施是否合理
+#### ⭐ 国家标准的信息来源（p80–83）
+法律法规；官方指南和工作守则；执法机构（网站、专项行动、检查）；法院判例；专业团体、行业协会、保险公司
 
-#### ⭐⭐ 义务的四个等级（从严到宽）
-1. **absolute（shall / must）**：不论成本，必须做到
-2. **practicable**：技术上可行就要做，不考虑成本
-3. **reasonable care**：普通人在同样情况下会采取的注意
-4. **reasonably practicable（SFAIRP）**：把风险和成本、时间、麻烦、精力放在一起权衡，除非代价与风险**严重不成比例**，否则就要做
+### 易错点
 
-#### ⭐ 国家标准信息的 5 类来源（p80–83）
-1. 法律：acts、decrees、regulations、orders（有法律效力）
-2. 官方指南：标准、经批准的工作守则（codes of practice）、指引
-3. 执法机构：网站、专项行动、检查和回访、事故调查、执法行动
-4. 法院判例
-5. 其他：专业团体、行业协会、保险公司
-
-#### 答题句
-- *Fitting guard rails is reasonably practicable, as the cost is low compared with the risk of serious injury.*
-- *Information on national standards can be found in legislation, codes of practice, guidance from the enforcement agency and court decisions.*
+1. **SFAIRP 是用来论证一项措施该不该做的**：成本低、风险高 → 应该做。在说服题和违反题里都能用。（p81；Element 1 Mock 示范答案）
 
 ## 1.6 Roles of Directors, Managers, and Supervisors（教材 p84–88）
 
+**大纲：** *Recognise the main health and safety duties of different groups of people at work*（和 2.6 一起复习）
+
 ### 考试重点
 
-**大纲：** 认识不同人群的主要义务。和 2.6 一起复习。
+#### ⭐⭐⭐ 各层级的职责（p84–88）
 
-**常考问法：**
-- *Comment on the effectiveness of roles and responsibilities …*（官方考试反馈 Task 2，见 2.6）
-- 场景题：谁应该做什么
+| 层级 | 核心职责 |
+|---|---|
+| **董事、高层**（p84–86） | 明确各层级职责；总负责；建体系、定方针和可衡量的目标；**给资源**；确保风险评估完成；定期审查绩效；追究经理责任；以身作则 |
+| **中层经理**（p86–88） | 安全地组织工作（工时、休息）；提供和维护设备、PPE；做和更新风险评估；制定规则和程序；培训和指示；**确保足够的监督**；监测和审核；与工人协商；参与调查并整改 |
+| **主管、班组长**（p88） | 把任务分给有能力的人；参与风险评估；班前会；控制作业、检查现场；处理能处理的问题，大问题上报；初步调查；以身作则 |
+| **安全顾问** | 只提建议，负责的是直线管理层 |
 
-#### ⭐⭐⭐ 答题框架：任务和层级对上
+### 易错点
 
-| 层级 | 核心职责（教材页码） | 一句话 |
-|---|---|---|
-| **董事、高层** | 明确各层级职责；总负责；建体系、定方针和可衡量的目标；**给资源**；确保风险评估完成；每年审查绩效；追究经理责任；以身作则（参加巡查、戴 PPE）（p84–86） | 方针、预算、文化 |
-| **中层经理** | 安全地组织工作（考虑工时和休息）；提供和维护设备、PPE；做和更新风险评估；制定规则和程序；培训和指示；**确保足够的监督**；监测和审核；促进合作；与工人协商；参与调查并整改；记录和报告（p86–88） | 风险评估、程序、培训 |
-| **主管、班组长** | 把任务分给有能力的人；参与风险评估；班前会；控制作业、检查现场；处理能处理的问题，大问题上报；事故初步调查；以身作则（p88–89） | 检查、纠正、报告 |
-| **安全顾问** | 只**提建议**，不对安全负责；负责的是直线管理层 | 建议 |
+1. **职责可以下放，问责不能下放**；最终责任在雇主和最高管理层。（p84–86）
+2. **经理把事故后续都交给安全团队是问题**：调查和整改要经理自己参与。（Element 1 QUIZ 第 4 题）
+3. **老员工也要复训**；「他们知道什么时候戴 PPE」不是不管的理由。（Element 1 QUIZ 第 4 题）
+4. **设备坏了要先停用**，不能等零件到了再修、期间照常生产。（Element 1 QUIZ 第 4 题）
 
-#### ⚠️ 易错
-- 职责可以下放，**问责不能下放**；最终责任在雇主和最高管理层
-- 「交给安全团队处理」本身就是问题，因为落实是直线经理的事
-- 内部能力不够，要请有能力的外部专家（职业卫生师、安全工程师、职业健康顾问）
+### 练习题
 
-#### 答题句
-- *Senior managers can delegate tasks, but they remain accountable for health and safety.*
-- *The health and safety adviser provides advice, but line managers are responsible for health and safety in their areas.*
-- *Supervisors should check that workers follow safe procedures and correct unsafe behaviour.*
+#### Q1 ⭐⭐ *What could Ayesha do to be more effective in her role, in relation to H&S?*（Element 1 QUIZ 第 4 题，原题是选择题，已做对）
+
+**场景：** Ayesha 是 Allied Plastics 的生产经理，管 20 名操作工，主要精力放在产量上，旺季更是如此。她每年看一次部门的风险评估，生产有大变化时才更新；靠主管传达安全要求，偶尔下车间看看。她给新人安排了入职培训，相信老员工会一直按程序做。设备有问题，她会记下来、安排更换，但零件有时要几天才到，期间照常生产。她注意到有些操作工忙的时候不戴 PPE，但一般认为他们知道什么时候该戴，除非看到明显的危险才管。她很少参加安全会议，也不和安全代表讨论。出了小事故，她填完表格，把后续调查交给安全团队。
+
+**问什么：** Ayesha 作为**经理**，可以怎样更好地履行安全职责。
+
+**涉及哪些方面：**
+- 中层经理的职责：1.6 Roles of Directors, Managers, and Supervisors，p86–88
+- 中层经理的职责：2.6 Roles and Responsibilities of People Within the Organisation，p224–226
+
+**怎么写：** 她没做好的事 → 应该怎么做 → 有什么作用。
+
+**示范：**
+1. *Ayesha should carry out regular spot checks on the production floor to monitor compliance, including PPE use.*
+2. *She should challenge operators who skip PPE during busy shifts, rather than assuming they know when to wear it.*
+3. *She should arrange refresher training for experienced workers.*
+4. *She should update risk assessments whenever work processes change, not just once a year.*
+5. *She should remove broken equipment from use until it is repaired, instead of continuing production.*
+6. *She should attend health and safety meetings and talk to safety representatives.*
+7. *She should take part in investigations in her department, rather than leaving them to the safety team.*
 
 ## 1.7 How Top Management Can Demonstrate Commitment（教材 p89–99）
 
+**大纲：** *Recognise the main health and safety duties of different groups of people at work*（高层怎样展现承诺）
+
 ### 考试重点
 
-**大纲：** 认识不同人群的主要义务（高层怎样展现承诺）。
+#### ⭐⭐⭐ 高层展现承诺的 5 个方法（p89）
+1. *providing enough resources*：时间、钱、人、技能
+2. *clearly defining roles and responsibilities*
+3. *choosing a high-level person to lead health and safety efforts and setting a good example*
+4. *hiring a skilled health and safety team*
+5. *actively participating in reviewing how well the safety management system is working*
 
-**常考问法：**
-- *How can top management demonstrate commitment to health and safety?*
-- 评价题：场景里高层是否有承诺
+ISO 45001 条款 5.1 也要求领导承诺（p89）。
 
-#### ⭐⭐⭐ 答题框架：教材的 5 个方法（p89）
-1. **给资源**：时间、钱、人、技能（批预算、配人、给时间培训）
-2. **明确角色和职责**
-3. **指定一位董事做 champion 牵头**，并以身作则（不免除其他董事和管理者的责任）
-4. **任命有能力的安全团队**（只提建议，不「管安全」）
-5. **积极参与绩效审查**（约每年一次，看资源够不够）
+#### ⭐⭐ 选外部顾问要查什么（p95–97）
+知识和理解、技能、经验、清楚自己能力的边界、资质、专业会员资格；还要看 *professional indemnity insurance* 和费用
 
-用 4P 举具体做法：
+### 易错点
 
-| P | 具体做法 |
-|---|---|
-| Policy 定方向 | 签署方针、设定目标、把安全列入董事会议程 |
-| Provide 给资源 | 批预算、配人、给时间做培训 |
-| Practise 做榜样 | 安全巡查、自己遵守现场规则、戴 PPE |
-| Performance 查结果 | 定期审查绩效、追究经理责任、回应警告和报告 |
+1. **把安全全交给安全经理，不是承诺**；只看高层摘要、从不下车间，也不够。（Element 1 QUIZ 第 5 题；Element 2 QUIZ 第 2 题 Musa）
+2. **无视安全团队的警告 = 缺乏承诺**，叉车案例的总经理最后名誉受损离职。（p32）
+3. **顾问只提建议，雇主仍要负责落实控制措施。**（p97 案例）
 
-#### ⭐⭐ 胜任能力（competence）的要素（p95–97）
-- 知识和理解、技能、经验、清楚自己能力的边界、资质、专业会员资格
-- 选外部顾问还要看：**职业责任险**、费用
-- 等专家评估期间，应封闭受影响的区域
+### 练习题
 
-#### ⚠️ 易错
-- 无视安全团队的警告 = 缺乏承诺（叉车案例）
-- 董事既有集体责任（董事会整体），也有个人责任
+#### Q1 ⭐⭐ *How could Rajesh better demonstrate his commitment to H&S?*（Element 1 QUIZ 第 5 题，原题是选择题，已做对）
 
-#### 答题句
-- *Top management can demonstrate commitment by carrying out regular safety tours and following site rules themselves.*
-- *They should provide adequate resources, such as funding for training and equipment.*
-- *Before appointing a consultant, the employer should check their qualifications, experience and professional indemnity insurance.*
+**场景：** Rajesh 是 Western Fabrications 的高级董事，公司 200 多人。他重视产量和新业务，安全交给安全经理，安全经理每季度汇报一次，他很少亲自参加。现行方针是他三年前批准的，日常安全交给安全团队。他知道最近装了新设备，但没审查是否需要更多安全措施和资源。安全预算只在每年的预算评审时考虑，大额开支（如外部顾问）除非有直接的商业理由，他都不愿批，认为内部员工能应付。他只看季度报告里的高层摘要，也没觉得需要去车间看看。
 
-### 我的题目和案例
+**问什么：** Rajesh 作为**董事**，怎样更好地展现承诺。
 
-#### case study
+**涉及哪些方面：**
+- 高层展现承诺的方法：1.7 How Top Management Can Demonstrate Commitment，p89
+- 管理层怎样参与：3.2 Management Commitment and Leadership Involvement，p282
 
-> An independent health and safety consultant provided substandard advice to a client regarding risks associated with hand-arm vibration and the use of paints containing isocyanates. The advice given did not meet the expected level of a ‘competent person.’  As a result of this poor advice, the client failed to implement adequate control measures. This inaction left workers exposed to harmful levels of noise, hand-arm vibration, and chemical substances, potentially damaging their health.Upon investigation, it was discovered that the consultant lacked the proper qualifications to offer such advice. This lack of qualification led to a breach of legal obligations to the client, highlighting the importance of ensuring that health and safety consultants are fully qualified and competent in their areas of expertise.
+**怎么写：** 他没做的事 → 应该怎么做 → 员工和管理层能看到什么。
 
-- 问题：顾问不具备胜任能力（lacked the proper qualifications），没有达到 competent person 的标准。
-- 雇主应当：聘请前核实顾问的资质、经验和专业会员资格，并确认对方投保了职业责任险（professional indemnity insurance）。
-- 责任：顾问只提供建议，雇主仍然要对采取控制措施负责（the client failed to implement adequate control measures）。
+**示范：**
+1. *Rajesh should attend the quarterly health and safety meetings in person.*
+2. *He should visit production areas to see safety practices first-hand.*
+3. *He should review whether the new equipment needs additional safety measures or resources.*
+4. *He should assess resource needs when they arise, not only at the annual budget review.*
+5. *He should fund external consultants where specialist expertise is needed.*
+6. *He should review performance data and the three-year-old policy with the safety team, rather than relying on summaries.*
+
+#### Q2 ⭐ *What should an employer check before appointing a health and safety consultant?*（教材 p97 案例）
+
+**场景：** 一名独立顾问就手臂振动和含异氰酸酯油漆的风险给了不合格的建议，客户因此没采取足够的控制措施，工人暴露在有害的噪声、振动和化学品中。调查发现顾问没有相应资质。
+
+**问什么：** 聘请顾问前要**核实什么**。
+
+**涉及哪些方面：** 1.7 How Top Management Can Demonstrate Commitment，p95–97
+
+**怎么写：** 资质、相关经验、专业会员资格、清楚自己能力的边界、职业责任险。加一句：顾问只提建议，落实控制措施的责任仍在雇主。
 
 ## 1.8 Organisations Who Share Workplaces（教材 p100–107）
 
+**大纲：** *Recognise the main health and safety duties of different groups of people at work*（共用场所的各家雇主）
+
 ### 考试重点
 
-**大纲：** 认识不同人群的主要义务（共用场所的各家雇主）。
+#### ⭐⭐⭐ 怎样改进合作（p104–105）
+- *Establish clear roles and responsibilities*：公共区域谁负责（消防系统、机房、出入口、福利设施）
+- *Formalise arrangements in writing*：写进租约
+- *Share safety information*：互相交换风险评估、应急程序、联系人
+- *Hold regular joint meetings*：联络小组
+- *Coordinate emergency procedures*：全楼一套疏散安排，警报、标志、集合点一致
+- *Provide shared training or briefings*：联合入职培训
+- *Share monitoring and inspection results*；*joint inspections*（p106）
+- *Nominate a coordination contact*
+- *Review arrangements regularly*：新租户入住、布局变化时重新审查
 
-**常考问法：**
-- *How should organisations sharing a workplace cooperate?*
-- 评价题：几家单位之间的合作是否有效
+#### ⭐⭐ 合作的法律基础和难点（p104）
+- C155、R164 要求同时作业的单位合作：告知、协调、共享风险信息、商定安排
+- 难点：各家各管各的；公共区域没人管；房东只管商业和维修；标准和文化不同
 
-#### ⭐⭐⭐ 答题框架：三个 C → 具体做法
+#### ⭐ 合作的好处（p107）
+标准一致；公共区域事故和险兆更少；应急反应更快；关系更好；更容易证明合规
 
-| | 具体做法（p103–107） |
-|---|---|
-| **Communicate 告知** | 互相告知会影响对方的危害（如动火作业和易燃溶剂）；共享风险评估的相关部分和检查结果 |
-| **Coordinate 协调** | 明确公共区域谁负责（消防系统、机房、出入口、福利设施）；统一应急预案和消防安全员；书面协议或写进租约；指定协调联系人 |
-| **Collaborate 合作** | 联络小组定期开会；联合检查；联合入职培训；共享资源；有新租户或布局变化时重新审查 |
+### 易错点
 
-合作的 5 个好处（p107）：标准一致；公共区域事故和险兆更少；应急反应更快；关系更好；更容易证明合规。
+1. **合作不免除各自对自己员工的责任。**（R164 第 11 段，p66–67）
+2. **共用场所的问题也是审查方针的理由**：Riverside Housing 的消防出口被其他租户堵住。（视频练习，见 2.8）
 
-#### ⭐⭐ 场景里常见的问题
-- 公共区域没人管
-- 各家一套疏散计划
-- 互相不知道对方的危害
+### 练习题
 
-#### ⚠️ 易错
-- 合作不免除各自对自己员工的责任（R164 第 11 段 *without prejudice to*）
+#### Q1 ⭐⭐ *How should the two businesses cooperate to manage the fire risk?*（教材 p101 案例）
 
-#### 答题句
-- *The organisations should set up a liaison group to share information about hazards and agree a single emergency plan.*
-- *The fabrication workshop should inform the printing company before hot work starts, so that flammable materials can be moved away.*
+**场景：** 两家小公司在同一栋厂房里：一家印刷公司用溶剂型油墨和胶水，另一家金属加工车间做动火作业。动火的火花可能点燃印刷公司的材料。
 
-### 我的题目和案例
+**问什么：** 两家公司**怎样合作**控制火灾风险。
 
-#### case study
+**涉及哪些方面：** 共用场所的合作：1.8 Organisations Who Share Workplaces，p103–107
 
-> In the scenario where two small businesses operate in the same factory building – one being a printing company using solvent-based inks and glues, and the other a fabrication workshop performing hot work – there’s a clear risk that the hot work could ignite materials used by the printing company. In this situation, both businesses have important roles to play in hazard awareness and communication.The printing company should actively assess and be aware of the hazards present around its area, particularly the flammable nature of its materials. On the other hand, the fabrication workshop should inform the printing company about the potential hazards associated with its hot work activities, such as sparks or flames that could serve as an ignition source. By sharing this information, both businesses increase their awareness of the potential fire hazards in their shared space. This mutual understanding is crucial for taking appropriate safety measures to prevent accidents. It demonstrates the importance of communication and cooperation between different businesses sharing a workspace, especially when their activities could pose risks to one another.
+**怎么写：** 一项合作安排 → 具体做什么 → 怎样降低这两家之间的风险。
+
+**示范：**
+1. *The fabrication workshop should tell the printing company before hot work starts, so flammable inks and glues can be moved or covered.*
+2. *The printing company should share its risk assessment on flammable materials with the workshop.*
+3. *They should agree a single fire and evacuation plan for the building, with the same alarm and assembly point.*
+4. *They should set up a liaison meeting with the landlord to discuss planned work and new risks.*
+5. *Each business should nominate a contact person for health and safety matters.*
+6. *They should carry out joint inspections of shared areas such as escape routes.*
 
 ## 1.9 How Clients and Contractors Should Work Together（教材 p108–124）
 
+**大纲：** *Describe how contractors should be selected, monitored and managed*（1.9 讲双方的责任，1.10 讲具体流程）
+
 ### 考试重点
 
-**大纲：** 描述承包商应怎样被选择、监控和管理（Describe how contractors should be selected, monitored and managed）。1.9 讲双方的责任，1.10 讲具体流程。
+#### ⭐⭐⭐ 发包方和承包商的义务
 
-**常考问法：**
-- 场景题：发包方和承包商各自没做到什么
-- *Explain how the organisation could improve its management of contractors.*
-
-#### ⭐⭐⭐ 答题框架：双方的义务
-
-| 发包方（client）（p111–115） | 承包商（contractor）（p116–121） |
+| 发包方 *client*（p111–115） | 承包商 *contractor*（p116–121） |
 |---|---|
-| 评估承包商的能力，不只看价格和工期 | 遵守现场规定 |
-| 投标报价里**单列安全费用** | 提交风险评估和施工方案（RAMS） |
-| 提供现场已知危害（石棉登记册、地下管线图），做入职培训 | 安全措施写具体 |
-| 工期留足时间，不逼人疲劳作业 | 有重大变化及时通知客户 |
-| 审查承包商的安全计划并监督（如每周抽查） | 及时整改客户指出的问题，服从检查和叫停 |
-| 合同里写明**干预权**：可以检查、叫停、暂停到整改完成 | 担任主承包商时，统筹全场的计划、协调和监控 |
-| 多个承包商时协调交叉作业 | 指派有权威的现场代表 |
+| 招标和合同里写明安全要求（*OSH criteria in tendering*） | 遵守现场规定 |
+| 评估承包商的能力，不只看价格和工期 | 提交风险评估和施工方案（RAMS） |
+| 提供现场已知危害（石棉登记册、管线图），做入职培训 | 有重大变化及时通知客户 |
+| 工期留足时间 | 及时整改客户指出的问题，服从检查和叫停 |
+| 审查承包商的安全计划并监督 | 指派有权威的现场代表 |
+| 合同里写明可以检查、叫停 | |
+| 多个承包商时协调交叉作业 | |
 
-#### ⭐⭐ 为什么承包商风险更高（p109）
-1. 不熟悉客户的现场和流程
-2. 文化和做事习惯不同（norms）
-3. 工作本身风险高（拆除、维修、调试）
-4. 人员流动大，层层分包时更明显
-5. 客户压价、催工期 → 走捷径（cutting corners）
+#### ⭐⭐ 为什么承包商风险更高（p109–110）
+不熟悉客户的现场和流程；文化和习惯不同；工作本身风险高；人员流动大、层层分包；客户压价、催工期 → *cutting corners*
 
 #### ⭐⭐ 责任怎么分（p111）
-- 承包商自带的设备，承包商负责；借用客户的设备，客户负责（所以一般不建议借工具给承包商）
-- 客户负责现场的总体安全；承包商**自己的工作方法**造成的事故（如绕过自己设备的安全继电器触电），由承包商负责
+客户负责现场总体安全（安全通道、石棉登记册）；承包商**自己的工作方法**造成的事故（如绕过自己设备的安全继电器触电），由承包商负责
 
-#### ⚠️ 易错
-- 外包工作不等于外包安全责任，双方都有责任
-- 签了合同就不管（fire and forget）、看到危险也不干预，是发包方的典型失分点
+### 易错点
 
-#### 答题句
-- *The client should include the right to inspect and stop unsafe work in the contract, while the contractor must submit risk assessments and method statements before starting work.*
-- *The contractor is responsible for the safety of its own work and equipment, and must follow the client's site rules.*
+1. **外包工作不等于外包安全责任**，双方都有责任。（p111）
+2. **签了合同就不管、只做一次入职就信任承包商自己管**，是发包方的典型问题。（Element 1 QUIZ 第 6 题）
+3. **承包商借用客户的设备要有书面安排，并确认会用。**（Element 1 QUIZ 第 6 题）
+4. **承包商员工的事故，客户也要调查**，这样才能发现和控制同类危害。（Element 1 QUIZ 第 6 题）
+
+### 练习题
+
+#### Q1 ⭐⭐ *What was negative about how the contractor was managed?*（Element 1 QUIZ 第 6 题，原题是选择题，已做对）
+
+**场景：** MajiBora 工业公司请 EcoMend 在厂区闲置地块做三个月的土壤检测和修复，EcoMend 的项目主管是 Kofi。开工前，MajiBora 的安全主管 Nia 给了 EcoMend 一份现场通用安全指引，简单介绍了危害（相邻区域偶尔有重型机械通行），给 Kofi 做了入职培训，并划了存放设备的地方。之后 Nia 没再开会、没有正式检查，相信 Kofi 会管好。项目中 EcoMend 的人经 Kofi 同意用了 MajiBora 的叉车和推车，没有书面记录，Kofi 也没确认所有人都会用。工人反映附近施工噪声大，Nia 只是非正式地听说，以为 Kofi 会处理；Kofi 只发了普通耳塞，也没和 MajiBora 商量其他降噪办法。Nia 希望 Kofi 每天填检查表，但从没要来看过。项目快结束时，EcoMend 的技术员搬设备时被裸露的电缆绊倒，报告了，但 MajiBora 没有跟进调查。
+
+**问什么：** 发包方对承包商的**管理有哪些问题**。
+
+**涉及哪些方面：**
+- 发包方的义务：1.9 How Clients and Contractors Should Work Together，p111–115
+- 施工中的管理：1.10 Pre-selection and Management of Contractors，p134–140
+
+**怎么写：** 发包方做了什么或没做什么 → 违反了哪项管理要求 → 后果。
+
+**示范：**
+1. *After the induction, MajiBora held no follow-up meetings or formal checks, relying entirely on the contractor's supervisor.*
+2. *Nia never reviewed the daily checklists she expected Kofi to complete, so she could not know whether controls were followed.*
+3. *EcoMend workers used MajiBora's forklifts without a documented agreement, and no one checked they were trained.*
+4. *Nia did not act on the noise concerns, leaving it to the contractor, who only issued basic ear protection.*
+5. *There was no investigation after the technician tripped over exposed cables, so the hazard was not controlled.*
+6. *On the positive side, MajiBora gave a site induction, explained known hazards and provided a storage area.*
+
+#### Q2 ⭐ *How could the client have managed the lift installation contractor better?*（视频练习）
+
+**问什么：** 发包方**可以怎样**改进。
+
+**涉及哪些方面：** 1.9 How Clients and Contractors Should Work Together，p111–115；1.10 Pre-selection and Management of Contractors，p132–134
+
+**怎么写：** 场景问题是没给承包商停车和存放的地方，材料堆进了消防出口；找不到负责人，问题被转来转去。对应的改进：提供存放空间；开工前开会；指定一个联系人。
 
 ### 视频练习截图
 
@@ -608,177 +860,226 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 
 ![1.9 视频练习：电梯安装案例（改进措施答案）](img/1.9-quiz-lift-answers.png)
 
-> 视频练习要点：① 层层分包、工资低、人员流动大、工期紧 → 干活的人缺乏经验，还要**赶工走捷径（cutting corners）**。② 电梯安装案例：没给承包商留停车和存放的地方 → 材料堆进**消防出口**；找不到负责人，问题被转来转去，最后落到只上兼职的安全经理手里 → 改进：**提供存放空间、开工前开会（pre-start meeting）、指定一个联系人（point of contact）**。
+## 1.10 Pre-selection and Management of Contractors（教材 p125–145）
 
-### 我的题目和案例
-
-#### Q:Does your organisation use contractors? 
-#### Q:How well is their work planned and coordinated? 
-#### Q:Does their work sometimes interfere with the work of your staff, or vice versa?
-
-## ⭐⭐⭐ 1.10 Pre-selection and Management of Contractors（教材 p125–145）
+**大纲：** *Describe how contractors should be selected, monitored and managed*（大纲直接点名的考点）
 
 ### 考试重点
 
-**大纲：** 描述承包商应怎样被选择、监控和管理。**这一课是大纲直接点名的考点。**
-
-**常考问法（教材给的两道 10 分题）：**
-- *With reference to the scenario, comment on the effectiveness of the organisation's process for selecting competent contractors.*（p129）
-- *Comment on the positive aspects of the organisation's management of the contractor.*（p140，新版）
-- 旧版问法：*Explain how the organisation could improve its management of contractors.*
-
-#### ⭐⭐⭐ 答题框架：按阶段写
+#### ⭐⭐⭐ 按阶段管理承包商
 
 | 阶段 | 要做的事 |
 |---|---|
-| **1. 预选**（p128–131） | 类似工作经验和业绩；核实以往客户的推荐；关键人员资质；培训记录（名字要和干活的人对得上）；安全方针（董事签字、一年内的日期、不是通用模板）；近 3–5 年事故统计（零事故反而可疑）；专业会员；**针对本作业**的风险评估和安全作业制度；执法和起诉记录；认证；保险；分包商的选择和管理；设备检查维护记录；监控程序；与员工协商的程序；资源是否足够 |
-| **2. 计划**（p132–133） | 承包商代表先到现场查看 → 双方商定 RAMS；客户提供已知危害；识别交叉作业点 |
-| **3. 入场**（p133–134） | 针对本现场的入职培训；签到签出；指定联系人；控制进入作业区，用屏障和标牌；提供存放和废物处理的地方（别堵疏散通道）；未经授权不得开工，高风险作业用作业许可；设备隔离（上锁挂牌） |
-| **4. 施工中**（p134–140） | 开工前会议（在作业地点）；监督检查，新承包商查得更勤；发现不安全立即叫停；任务变化要停工、重新评估（scope creep）；定期评审会 |
-| **5. 完工后**（p141–142） | 评价表现，记入**合格承包商名单**，好的留用，差的移除 |
+| **1. 预选**（p128–131） | 类似工作经验和业绩；核实推荐；关键人员资质；培训记录（名字要和干活的人对得上）；安全方针（董事签字、有日期、不是通用模板）；近几年事故统计（零事故反而可疑）；**针对本作业**的风险评估和安全作业制度；执法记录；认证；保险；分包商管理；设备检查维护记录；资源是否足够 |
+| **2. 计划**（p132–133） | 承包商先到现场查看 → 双方商定 RAMS；客户提供已知危害；识别交叉作业点 |
+| **3. 入场**（p133–134） | 针对本现场的入职培训；签到签出；指定联系人；用屏障和标牌控制进入作业区；提供存放和废物处理的地方；未经授权不开工，高风险作业用作业许可；设备隔离 |
+| **4. 施工中**（p134–140） | 开工前会议；监督检查，新承包商查得更勤；不安全立即叫停；任务变化要停工、重新评估（*scope creep*）；定期评审 |
+| **5. 完工后**（p141–142） | 评价表现，记入 *approved contractor list* |
 
-#### ⭐⭐ 场景里常见的失分证据
-- 只看最低价
-- 收到 RAMS 直接归档，没看（钢结构倒塌案例，p136–139）
-- 没有隔离区；为赶工期让高风险作业同时进行
+#### ⭐⭐ 案例：钢结构倒塌致死（p136–139）
+客户为赶工期，让钢结构安装和地基压实在同一地点同一天进行，没有隔离；工人在未固定的钢柱旁三米处用振动压实机，钢柱倒下压死了他。调查发现：地脚螺栓松到用手能动，客户从没检查过；客户收到承包商的 RAMS 直接归档，没看（RAMS 要求未完成的钢结构周围设 15 米隔离区）。客户被罚 £200,000。
 
-#### ⚠️ 易错
-- 评价题（comment on the effectiveness）正反两面都写：做了入职培训、查了保险，就是正面的点
-- positive aspects 只写做得好的
+### 易错点
 
-#### 答题句
-- *The client checked the contractor's insurance and references, which is a positive step in assessing competence.*
-- *However, the client did not review the method statement, so the unsafe lifting method was not identified before work started.*
-- *Any change to the planned work should trigger a new risk assessment, and the contractor's performance should be recorded on the approved contractor list.*
+1. **问「管理」就不写「选择」。** 考官说有人把咖啡馆题写成了承包商的选择和认证。（官方考官反馈 Task 1）
+2. **要推断场景没明说的事。** 例如 SM 没告诉员工有承包商来；没考虑营业中修机器的风险。（官方考官反馈 Task 1）
+3. **把监督交给员工，还要问这个员工有没有能力监督。**（官方考官反馈 Task 1）
+4. **收到 RAMS 不看，等于没有。**（p137 案例）
+5. **评价题正反两面都写**；问 positive aspects 只写做得好的。（p140 例题）
+
+### 练习题
+
+#### Q1 ⭐⭐⭐ *What was ineffective about how the SM managed the contractor while on site at the café? (10)*（官方考官反馈 Task 1）
+
+**场景：** 官方考官反馈的咖啡馆（场景见 3.4 Q1）。补充：老板检查后发现咖啡机的压力系统（产生蒸汽）有故障，让员工停用并挂了「故障」牌，再约了厂家来修。承包商到店时，SM 正在和你说搬桌椅的事；承包商告诉柜台员工自己是来修机器的，员工没想到有人来，也不知道修什么，去问 SM，SM 说太忙，让员工自己去监督。员工回到柜台，告诉承包商 SM 忙，可以开工了。承包商说以前在这里修过咖啡机，熟悉布局。
+
+**问什么：** SM 对**现场承包商的管理**哪里不到位。只写管理，不写选择。
+
+**涉及哪些方面：**
+- 入场和施工中的管理：1.10 Pre-selection and Management of Contractors，p133–140
+- 发包方的义务：1.9 How Clients and Contractors Should Work Together，p111–115
+
+**怎么写：** SM 做了什么或没做什么 → 违反了哪项管理要求 → 会有什么风险。可以推断场景没明说的事。
+
+**示范：**
+1. *The SM did not supervise the contractor, even though the owner had asked them to.*
+2. *The SM delegated supervision to a worker who was busy serving customers and had not been told the contractor was coming.*
+3. *The worker had no knowledge of the fault, so was not competent to supervise the repair.*
+4. *The SM did not tell the workers on shift that a contractor would be on site, so nobody was prepared.*
+5. *The contractor was not told about the pressure system fault, so they did not have the information they needed.*
+6. *The contractor was not given a site induction or told about current hazards, such as the extra tables and crowded walkways.*
+7. *The contractor was allowed to start without anyone checking their method of work or risk assessment.*
+8. *The SM did not consider the risks of repairing a pressurised machine while the café was full of customers.*
+9. *The work area was not separated from customers and workers.*
+10. *The SM relied on the contractor having worked there before, instead of checking current conditions.*
+11. *Nobody was nominated as the contact person for the contractor while they were on site.*
+12. *Nobody checked the machine was safe to use when the repair was finished.*
+
+#### Q2 ⭐⭐ *Comment on the effectiveness of the client's management of contractors on the warehouse construction site.*（教材 p136–139 案例；同类：*With reference to the scenario, explain how the organisation could improve its management of contractors. (10)*，p131）
+
+**场景：** 见上面考试重点里的钢结构倒塌案例。
+
+**问什么：** 评价客户对承包商的**管理**，按阶段写。
+
+**涉及哪些方面：**
+- 计划、入场、施工中的管理：1.10 Pre-selection and Management of Contractors，p132–140
+- 教材的分析：1.10，p137–139
+
+**怎么写：** 阶段 → 客户做了什么或没做什么 → 后果。
+
+**示范：**
+1. *Planning: the client filed the steel contractor's RAMS without reading them, so the 15-metre exclusion zone was missed.*
+2. *Planning: the client did not identify where the two contractors' work would overlap.*
+3. *Planning: the schedule put vibratory compaction next to unsupported steelwork to save time.*
+4. *Coordination: no barriers, tape or signs separated the two workforces.*
+5. *Coordination: the client did not recognise that vibration from the compactor could destabilise the steel column.*
+6. *Ongoing management: the client never inspected the anchor bolts, which could be moved by hand.*
+7. *Ongoing management: the client did not check that the contractor followed its own RAMS.*
+8. *Ongoing management: the client did not stop the unsafe work when a worker was operating beneath unsupported steel.*
+
+#### Q3 ⭐⭐ *Based on the scenario only, comment on the effectiveness of the organisation's process for selecting competent contractors. (10)*（教材 p129 例题）
+
+**问什么：** 只用场景，评价**选择**承包商的过程，正反两面都写。教材没给场景。
+
+**涉及哪些方面：** 预选：1.10 Pre-selection and Management of Contractors，p128–131
+
+**怎么写：** 场景里查了什么（保险、推荐、资质、事故记录、针对本作业的风险评估）→ 查得够不够（只看价格？培训记录对不上人？方针是通用模板？）→ 所以有效还是无效。
+
+#### Q4 ⭐⭐ *Comment on the positive aspects of the organisation's management of the contractor. (10)*（教材 p140 例题）
+
+**问什么：** 只写**做得好的**管理措施。教材没给场景。
+
+**涉及哪些方面：** 入场、施工中、完工后：1.10 Pre-selection and Management of Contractors，p133–142
+
+**怎么写：** 场景里做得好的一件事 → 起什么作用。可以参考 p136 正面例子：客户的设施经理和承包商的现场主管每天早上一起巡查，找出施工和客户生产之间的交叉危害。
 
 ### 视频练习截图
 
 ![1.10 视频总结：各阶段要做的事](img/1.10-contractor-tasks-by-stage.png)
 
-> 视频总结要点（按阶段）：
-> - **开工前 · 选承包商**：查保险（insurances）、查以往经验、查资质（qualifications）、查事故记录（accident history）。
-> - **开工前 · 计划**：开工作计划会议（job planning meeting）、商定发包方提供哪些支持。
-> - **施工中 · 管理**：入职培训（induction）、开工前会议（pre-start meetings）、监督检查（monitoring & inspections）、指定联系人（nominated contact）。
-> - **完工后**：评价工作质量和安全表现 → 记入合格承包商名单。
-
-### 我的题目和案例
-
-#### Q:With reference to the scenario, comment on the effectiveness of the organisation’s process for selecting competent contractors. (10)
-
-#### Q:What checks do you do on your contractors to ensure they are competent? Are you sure these checks work in practice?
-
-#### Q:What monitoring do you carry out on contractor behaviour while they are doing work on your behalf?
-
-#### Case Study
-
-> What Happened?
-> - A construction company was fined following the death of a worker.The deceased worker was employed as a groundworker by a subcontractor to work on a construction site. He was using a machine to compact hardcore next to the area where a steel frame was being erected. The frame fell onto the worker, causing fatal injuries.
-
-> The Prosecution:
-> -The subsequent enforcement agency investigation found serious safety failings in the way in which the company had managed the project. The anchor bolts of the steelwork were so poorly installed that they could be moved by hand. They had not been properly checked.The company had failed to review the risk assessments and method statements submitted by the subcontractor for the work and had failed to establish and maintain an exclusion zone around the steelwork while erection was being carried out.
-
-> The Sentence:
-> -The company was fined the equivalent of $255,000 for failing to ensure the health and safety of nonemployees
-
 # ELEMENT 2 HOW & WHAT
 
 ## 2.1 The Basics of Management Systems（教材 p146–148）
 
+**大纲：** *Identify the key components of a health and safety management system, ISO 45001 and ILO-OSH 2001*（这一课是基础，很少单独考，PDCA 题都要用到）
+
 ### 考试重点
 
-**大纲：** 识别安全管理体系的关键组成部分（Identify the key components of a health and safety management system, ISO 45001 and ILO-OSH 2001）。这一课是基础，答题时很少单独考。
+#### ⭐⭐ PDCA（p146–148）
+- *management system*：组织用来管理业务、达到目标的**相互关联的各部分**（p146）
+- *Plan*（计划）→ *Do*（执行）→ *Check*（检查是否有效）→ *Act*（调整或保持）
+- PDCA 自带 *continual improvement*（持续改进）和 *leadership*（领导定目标、给资源）
+- 用 PDCA 本身就是好的管理，管理体系不是孤立的东西（p146）
 
-#### ⭐⭐ 必背
-- **管理体系的定义**（p146）：组织管理业务中**相互关联的各部分**，以达到目标的方式
-- **PDCA**（p146–148）：Plan 计划 → Do 执行 → Check 检查是否有效 → Act 调整或保持
-- PDCA 自带两样东西：**持续改进**；**领导**定目标、给资源
-- 管理体系不应看成孤立的东西，用 PDCA 本身就是好的管理（p146）
-
-#### ⭐⭐ 两种体系的区别
+#### ⭐⭐ ILO-OSH 2001 和 ISO 45001 的区别（p147）
 
 | | ILO-OSH 2001 | ISO 45001:2018 |
 |---|---|---|
-| 性质 | 指南（guidelines），实用建议 | 标准（standard） |
-| 约束力 | 不具约束力，不取代国家法律 | 自愿采用 |
-| 认证 | **不能认证** | 可由外部机构审核，**可以认证** |
-| 共同点 | 都遵循 PDCA | |
+| 性质 | *guidelines*（指南），实用建议 | *standard*（标准） |
+| 约束力 | *not binding*，不取代法律 | 自愿采用 |
+| 认证 | 指南，用来建立自己的体系 | *You can become certified to this standard*：外部机构审核，**可以认证** |
+| 共同点 | 都按 PDCA | |
 
-#### ⭐ 评价题可用的一句话（p147 Will's Insights）
-文件写得再好也不够，还需要：重视安全的领导、知道自己在做什么的员工、信任与协作的文化。场景里「体系很完整但还是出事」就用这个分析。
+#### ⭐ 文件不等于体系（p147 Will's Insights）
+写得再好的文件也不够，还要有重视安全的领导、有能力的员工、互相信任的文化。场景里「文件齐全，还是出事」就用这一点。
 
-#### 答题句
-- *All management systems follow the Plan-Do-Check-Act cycle, which builds in continual improvement.*
-- *Even a well-documented system will fail without committed leaders, competent workers and a culture of trust.*
+### 易错点
+
+1. **ILO-OSH 是指南，ISO 45001 是可以认证的标准**，两者不要混。ILO-OSH *not binding, nor do they replace … laws*；ISO 45001 *You can become certified*。（p147）
+2. **体系文件齐全，不代表执行到位。** 评价题要看场景里实际有没有做。（p147）
 
 ## 2.2 ILO-OSH 2001（教材 p149–168）
 
+**大纲：** *Identify the key components of a health and safety management system, ISO 45001 and ILO-OSH 2001*
+
 ### 考试重点
 
-**大纲：** 识别安全管理体系的关键组成部分（ILO-OSH 2001）。
-
-**常考问法：**
-- 按 PDCA 或 ILO-OSH 要素归类、评价（视频练习 Harborough、Rivermount）
-- 某个要素具体要做什么（官方样卷：Task 2 调查险兆 → p163；Task 3 方针落实 → p151–152；Task 4 协商 → p152、p156）
-
-#### ⭐⭐⭐ 5 个要素和 PDCA 的对应（p150）
+#### ⭐⭐⭐ 5 个要素和 PDCA（p150）
 
 | ILO-OSH 要素 | PDCA |
 |---|---|
-| Policy 方针 | Plan |
-| Organising 组织 | Do |
-| Planning and implementation 策划和实施 | Plan + Do |
-| Evaluation 评价 | Check |
-| Action for improvement 改进 | Act |
-| 中心：**Audit** 审核 | Check |
+| *Policy* 方针 | Plan |
+| *Organising* 组织 | Do |
+| *Planning and implementation* 策划和实施 | Plan + Do |
+| *Evaluation* 评价 | Check |
+| *Action for improvement* 改进 | Act |
+| 中心：*Audit* 审核 | Check |
 
-#### ⭐⭐⭐ 每个要素要做什么
+#### ⭐⭐⭐ 每个要素具体要做什么
 
 **1. Policy**（p151–152）
-- 与员工或员工代表**协商**后书面制定
-- 针对本组织；简洁清楚；由最高负责人**签名并注明日期**；传达到位；定期回顾；适当时对外共享
-- 4 项最低承诺：预防伤害和疾病；遵守法律；**协商并让员工参与**；持续改进
-- 与其他管理体系兼容或融合
-- 员工参与：被协商、被告知、被培训；有时间和资源参与；通过安全代表或委员会代表员工
+- *in consultation with workers*：和员工或员工代表协商后书面制定
+- 针对本组织；简洁清楚；*signed and dated by the most senior accountable person*；传达到位；定期回顾
+- 4 项最低承诺：预防伤害和疾病；遵守法律；*consultation and participation of workers*；持续改进
+- 员工参与：被协商、被告知、被培训；有时间和资源参与；通过安全代表或委员会
 
 **2. Organising**（p156–157）
 - 雇主负总责；高层领导看得见；直线经理对自己区域负责
-- 角色明确并传达；监督有效；资源充足；员工能参加安全委员会
-- 能力与培训：覆盖所有层级；由有能力的人授课；入职和复训；**免费**、最好在工作时间内；**检查学员是否理解**
-- 文件和记录：方针、职责、危害和控制、程序；事故报告、健康监护、监测和审核结果
-- 沟通：接收和回应内外部沟通；鼓励员工反馈
+- 角色明确并传达；监督有效；资源充足
+- *competence and training*：覆盖所有层级；由有能力的人授课；入职和复训；**免费**、最好在工作时间；*checking that participants have understood*
+- *documentation*：方针、职责、危害和控制、程序；事故报告、健康监护、监测和审核结果
+- *communication*：接收和回应内外部沟通；鼓励员工反馈
 
 **3. Planning and implementation**（p158–161）
-- **初始评审**：由有能力的人进行，与员工协商；识别法律、危害和风险、现有控制是否充分；结果记录，作为基准
-- 计划：按风险排序的可衡量目标；行动计划（做什么、谁做、何时完成）；资源
-- 控制层级：消除 → 从源头控制 → 安全作业制度和行政措施 → PPE（免费）
-- 变更管理：实施前评估、协商、培训
-- 应急：急救、消防、疏散；定期培训和演练
-- 采购和承包：设备材料符合安全要求；承包商达到同等标准
+- *initial review*：由有能力的人进行，和员工协商；识别法律、危害和风险、现有控制是否充分；结果记录，作为基准
+- 按风险排序的可衡量目标；行动计划（做什么、谁做、何时完成）；资源
+- *hierarchy of controls*：消除 → 从源头控制 → 安全作业制度和行政措施 → PPE（免费）
+- *management of change*：实施前评估、协商、培训
+- *emergency prevention, preparedness and response*：急救、消防、疏散；定期培训和演练
+- *procurement and contracting*：设备材料符合安全要求；承包商达到同等标准
 
 **4. Evaluation**（p162–165）
-- 绩效衡量：定性和定量都用
-- **主动监测**（伤害发生前）：检查、环境监测、健康监护、核实守法
-- **被动监测**（伤害发生后）：报告和调查伤害、疾病、事件、险兆；被动数据不能是唯一的衡量手段
-- **调查**：所有伤害、疾病和险兆都要调查；找直接、间接、根本原因；**不追责**；有员工参与；结果反馈给管理层和员工
-- **审核**：正式、独立；结果和员工代表讨论
-- **管理评审**：最高负责人按计划间隔进行
+- *active monitoring*（伤害发生前）：检查、环境监测、健康监护、核实守法
+- *reactive monitoring*（伤害发生后）：报告和调查伤害、疾病、事件、险兆；被动数据不能是唯一的衡量手段
+- *investigation*：*All work-related injuries, diseases, and near misses should be investigated … The purpose is not to assign blame*；找直接、间接、根本原因（p163）
+- *audit*：正式、独立；结果和员工代表讨论
+- *management review*：*The most senior accountable person should conduct reviews at planned intervals*（p165）
 
 **5. Action for improvement**（p166–168）
-- **纠正措施**（消除已发生问题的原因）+ **预防措施**（防止潜在问题）
+- *corrective action*（消除已发生问题的原因）+ *preventive action*（防止潜在问题）
 - 按控制层级排优先；检查有效性；记录
 - 持续改进的来源：目标进展、监测和调查、审核和评审、员工建议、新法规新技术
 
-#### ⭐⭐ 归类题的两条规则（视频练习）
-- 看**这件事起什么作用**，不看发生的先后
-- 同样叫 review：查绩效、找问题 → Check；为了继续改进、定新目标 → Act 或 Plan
-
 #### ⭐⭐ 案例：Hull 市议会（p153–154）
-方针承诺「充足的资金和物质资源」，实际却嫌 $31 的防滑靴太贵 → 3 年 11 起冰面摔倒，员工重伤，罚款 $234,000，另加费用 $55,000 多。考点：方针要落实；同类事故反复发生却不采取预防措施。
+方针承诺 *adequate financial and physical resources*，实际却嫌 $31 的防滑靴太贵 → 3 年 11 起冰面摔倒，一名员工重伤，罚款 $234,000，另付费用 $55,000 多。考点：方针要落实；同类事故反复发生却没有预防措施。
 
-#### 答题句
-- *The policy should be written in consultation with workers, signed and dated by the most senior accountable person, and communicated to everyone.*
-- *Reactive data should never be the only measure of performance; active monitoring should check controls before harm occurs.*
-- *Investigations should identify failings in the management system rather than assign blame.*
+### 易错点
+
+1. **归类看这件事起什么作用，不看发生的先后。** Rivermount 场景是先整改、后定目标的，但定目标还是 Plan。（视频练习）
+2. **同样叫 review，用途不同，归类就不同。** 查绩效、找问题 → Check；为了定新目标、继续改进 → Plan 或 Act。Harborough 董事会每年审查健康监护数据，是为了定新目标和降险计划，所以归 **Plan**。（视频练习）
+3. **普通例会不是 management review。** 管理评审要由最高负责人按计划进行；主管在例会上汇报进展，只能写成「检查目标进展」。（p165；Mock 2 NorthBridge 错题，见 mock_exams.md）
+4. **调查不是为了追责**，是为了找体系的漏洞。（p163）
+
+### 练习题
+
+#### Q1 ⭐⭐ *Which part of the PDCA cycle does each of the following actions belong to?*（视频练习 Rivermount）
+
+**场景：** Rivermount Catering Services 为几家大公司提供现场餐饮，其中一个厨房最近常有轻微烫伤、滑倒，卫生标准也不稳定。客户的安全顾问来过以后，公司开始收紧安排：厨房主管每天班前简报、抽查；经理安排刀具使用复训，给备餐员工发了新的防滑鞋。几周后再检查，滑倒少了，但员工承认热油溅出还很常见，事故记录显示有伤没报。高层决定进一步调查，审查了厨房的整体安全绩效，发现几台旧炸锅没有防溅罩，清洁剂放得离备餐区太近。和组长协商后，公司定了新一年的安全目标，并为设备升级编了预算。最后，为了让改进持续下去，公司和客户的设施团队约定每季度联合评审一次。
+
+**问什么：** 把场景里的每件事**归到 PDCA 的一个部分**。
+
+**涉及哪些方面：**
+- ILO-OSH 5 个要素和 PDCA：2.2 ILO-OSH 2001，p150
+- 主动和被动监测：2.2 ILO-OSH 2001，p162–163
+- ISO 45001 条款和 PDCA：2.3 ISO45001 - An International H&S Management System Standard，p170–171
+
+**怎么写：** 一件事 → 它起什么作用 → 归哪一部分。
+
+**示范：**
+- *Plan: the company agreed new safety targets for the year after consulting team leaders, and budgeted for equipment upgrades.*
+- *Do: supervisors gave daily briefings and spot checks, managers arranged refresher training on knife handling, and slip-resistant footwear was provided.*
+- *Check: the kitchen was re-inspected, accident records were reviewed and showed under-reporting, and the review found fryers without splash guards and chemicals stored too close to food.*
+- *Act: a quarterly joint review with the client's facilities team was scheduled to track improvements and make further changes.*
+
+#### Q2 ⭐ *Consider your own organisation's health and safety policy. How does your organisation "live out" its policy in real life?*（教材 p154，Hull 案例后的思考题）
+
+**问什么：** 方针里的承诺，在实际工作中有没有做到。
+
+**涉及哪些方面：**
+- 方针要在决策中执行：2.5 The General Statement of Policy，p209–210
+- Hull 案例：2.2 ILO-OSH 2001，p153–154
+
+**怎么写：** 拿方针里的一句承诺 → 找实际做到或没做到的事。Hull 的例子：承诺 *adequate financial and physical resources* → 实际嫌 $31 的靴子太贵 → 没做到。官方样卷 Task 3（见 2.5 Q1）考的就是这个思路。
 
 ### 视频练习截图
 
@@ -786,116 +1087,109 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 
 ![2.2 视频练习：Harborough 归类答案（Plan / Do）](img/2.2-quiz-harborough-pdca-answers.png)
 
-> 视频练习要点（Harborough）：
-> - **Plan**：初始评审（initial review）、审查健康数据（reviewed health data）、更新安全方针、设定清晰的目标
-> - **Do**：培训矩阵（training matrix）、主管复训、承包商管理制度、应急演练、每月安全简报
-> - ⚠️ 董事会每年审查健康监护数据，答案归到 **Plan**，因为它的用途是**定新目标和降险计划**，不是检查绩效。
-
 ![2.2 视频练习：Rivermount 场景](img/2.2-quiz-rivermount-scenario.png)
 
 ![2.2 视频练习：Rivermount 归类答案（PDCA）](img/2.2-quiz-rivermount-pdca-answers.png)
 
-> 视频练习要点（Rivermount）：
-> - **Plan**：设定新的安全目标、编列设备升级预算
-> - **Do**：刀具使用复训、给厨房员工发防滑鞋、主管每日简报和抽查（spot checks）
-> - **Check**：审查事故数据，发现漏报；检查发现旧炸锅缺少防溅罩（splash guards）
-> - **Act**：每季度和客户的设施团队联合评审，跟踪改进、继续调整
-> - ⚠️ 场景是先整改（Do）、后定目标（Plan）的，说明归类看**这件事起什么作用**，不看发生的先后。
-> - ⚠️ 同样叫 review：查绩效、找问题的归 **Check**；为了继续改进而定期评审的归 **Act**。
-
-### 我的题目和案例
-
-#### Case Study
-
-> Read how trying to save $6 on a pair of safety shoes cost Hull City Council, UK $291,000...
-> Hull City Council’s Health and Safety Policy
-> Their health and safety policy is freely available online. It says, “The Council is committed to supporting this Health and Safety policy by ensuring the (...) provision of adequate financial and physical resources.”It also says managers are responsible for “Keeping themselves informed of all accidents and incidents that occur (ensuring that they are reported and documented), undertaking appropriate levels of investigation and implementing preventative measures to avoid a reoccurrence
-> What Happened?
-> In 2018, cash-strapped Hull City Council was fined $234,000, and ordered to pay more than $55,000 costs,for failing to protect a member of staff who was seriously injured when he slipped on the ice rink at Hull Arena.The customer service assistant, who had worked for the council for 20 years, was knocked unconscious and suffered a head injury and three broken ribs when he fell on the ice with a “horrible thud”, on August 30th,2014, Hull Crown Court heard.When he came around, he was bleeding and having “a lot of trouble breathing”. He was taken to hospital andhad to sleep in a chair for five to six weeks afterwards because he could not lie down.
-> A History of Similar Incidents
-> The same man, who had worked at the arena for eight years, suffered a groin injury and bruised ribs in a fall on the ice six months earlier and had been off work for three weeks. His later fall in August was one of 11 similar accidents on the ice in three years.He said he had only been provided with “normal” safety boots or shoes and staff often slipped or fell.He said: “People had their own methods of trying not to slip on the ice. Some shuffled along[拖着脚走、蹒跚而行], some took small steps. We use our common sense. There were no instructions given, and no footwear provided, which would have given extra protection against slipping when working on the ice.”He also said: “I have seen many people slip on the ice, but they would get up quickly and say they were OK as they were embarrassed.”
-> $31 safety boots were ‘too expensive’
-> The court heard that before the most serious accident, another member of staff had been asked to look for suitable safety footwear for all arena staff, but the cheapest pair he could find were $31 and an area manager said they were “too expensive”.He was told to look for some costing $25, but “couldn’t find any” at that price and was “wearing his own shoes”. Other staff were said to have worn “trainers”.And this highlights the problem with setting departmental budgets for safety equipment!
-
-#### Q:Consider your own organisation’s health and safety policy. How does your organisation “live out” its policy in real life?
-
 ## 2.3 ISO45001 - An International H&S Management System Standard（教材 p169–186）
+
+**大纲：** *Identify the key components of a health and safety management system, ISO 45001 and ILO-OSH 2001*
 
 ### 考试重点
 
-**大纲：** 识别安全管理体系的关键组成部分（ISO 45001）。
-
-**常考问法：**
-- 按 PDCA 评价一个体系的改进或衰退（Mock 2 NorthBridge，Northwood 案例）
-- ISO 45001 条款归入 PDCA
-
-#### ⭐⭐⭐ 条款和 PDCA 的对应（p170–171）
+#### ⭐⭐⭐ 条款和 PDCA（p170–182）
 
 | 条款 | PDCA | 主要内容 |
 |---|---|---|
-| 4 组织背景 | 基础 | 了解内外部因素和相关方的需求（p172） |
-| 5 领导力和员工参与 | 中心 | 方针由最高管理层建立；领导承诺看得见；职责明确；**鼓励员工参与**（p173–174） |
-| 6 策划 | **Plan** | 识别危害、风险和机会；法规清单；可衡量的目标；计划行动（p174–175） |
-| 7 支持 | **Do** | 资源；能力（能实际应用）；意识；双向沟通；文件（p176–177） |
-| 8 运行 | **Do** | 安全作业制度；控制层级；变更管理；**采购和承包商**；应急（p178–179） |
-| 9 绩效评价 | **Check** | 监测和测量；合规评价；内部审核；管理评审（p180–181） |
-| 10 改进 | **Act** | 不符合项 → 调查 → 纠正措施 → 验证有效 → 分享；主动找改进机会（p182） |
+| 4 *Context of the organisation* | 基础 | 内外部因素、相关方的需求（p172） |
+| 5 *Leadership and worker participation* | 中心 | 最高管理层建立方针；领导承诺看得见；职责明确；鼓励员工参与（p173–174） |
+| 6 *Planning* | **Plan** | 识别危害、风险和机会；*legal register* 法规清单；可衡量的目标；计划行动（p174–175） |
+| 7 *Support* | **Do** | 资源；能力（能实际应用）；意识；双向沟通；文件（p176–177） |
+| 8 *Operation* | **Do** | 安全作业制度；控制层级；变更管理；采购和承包商；应急（p178–179） |
+| 9 *Performance evaluation* | **Check** | 监测和测量；合规评价；内部审核；管理评审（p180–181） |
+| 10 *Improvement* | **Act** | 不符合项 → 调查 → 纠正措施 → 验证有效 → 分享；主动找改进机会（p182） |
 
-- 策划和运行的区别：条款 6 定方向（战略），条款 8 去执行（操作）
-- 改进**完成**的条件：措施已实施并固化；**有效性已确认**；经验已推广（p182）
+- 条款 6 定方向（战略），条款 8 去执行（操作）
+- 改进**完成**的条件：措施已实施并固化；*effectiveness confirmed*；经验已推广（p182）
 
-#### ⭐⭐⭐ 按 PDCA 评价的写法
-1. 每个部分都要有点，按分值分配（Mock 2：Plan 3、Do 5、Check 2、Act 2）
-2. 每点：场景事实 → 属于哪部分 → 起什么作用
-3. 衰退的例子（Northwood，p183–186）：
-   - Plan 失效：新设备不做风险评估、不更新法规清单、只有产量目标
-   - Do 失效：冻结培训预算、找最便宜的承包商、拆防护罩
-   - Check 失效：停了检查、险兆没人分析、取消内审
-   - Act 失效：没有纠正措施
+#### ⭐⭐⭐ 按 PDCA 评价体系改进或衰退（p183–186 Northwood 案例）
+- Plan 失效：新设备不做风险评估；不更新法规清单；只有产量目标
+- Do 失效：冻结培训预算；班前会改成没人看的邮件；找最便宜的承包商、不审查不入职；拆防护罩
+- Check 失效：停了检查；险兆报告堆着没人分析；取消内审；管理评审无限期推迟
+- Act 失效：没有纠正措施
 
 #### ⭐⭐ ISO 45001 的性质（p169–171）
 - 国际标准，2018 年取代 OHSAS 18001
 - **法律不强制**；实施了不等于守法
 - HSE 提醒：可能过于官僚，对某些组织不相称
 
-#### ⚠️ 易错
-- **管理评审**和**事故调查**：ISO 45001 归 Check，HSG65 归 Act（p181–183），答题写明按哪个模型
-- 场景只说设定了目标，不能写目标已经达到
+### 易错点
 
-#### 答题句
-- *ISO 45001 is a voluntary standard; implementing it does not by itself prove that an organisation is legally compliant.*
-- *Under ISO 45001, planning sets the direction, while operational planning and control puts it into action.*
-- *Improvement is only complete when the effectiveness of corrective actions has been confirmed and lessons have been shared.*
+1. **管理评审和事故调查归哪一部分，要写明按哪个模型。** ISO 45001 归 Check（条款 9），HSG65 归 Act。视频 GreenBuild 题把调查险兆归 Act。（p181–183；视频练习）
+2. **计划和执行要分开。** 「维护计划」「培训矩阵」是定好要做什么，归 Plan；真正去维护、去培训才是 Do。（视频练习）
+3. **一点只讲一件事。** 「制定了方针」和「董事会签署了方针」是两个点，签署要单独说它体现了高层承诺。（p199；Mock 2 NorthBridge 错题，见 mock_exams.md）
+4. **只用场景时，后半句也不能加场景没有的事。** 场景只说设定了目标，不能写「目标已经达到」「资源已经充足」。（Mock 2 NorthBridge 错题，见 mock_exams.md）
+5. **每个部分都要写到**，按分值分配点数。（Mock 2 NorthBridge：Plan 3、Do 5、Check 2、Act 2）
+
+### 练习题
+
+#### Q1 ⭐⭐⭐ *Using the PDCA cycle, comment on how the health and safety management system at Northwood deteriorated under the new management.*（教材 p183–186 案例；Mock 2 NorthBridge 是同一类题，方向相反）
+
+**场景：** Northwood 精密工程原来的管理层很重视安全：每年定可衡量的安全目标，法规清单随时更新，新机器安装前都做危害识别；培训预算充足，每周班前会双向沟通，只用审查过的承包商；即使慢一点也严格按安全作业制度；主管每周检查，外部顾问每年内审，董事会每季度做管理评审；出了险兆马上纠正。被一家激进的投资公司收购后，新管理层要求降成本、产量提高 30%：冻结培训预算；班前会换成每月一封没人有空看的邮件；新激光切割机不做风险评估就投产，也不再查法规清单；维修找最便宜的本地承包商，不查资质、不做入场培训；操作工为赶产量绕过防护罩，主管装作没看见；每月检查因为主管「太忙」悄悄停了；年度内审为省顾问费取消；险兆报告堆在系统里没人分析；季度管理评审无限期推迟，最后发生了严重的机械卷入事故。
+
+**问什么：** 按 Plan、Do、Check、Act **逐个说明**体系哪里变差了。
+
+**涉及哪些方面：**
+- ISO 45001 条款和 PDCA：2.3 ISO45001 - An International H&S Management System Standard，p170–182
+- 控制层级和安全作业制度：2.2 ILO-OSH 2001，p159
+- 承包商的选择和管理：1.10 Pre-selection and Management of Contractors，p125–142
+
+**怎么写：** 场景里的变化 → 属于哪部分 → 体系失去了什么作用。每部分至少两点。
+
+**示范：**
+1. *Plan: the new laser-cutting machine was installed without a risk assessment, so its hazards were never identified.*
+2. *Plan: the legal register was no longer checked, so the company could not know whether it met machinery regulations.*
+3. *Plan: safety objectives were replaced by production targets, so there was nothing to measure safety performance against.*
+4. *Do: the training budget was frozen, which reduced workers' competence.*
+5. *Do: weekly toolbox talks were replaced by a monthly email that workers rarely read, so two-way communication was lost.*
+6. *Do: the cheapest contractors were hired without checking their safety credentials or giving site inductions.*
+7. *Do: operators bypassed machine guards and supervisors ignored it, so safe systems of work were no longer followed.*
+8. *Check: monthly inspections were dropped and near-miss reports were filed without analysis, so management could not tell whether controls were working.*
+9. *Check: the internal audit was cancelled and quarterly management reviews were postponed, removing independent and senior checks on the system.*
+10. *Act: because near misses and reviews were ignored, no corrective action was taken to fix root causes before the entanglement accident.*
+
+#### Q2 ⭐⭐ *What should Musa do to better demonstrate his leadership commitment to H&S?*（Element 2 QUIZ 第 2 题，原题是选择题，已做对；对应 ISO 45001 条款 5）
+
+**场景：** Greenline 包装公司最近安全表现下滑，事故报告和工人投诉都多了。董事 Musa 想拿 ISO 45001 认证，主要为了接新合同。他很少参与安全，认为那是安全经理 Samira 的事。方针是他批准的，但几年没审查；方针贴在厂里几个地方，他却很少直接和员工谈安全，安全会议、检查、和员工沟通都交给 Samira。员工被鼓励报告事故，但很多人怕被处分，因为以前报告过的人有时被处分了，而不是得到改进。Musa 只盯产量，Samira 多次申请更新安全设备和复训的经费，他都不愿批。他不参加风险评估、绩效评审和事故调查，很少去车间，也不参加 Samira 成立的安全委员会。
+
+**问什么：** Musa 作为董事，应该**怎样**表现出领导承诺。
+
+**涉及哪些方面：**
+- 领导力和员工参与：2.3 ISO45001 - An International H&S Management System Standard，p173–174
+- 高层怎样展示承诺：1.7 How Top Management Can Demonstrate Commitment，p89；3.2 Management Commitment and Leadership Involvement，p279、p282
+- 可以下放任务，不能下放问责：2.6 Roles and Responsibilities of People Within the Organisation，p220–223
+
+**怎么写：** 他没做的事 → 应该怎么做 → 员工能看到什么。
+
+**示范：**
+1. *Musa should visit the production floor regularly and talk to workers about health and safety, so that his commitment is visible.*
+2. *He should attend the health and safety committee meetings, so that workers feel their concerns are taken seriously.*
+3. *He should approve funding for updated safety equipment and refresher training, rather than treating it as secondary to production.*
+4. *He should take part in risk assessments, incident investigations and performance reviews, showing he is personally accountable.*
+5. *He should make sure workers can report incidents without fear of discipline, so that problems are reported and fixed.*
+6. *He should review the policy, which has not been reviewed for several years.*
 
 ### 视频练习截图
 
 ![2.3 视频练习：17 项管理活动归入 PDCA](img/2.3-quiz-pdca-sort-17-items.png)
 
-> 视频练习要点（17 项归类）：
-> - **Plan**：维护计划（maintenance schedules）、安全方针、明确的角色和职责、培训矩阵（training matrices）、目标
-> - **Do**：培训、监督、沟通、执行规定（enforcement）、提供设备
-> - **Check**：检查（inspections）、审核、调查、事故报告
-> - **Act**：吸取教训、决定改进措施、评审绩效（review performance）
-> - ⚠️ 「维护计划」「培训矩阵」是**定好要做什么**，归 Plan；真正去维护、去培训才是 Do。
-
 ![2.3 视频练习：BrightBuild 场景](img/2.3-quiz-brightbuild-scenario.png)
 
 ![2.3 视频练习：BrightBuild 归类答案（Plan / Do）](img/2.3-quiz-brightbuild-pdca-answers.png)
 
-> 视频练习要点（BrightBuild）：
-> - **Plan**：识别现场主要危害和风险、建立法规清单（legal register）、设定减少事故的明确目标
-> - **Do**：为安全设备提供资源、每日班前简报、安全带和脚手架使用培训、建立记录和传达安全信息的程序
-
 ![2.3 视频练习：GreenBuild 场景](img/2.3-quiz-greenbuild-scenario.png)
 
 ![2.3 视频练习：GreenBuild 归类答案（PDCA）](img/2.3-quiz-greenbuild-pdca-answers.png)
-
-> 视频练习要点（GreenBuild）：
-> - **Plan**：识别高处作业和石棉危害、设定「零高处坠落」目标、建立法规清单、分配安全职责
-> - **Do**：提供脚手架、安全带和防尘系统；每周简报和隐患上报平台；石棉意识和人工搬运培训；消防和疏散演练
-> - **Check**：安排项目内部审核、现场检查和安全采样、把审核结果交给管理评审
-> - **Act**：调查起重险兆事件、找出分包商监督的缺陷、用吸取的教训持续改进
-> - ⚠️ 视频把「调查险兆事件」归 **Act**，但教材 p182–183 说：ISO 45001 把事故调查放在 **Check**（条款 9），HSG65 放在 **Act**。管理评审也一样：ISO 45001 归 Check（p181），HSG65 归 Act。考试答 PDCA 题时，**写明按哪个模型归类**。
 
 ![2.3 ISO 45001 目录：条款 6–7](img/2.3-iso45001-contents-clause6-7.png)
 
@@ -903,66 +1197,70 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 
 ![2.3 视频练习：ISO 45001 条款归入 PDCA](img/2.3-quiz-clauses-to-pdca.png)
 
-> 视频练习要点（条款 → PDCA）：
-> - **Plan**：条款 6 策划（危害识别和风险评估、目标和实现目标的计划）
-> - **Do**：条款 7 支持、条款 8 运行（包括 8.2 应急准备和响应）
-> - **Check**：条款 9 绩效评价（包括 9.3 管理评审）
-> - **Act**：条款 10 改进
-> - 视频建议考试时把 ISO 45001 目录放在手边，方便判断场景里的做法属于哪个条款。条款 4（组织背景）和 5（领导力和员工参与）不在截图里，教材 p170、p173 把领导力放在 PDCA 的中心。
-
 ## 2.4 Benefits/Limitations of Certified/Informal H&S Management Systems（教材 p187–194）
+
+**大纲：** *Recognise the benefits and limitations of different types of health and safety management systems*
 
 ### 考试重点
 
-**大纲：** 认识不同类型管理体系的好处和局限（Recognise the benefits and limitations of different types of health and safety management systems）。**这一课是大纲直接点名的考点。**
+#### ⭐⭐⭐ 认证体系的好处（p188–190）
+1. **领导和结构：** 领导参与看得见；方针保持更新；职责明确；管理变更
+2. **风险控制：** 风险意识提高；资源分配到位；合规检查；管理承包商；新员工培训更容易
+3. **监测和改进：** 持续改进；主动监测增加；记录和数据分析，发现趋势；定期审核；调查找根本原因
+4. **商业好处：** *tenders*（投标，常是申请认证的首要原因）；降低事故成本；减少停工；守法；相关方信任；声誉、士气、招人
 
-**常考问法：**
-- *You have convened a meeting to persuade senior management to implement a certified ISO 45001 system. What arguments could you use? (10)*（p190）
-- 场景题：这家公司适合认证体系还是非正式体系
+#### ⭐⭐⭐ 认证体系的局限（p191）
+成本（每年复审）；时间和资源；*bureaucracy*、文件过多；*tick-box mentality*（为过审突击补文件）；*false sense of security*；**不保证守法**；对小型低风险企业不相称
 
-#### ⭐⭐⭐ 答题框架：四格表
+#### ⭐⭐ 非正式体系的好处和局限（p193–194）
+- 好处：灵活；省钱（没有认证费）；简单；务实；针对本组织
+- 局限：缺乏可信度（客户和供应链不认可）；做法不统一；法律风险（漏掉法定义务）；*dependence on individuals*；*lack of independent oversight*；没有过审压力，持续改进弱；难以对标
 
-| | 好处 | 局限 |
-|---|---|---|
-| **认证体系**（如 ISO 45001） | 见下（p188–190） | 见下（p191） |
-| **非正式体系**（按 HSG65 自建，不认证） | 见下（p193–194） | 见下（p194） |
+### 易错点
 
-**认证体系的好处**（p188–190，分四组）
-1. 领导和结构：领导参与看得见；方针保持更新；职责明确；管理变更
-2. 风险控制：风险意识提高；资源分配到位；合规检查；管理承包商；新员工培训更容易
-3. 监测和改进：持续改进；主动监测增加；记录和数据分析、发现趋势；定期审核；调查找根本原因
-4. 商业好处：**投标**（常是申请认证的首要原因）；降低事故成本；减少停工；守法；相关方信任；声誉、士气、招人
+1. **不写绝对的说法**：「认证能消除所有事故」「认证保证守法」都是错的。（p191；视频练习 Harbour Joinery）
+2. **认证不保证执行质量。** ClearView 场景：组长为赶时间草草做风险评估，报告了隐患办公室还是乱。（视频练习）
+3. **非正式体系不等于没有体系**，它也可以按 PDCA 做，只是没有第三方认证。（p193）
+4. **读场景时每句都问：这是好处还是局限。** 场景通常两面都写。（视频练习 ClearView）
+5. **非正式体系的「依赖个人」要在场景里找具体的人**：BrightPath 的办公室经理休假时，隐患没人跟进。（视频练习）
 
-**认证体系的局限**（p191）
-- 成本（每年复审）；时间和资源
-- 官僚作风、文件过多
-- **打勾心态**（为过审突击补文件）
-- **虚假的安全感**
-- **不保证守法**
-- 对小型低风险企业不相称
+### 练习题
 
-**非正式体系的好处**（p193–194）
-- 灵活；省钱（没有认证费）；简单；务实；针对本组织
+#### Q1 ⭐⭐⭐ *You have convened a meeting to persuade senior management to implement a certified ISO 45001 OH&S Management System. What arguments could you use to persuade them to do this? (10)* Note: *You should support your answer, where applicable, with relevant information from the scenario.*（教材 p190 例题）
 
-**非正式体系的局限**（p194）
-- 缺乏可信度（客户和供应链不认可）；做法不统一
-- 法律风险（漏掉法定义务）
-- **依赖个别人**；**缺乏独立监督**
-- 持续改进弱，没有过审压力；难以对标
+**场景：** 借用 Element 2 QUIZ 第 3 题的 Evergreen 家具厂。这几年安全表现不好，从轻伤到一起严重的手部受伤（机器防护不足）都有，员工士气下降、缺勤增加，还因违规被罚过几次款。安全经理 Adeola 担心公司没有正式的安全管理体系，想申请 ISO 45001 认证。老板 Tunde 嫌费时费钱，认为是不必要的开支。越来越多的大客户要求供应商有认证的安全体系。
 
-#### ⭐⭐⭐ 说服题的写法
-1. 先承认起步的困难（成本、时间），再说明好处更大
-2. 从好处四组里挑 12 个点，每点结合场景（客户要不要认证、事故多不多、记录全不全）
-3. 参考 mock_exams.md 答题表达库第 8 类
+**问什么：** 用哪些**理由**说服管理层做认证。题目要求结合场景。
 
-#### ⚠️ 易错
-- 不写「认证能消除所有事故」或「认证保证守法」
-- 非正式体系**不等于**没有体系，它也可以按 PDCA 做，只是没有第三方认证
+**涉及哪些方面：**
+- 认证体系的好处：2.4 Benefits/Limitations of Certified/Informal H&S Management Systems，p188–190
+- 事故成本：1.2 The Financial Costs of Incidents，p28–35
+- 说服管理层的理由：3.2 Management Commitment and Leadership Involvement，p277–278；mock_exams.md 答题表达库第 8 类
 
-#### 答题句
-- *A certified system is assessed by an accredited auditor, which gives clients independent assurance and can help the organisation win tenders.*
-- *However, certification can be costly and bureaucratic, and it does not guarantee that risks are controlled in practice.*
-- *An informal system is flexible and cost-effective, but it may rely heavily on a few individuals and lacks independent oversight.*
+**怎么写：** 一个好处 → 结合场景里的事 → 对公司有什么用。可以先承认成本和时间的顾虑，再说明好处更大。
+
+**示范：**
+1. *Larger clients increasingly require suppliers to have a certified system, so certification would help Evergreen win new contracts.*
+2. *A certified system requires hazards to be identified and controlled systematically, which would help prevent accidents like the hand injury caused by inadequate machine guarding.*
+3. *Fewer accidents would reduce absenteeism and the uninsured costs of incidents.*
+4. *It would help the company meet its legal duties, reducing the risk of further fines.*
+5. *Regular audits by an external body would identify weaknesses, leading to continual improvement.*
+6. *The system requires worker consultation and participation, which could improve morale and safety culture.*
+7. *Clear health and safety objectives would be set and progress monitored.*
+8. *Roles and responsibilities would be clearly defined, so everyone knows what they must do.*
+9. *Records and data analysis would show trends, so recurring problems are spotted early.*
+10. *Certification would improve Evergreen's reputation with clients, insurers and potential employees.*
+11. *Although certification involves time and cost, these are likely to be less than the cost of fines, absence and lost business.*
+
+#### Q2 ⭐⭐ *What would be the benefits of certification for Harbour Joinery?*（视频练习，选择题）
+
+**场景：** Harbour Joinery 生产商用家具，多年来反复出现内务差、PPE 使用不统一、培训记录不全的问题；工人觉得自己被排除在决策之外，轻伤没人报告。最近一个潜在客户问公司有没有认证的安全管理体系，公司拿不出来。
+
+**问什么：** 认证体系能给这家公司带来**什么好处**。
+
+**涉及哪些方面：** 认证体系的好处：2.4 Benefits/Limitations of Certified/Informal H&S Management Systems，p188–190
+
+**怎么写：** 场景里的问题 → 认证体系的哪一项要求能解决它。客户问认证 → 投标和声誉；培训记录不全 → 记录和文件；工人被排除在外 → 协商和参与；轻伤不报 → 监测和事故报告。不写「消除所有事故」。
 
 ### 视频练习截图
 
@@ -970,101 +1268,123 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 
 ![2.4 视频练习：Harbour Joinery 认证的好处（选择题）](img/2.4-quiz-harbour-joinery-answers.png)
 
-> 视频练习要点（Harbour Joinery）：
-> - 认证体系的好处：结构化的策划和监测带来更好的风险控制；提升声誉、吸引新客户；更好地守法、降低执法风险；通过协商提高员工参与和信心
-> - ⚠️ 「消除所有工作场所事故」**不是**好处：任何体系都做不到，答题时别写这种绝对的说法
-
 ![2.4 视频练习：ClearView Solutions 场景](img/2.4-quiz-clearview-scenario.png)
 
 ![2.4 视频练习：ClearView 认证的好处和局限](img/2.4-quiz-clearview-answers.png)
-
-> 视频练习要点（ClearView，认证体系）：
-> - **好处**：客户放心；保费可能降低；老客户愿意留下；监测和事故报告更多；审批新设备和软件有标准程序；高层更明显地参与
-> - **局限**：员工花更多时间、离开项目工作；**不保证**风险评估质量高（team leader 为赶时间草草了事）；**不保证**工作场所安全（上报了隐患，办公室还是乱）；时间和金钱的回报有限
-> - 读场景的方法：每句话都问「这是好处还是局限」，场景通常两面都写
 
 ![2.4 视频练习：BrightPath Consulting 场景](img/2.4-quiz-brightpath-scenario.png)
 
 ![2.4 视频练习：BrightPath 非正式体系的好处和局限](img/2.4-quiz-brightpath-answers.png)
 
-> 视频练习要点（BrightPath，非正式体系）：
-> - **好处**：员工觉得简单好用；隐患报给办公室经理，常常当天解决；不用填长表格；能随业务变化灵活调整
-> - **局限**：缺少文件存档和记录（客户审核时拿不出检查和培训记录）；在客户眼里缺乏可信度；**依赖办公室经理一个人**（她休假时隐患没人跟进）
-
-### 我的题目和案例
-
-#### Q:You have convened a meeting to persuade senior management to implement a certified ISO45001 OH&S Management System. What arguments could you use to persuade them to do this? (10)
-
-- Note: You should support your answer, where applicable, with relevant information from the scenario.
-
 ## 2.5 The General Statement of Policy（教材 p195–210）
+
+**大纲：** *Recognise the key components of an effective health and safety policy*
 
 ### 考试重点
 
-**大纲：** 认识有效安全方针的关键组成部分（Recognise the key components of an effective health and safety policy）。官方样卷 Task 3（方针落实，10 分）考的就是这一节。
+#### ⭐⭐⭐ 怎样让方针有效（p209–210）
+*communicated to all employees and other interested parties*；*easy to understand and written in simple language*；*actively monitored in terms of implementation*；*actively enforced by managers and supervisors*；*identify those who are responsible*；资源足够；在决策中真正执行；保持最新
 
-**常考问法：**
-- *Explain what the organisation could do to improve the effectiveness of its health and safety policy. (5)*
-- *Prepare notes on why the organisation should consider setting health and safety targets. (10)*
-- *Explain why the Managing Director should sign the health and safety policy statement. (3)*
-
-#### ⭐⭐⭐ 有效方针的六个特征（p198，对照场景找问题）
+#### ⭐⭐⭐ 有效方针的六个特征（p198）
 1. 设定总体目标和可量化的指标（p200–204）
 2. 考虑技术选项（p204）
-3. 与组织的需要相称（p205）
-4. 考虑财务、运营和业务要求（p206）
+3. 与组织的需要相称（p205）：用简单的语言写，不从网上抄
+4. 考虑财务、运营和业务要求（p206）：不写 *Zero Harm*，零伤害等于零风险，做不到
 5. 由最高管理层签字（p207–208）
 6. 在决策中发挥作用（p209）
 
-#### ⭐⭐⭐ 为什么要设定目标（p203–204，10 分题）
-1. 明确优先事项
-2. 知道是否成功
-3. 追踪进展
-4. 让人有责任感（ownership）
-5. 可以问责，与绩效考核挂钩
-6. 可以逐步提高，实现持续改进
-7. 能发现趋势
+#### ⭐⭐⭐ 为什么要设定目标（p203–204）
+明确优先事项；知道是否成功；追踪进展；让人有责任感（*ownership*）；可以问责，和绩效考核挂钩；逐步提高，实现持续改进；能发现趋势
+缺点：常不受欢迎；需要管理层支持；不现实的目标带来压力
 
-目标的缺点：常不受欢迎；需要管理层支持；不现实的目标带来压力。
-
-#### ⭐⭐⭐ 为什么要最高管理层签字（p207–208，3 分题）
-1. 高层知道并认可方针
-2. 方针有权威和可信度
-3. 员工和经理更愿意尊重和执行
-
-#### ⭐⭐⭐ 怎样让方针有效（p209–210，5 分题）
-在决策中真正执行；传达给所有员工和承包商；简单易懂；积极监测落实；经理和主管积极执行；明确谁负责；资源足够；保持最新。
+#### ⭐⭐⭐ 为什么要最高管理层签字（p199、p207–208）
+- 高层知道并认可方针
+- *makes its intentions visible and clear to all employees*（p199）
+- 方针有权威和可信度，员工和经理更愿意执行
 
 #### ⭐⭐ 方针的四个组成部分（p195）
-1. **总方针声明**（statement of general policy）：总体目标和承诺（2.5）
-2. **职责**（roles and responsibilities）：谁负责落实（2.6）
-3. **实际安排**（practical arrangements）：用什么制度和程序管理风险（2.7）
-4. **保持更新**：定期回顾（2.8）
+*Statement of General Policy*（2.5）→ *Roles and Responsibilities*（2.6）→ *Practical arrangements*（2.7）→ *Keeping it current*（2.8）
 
 #### ⭐⭐ 总方针声明的作用（p198–199）
-- 表明管理层的承诺
-- 指导决策，违背方针的决定可以被质疑
-- 为目标和指标搭框架
-- 书面传达承诺；满足法律要求（C155、R164）
-- 衡量绩效的标尺：*are we doing what we promised?*
-- 支持定期回顾
+表明管理层的承诺；指导决策，违背方针的决定可以被质疑；为目标搭框架；满足法律要求（C155、R164）；衡量绩效的标尺（*are we doing what we promised?*）
 
 #### ⭐⭐ 目标怎么定（p200–202）
-- **SMART**（教材版本）：Specific、Measurable、Achievable、**Reasonable**（投入和收益相称）、Timebound
-- 全体高层必须认同
-- 针对**主要**危害，不为低风险定目标
-- 分短期（quick wins）和长期
-- 每个目标有负责人（owner）
+- *SMART*（教材版本）：*Specific*、*Measurable*、*Achievable*、***Reasonable***（投入和收益相称）、*Timebound*
+- 全体高层认同；针对主要危害；分短期和长期；每个目标有 *owner*；考虑员工的意见
 
-#### ⚠️ 易错
-- 「零伤害」不是好目标（零伤害等于零风险，做不到，p206）
-- 方针签了字、张贴出来，是**做得好**的点，评价题要写成正面
-- 方针要与组织相称：用简单的语言写，不要从网上抄
+### 易错点
 
-#### 答题句
-- *The policy should be signed by the managing director to show senior management's commitment and give the policy authority.*
-- *Objectives should be SMART and have a named owner responsible for implementation.*
-- *The policy is ineffective because it has not been reviewed for five years and does not reflect recent changes in the organisation.*
+1. **评价方针要正反两面都写。** 签了字、张贴出来、发给新员工，都是做得好的点。（视频练习 Oakridge）
+2. **有方针 ≠ 落实了方针。** 要拿方针里的每句承诺，到场景里找做到或没做到的证据。（官方样卷 Task 3）
+3. **方针的问题常见三类**：传达不到位（知道有，不知道写了什么）；过时（多年没审查，公司已经变了）；没写清谁负责（经理以为安全是安全顾问的事）。（视频练习 Oakridge；p209–210）
+4. **目标无效的原因要具体**：没有具体行动、不可衡量、没有负责人、没问员工。「用邮件传达」本身不是问题。（视频练习 BrightBuild；p201–202）
+5. **不写「消除所有事故」**，这是干扰项。（视频练习 MetroPrint）
+
+### 练习题
+
+#### Q1 ⭐⭐⭐ *Based on the scenario only, comment on how effectively this policy has been implemented. (10)*（官方样卷 Task 3）
+
+**场景：** 官方样卷，建筑公司办公楼（场景细节见 3.1 Q1）。合同经理向委员会出示了方针，承诺包括：防止事故；调查事故和险兆；防止伤害和职业病；提供安全健康的工作条件；为办公室和流动员工提供安全的设备；安全处理和使用化学品；设定并审查 SMART 安全目标；满足法律要求；识别工作场所的危害和风险；提供足够的培训；与员工协商；**每 10 年审查一次方针**。场景里：停车场多次险兆和轻微碰撞，工人怕被怪罪不报，报了也没人管；没人评估过停车场的风险；泛光灯坏了，没人报告；工人和经理之间没有正式的安全讨论，委员会上次开会是一年多以前；公告栏、内网都找不到方针，工人不知道方针长什么样；合同经理说方针只在第三方需要时才拿出来；运营经理说「这些年一直这样，没人受过重伤」。
+
+**问什么：** 只用场景，评价方针**落实得怎么样**。逐句承诺对照场景，正反两面都写。
+
+**涉及哪些方面：**
+- 有效方针要传达、监测、执行：2.5 The General Statement of Policy，p209–210
+- 方针要保持最新：2.8 Keeping it Current，p253
+- 调查险兆：2.2 ILO-OSH 2001，p163
+- 协商：3.5 Cooperation and Consultation With the Workforce and Contractors，p339–341
+
+**怎么写：** 方针里的一句承诺 → 场景里做到还是没做到 → 所以落实得好还是不好。
+
+**示范：**
+1. *The policy commits to investigating accidents and near misses, but workers do not report near misses for fear of blame and no action is taken, so this commitment has not been implemented.*
+2. *The policy commits to identifying hazards and risks, but no one has assessed the risks in the car park.*
+3. *The policy commits to preventing accidents, but near misses and minor collisions in the car park have continued for years.*
+4. *The policy commits to safe working conditions, but the floodlights were not working and no one had reported it.*
+5. *The policy commits to consulting with workers, but there is no formal health and safety discussion and the committee has not met for over a year.*
+6. *The policy commits to meeting legal requirements, yet the company appears to be breaking health and safety law.*
+7. *There is no evidence that SMART objectives have been set or reviewed.*
+8. *The policy has not been communicated: it is not on noticeboards or the intranet, and none of the workers know what it looks like.*
+9. *The contracts manager sees the policy as a document for third parties, rather than one that guides decisions.*
+10. *The operations manager said near misses were "nothing to worry about", which shows managers are not enforcing the policy.*
+11. *Reviewing the policy only every 10 years is too infrequent to keep it up to date.*
+12. *On the positive side, the company does have a written policy covering key commitments, and a committee meeting has now been arranged.*
+
+#### Q2 ⭐⭐ *Explain what the organisation could do to improve the effectiveness of its health and safety policy in improving health and safety performance. (5)*（教材 p197 例题）
+
+**场景：** 借用视频练习 Oakridge Engineering。中型承包商，在几个工地施工。书面方针由总经理在**五年前**签署，一份放在总部前台，一份在内网上；新员工入职时人事会发一份。大多数员工知道有方针，但问起写了什么，他们说日常更依赖班前会和风险评估。最近外部审核发现方针里写着「确保安全」；问经理时，经理说确保安全是安全顾问的事。公司最近搬了新总部，还收购了一家小型水电公司，进入新业务。
+
+**问什么：** 公司可以**做什么**让方针更有效。
+
+**涉及哪些方面：**
+- 有效方针的特征：2.5 The General Statement of Policy，p209–210
+- 什么时候审查方针：2.8 Keeping it Current，p253–255
+- 职责：2.6 Roles and Responsibilities of People Within the Organisation，p213–214、p224–229
+
+**怎么写：** 场景里的问题 → 具体做法 → 为什么有用。
+
+**示范：**
+1. *The policy should be reviewed and re-signed, as it was signed five years ago and the company has since moved head office and bought a plumbing firm.*
+2. *The policy should set out clearly that managers are responsible for implementing it, as managers believe safety is the advisor's job.*
+3. *The key points of the policy should be explained at toolbox talks on each site, as workers know it exists but not what it says.*
+4. *Managers and supervisors should be required to check and enforce the commitments in the policy during site visits.*
+5. *The policy should be extended to cover the plumbing work, so that the new hazards are included.*
+
+#### Q3 ⭐⭐ *Prepare notes on why the organisation should consider setting health and safety targets. (10)*（教材 p204 例题）
+
+**问什么：** 为什么要**设定目标**，给理由。题目没有场景。
+
+**涉及哪些方面：** 为什么要设目标：2.5 The General Statement of Policy，p203–204；SMART：p201–202
+
+**怎么写：** 每个理由写成一句完整的话，说明它对管理有什么用：明确优先事项；衡量是否成功；追踪进展；让人有责任感；可以问责、和绩效考核挂钩；逐步提高、持续改进；发现趋势。可以加一句目标要 SMART、有负责人，否则会带来压力。
+
+#### Q4 ⭐⭐ *Explain why the Managing Director should sign the health and safety policy statement. (3)*（教材 p207 例题）
+
+**问什么：** 总经理签字的**理由**，3 分写 3 个以上。
+
+**涉及哪些方面：** 2.5 The General Statement of Policy，p199、p207–208
+
+**怎么写：** 签字说明高层知道并认可方针、愿意承担责任；让全体员工清楚看到组织的承诺；给方针权威，经理和员工更愿意执行。
 
 ### 视频练习截图
 
@@ -1072,129 +1392,143 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 
 ![2.5 视频练习：为什么要写方针](img/2.5-quiz-metroprint-answers.png)
 
-> 视频练习要点（MetroPrint：为什么要书面方针）：
-> - ✅ 法律要求；✅ 写明管理层对安全的承诺；✅ 让经营决策考虑安全
-> - ❌「消除所有事故」：又是干扰项，和 2.4 视频一样，不要写绝对的说法
-
 ![2.5 视频练习：BrightBuild 目标场景](img/2.5-quiz-brightbuild-objective-scenario.png)
 
 ![2.5 视频练习：这个目标为什么无效](img/2.5-quiz-brightbuild-objective-answers.png)
-
-> 视频练习要点（BrightBuild：「改善安全文化、减少事故」这个目标为什么无效）：
-> - ✅ 没有具体目标和行动；✅ 没有征求员工意见；✅ 不可衡量；✅ 不清楚谁负责
-> - ❌「用邮件传达」本身不是问题
-> - 对应教材：目标要 SMART（p201–202），要有负责人（owner，p201），要考虑员工的意见（p201）
 
 ![2.5 视频练习：Oakridge Engineering 场景](img/2.5-quiz-oakridge-scenario.png)
 
 ![2.5 视频练习：Oakridge 方针哪里无效](img/2.5-quiz-oakridge-answers.png)
 
-> 视频练习要点（Oakridge：方针哪里无效）：
-> - ✅ 传达不到位（员工知道有方针，但不知道写了什么）；✅ 过时（五年前签的，公司已经换了总部、收购了水电公司）；✅ 不清楚谁负责（经理以为安全是安全顾问的事）
-> - ❌「由总经理签字」和「张贴、可以看到」是**做得好的地方**，不是问题
-> - 评价类题目要正反两面都写
-
 ![2.5 视频练习：职责归类](img/2.5-quiz-roles-directors-managers-hs-team.png)
-
-> 视频练习要点（谁负责什么，2.6 的预习）：
-> - **董事**：分配资源和时间；制定方针和目标
-> - **直线经理**：落实和执行方针；安全地组织工作
-> - **安全团队**：为经理和董事提供建议；实施和监测体系
-
-![2.5 视频练习：实际安排为什么要写下来（我的答案）](img/2.5-quiz-arrangements-written-my-answer.png)
-
-![2.5 视频练习：实际安排为什么要写下来（参考答案）](img/2.5-quiz-arrangements-written-sample-solution.png)
-
-> 视频练习要点（实际安排为什么要写成书面，7 个理由）：
->
-> | 课程参考答案（关键词） | 教材 2.7 p251–252 的对应理由 |
-> |---|---|
-> | 以后可以查阅（future） | 延续性：员工离职时知识不流失 |
-> | 作为培训的基础（training） | 延续性：新员工能很快了解做法 |
-> | 沟通和执行一致（consistency） | 清晰和一致 |
-> | 内部标准，便于审核（standard） | 作为监测和审核的标尺 |
-> | 证明体系有效，被起诉或索赔时可作辩护证据（evidence） | 问责；守法证据 |
-> | 有助于获得 ISO 45001 等认证（accreditation） | 认证 |
-> | 证明遵守法律（legal） | 守法证据 |
->
-> - ⚠️ 课程的自动反馈按**关键词**判分。我之前按教材 p251–252 给你的 7 点，意思基本覆盖了，但**用词不同**，所以只命中了 consistency 和 accreditation。考试时按考官人工判分，意思对就行，不过参考答案里的「**作为培训的基础**」和「**被起诉时可作辩护证据**」是教材没有明写的，可以补进答案。
-
-### 我的题目和案例
-
-#### Q:Explain what the organisation could do to improve the effectiveness of its health and safety policy in improving health and safety performance. (5)
-
-#### Q:Prepare notes on why the organisation should consider setting health and safety targets. (10)
-
-#### Q:Explain why the Managing Director should sign the health and safety policy statement. (3)
 
 ## 2.6 Roles and Responsibilities of People Within the Organisation（教材 p211–247）
 
+**大纲：** *Recognise the key components of an effective health and safety policy*（方针的第二部分：谁负责）；*Recognise the main duties of different groups*（和 1.6 一起复习）
+
 ### 考试重点
 
-**大纲：** 认识有效方针的关键组成部分（方针的第二部分 organisation，谁负责）；认识不同人群的主要义务。和 1.6 一起复习。
+#### ⭐⭐⭐ 按角色评价职责（p220–237）
 
-**常考问法：**
-- *Comment on the effectiveness of roles and responsibilities in relation to health and safety management at the café. (10)*（官方考试反馈 Task 2）
-- Note：只写职责，**不要写安全管理体系，也不要写法律义务**
-
-#### ⭐⭐⭐ 考官说多数人失分的原因
-1. 只列出「某个角色应该承担哪些职责」
-2. 只写「理想情况下应该怎么做」
-3. 没有评价 **effectiveness**（做到没有、做得好不好）
-4. 无视 Note，去写方针、调查等体系内容
-
-得分写法：角色 → 场景里他做了什么、没做什么 → 所以有效或无效。
-例：老板把职责交给经理并告诉了他，**但没有确认经理理解自己的职责** → 无效。
-
-#### ⭐⭐⭐ 答题框架：按角色逐个评价
-
-| 角色 | 应该做什么（教材页码） | 场景里常见的失败证据 |
+| 角色 | 应该做什么 | 场景里常见的失败证据 |
 |---|---|---|
-| **董事、高层** | 定方向、签方针、给资源（钱、人、时间、培训）、以身作则、监测和问责；可以下放任务，**不能下放问责**（p220–223） | 削减预算和人手；拒绝主管请假去培训；只看事故数；把安全文化推给安全团队 |
+| **董事、高层** | 定方向、签方针、给资源（钱、人、时间、培训）、以身作则、监测和问责；*can delegate tasks but not accountability*（p220–223） | 削减预算和人手；拒绝主管去培训；只看事故数；把安全文化推给安全团队 |
 | **中层经理** | 评估本部门风险、更新风险评估和程序、安排监督、识别培训需求、层层传达、与员工协商、主动监测、调查险兆（p224–226） | 风险评估多年没更新；说「旺季没时间」不调查险兆；指责工人 |
-| **直线经理、主管** | 讲清要求、以身作则、培训和指示、监督、按能力分配任务、巡查、调查、纠正违规、**把处理结果反馈给工人**、平衡生产压力、向上汇报（p227–229） | 很少到现场；自己不戴 PPE；对违规视而不见；把问题推给安全团队 |
-| **工人** | 照顾自己和他人的安全；配合雇主；按程序作业、参加培训、正确使用 PPE；不用坏设备；报告隐患、险兆和工伤（p230–232） | 赶时间超速；抄近路；被老员工怂恿不戴手套；不报告险兆 |
+| **直线经理、主管** | 讲清要求、以身作则、培训和指示、监督、按能力分配任务、巡查、调查、纠正违规、把处理结果反馈给工人、平衡生产压力、向上汇报（p227–229） | 很少到现场；自己不戴 PPE；对违规视而不见；把问题推给安全团队 |
+| **工人** | 照顾自己和他人的安全；配合雇主；按程序作业、参加培训、正确使用 PPE；不用坏设备；报告隐患、险兆和工伤（p230–232） | 赶时间超速；抄近路；不报告险兆 |
 | **承包商** | 证明能力、提交 RAMS、熟悉现场规定、隔离作业区、遵守许可、管理分包商、与客户协调、报告事故（p233–237） | 堵住消防通道；化学品无人看管；梯子损坏还在用；没有现场监督 |
 | **安全顾问** | **提建议、监测**，不负责落实（p214、p217） | 经理和高层把所有安全工作推给顾问；顾问职位太低，没有话语权 |
 
-#### ⭐⭐⭐ 怎样确保大家真正履行职责（p242–244，「改进／建议」题直接用）
-原则：出了问题，**先查体系和支持，不要只怪个人**。
+#### ⭐⭐⭐ 怎样确保大家真正履行职责（p242–244）
+原则：*first look at the system and the support provided, rather than simply blaming the individual*（p242）
 - 职责做得完：时间够，不和其他任务冲突
 - 给资源：工具、设备、预算、人手
 - 给学习时间；培训有效（确认听懂，考虑语言）
-- 文件保持更新，程序简单
-- 有人可以咨询
+- 文件保持更新，程序简单；有人可以咨询
 - 高层以身作则、明确期望、按能力分配任务
 - 消除对责备的恐惧；制止负面的同伴压力
 - 不让生产目标压过安全
-- 监督（新员工更密切）；关闭反馈环
+- 监督（新员工更密切）；*close the feedback loop*
 - 检查绩效；问责并表扬安全行为
 
-#### ⭐⭐ 为什么要分配职责（p213–214，5 个理由）
-1. **问责**：没做到可以追究
-2. **守法**：法律给各方设了义务，要拆成具体职责才能落实
-3. **激励**：给人目标和方向
-4. **绩效考核**：可以和考核挂钩
-5. **避免混乱、重复和空白**：两个经理都以为对方在做检查，结果谁都没做
+#### ⭐⭐ 为什么要分配职责（p213–214）
+1. *accountability*：没做到可以追究
+2. 守法：法律义务要拆成具体职责才能落实
+3. 激励：给人目标和方向
+4. 绩效考核：可以挂钩
+5. *avoid confusion, duplication and gaps*：两个经理都以为对方在做检查，结果谁都没做
 
-另外：职责要与**权限和能力相称**，要写下来、传达清楚、情况变化时更新（p214）。
+职责要和**权限、能力相称**，写下来、传达清楚、情况变了就更新（p214）。
 
 #### ⭐⭐ 沟通渠道和反馈环（p215–218）
 - 沟通要上下、横向都通
-- **反馈环**：工人报告 → 经理处理 → **把结果告诉工人**。最后一步没做，工人就不再报告（p216）
-- 组织架构图：安全人员职位太低、对经理只有**虚线**关系 → 没有权威（p217）
-- 改进：安全委员会、班前会、直接向总经理汇报
+- *feedback loop*：工人报告 → 经理处理 → **把结果告诉工人**。最后一步没做，工人就不再报告（p216）
+- 安全人员职位太低、对经理只有虚线关系 → 没有权威（p217）
+- 咖啡馆案例（p218）：经理发现漏水没有正式报告 → 老板请了承包商却没告诉经理 → 经理没向承包商和员工交底、没隔离区域 → 顾客滑倒受伤。三处沟通断点，任何一处做到就能避免
 
-#### ⚠️ 易错
-- 安全顾问提建议，落实在直线经理，最终责任在高层；场景里「交给安全团队处理」就是要抓的问题
-- 评价题正反两面都写：签了方针、做了风险评估、定期开会，都是做得好的点
-- 英国法律（HSWA s37、Corporate Manslaughter Act）读懂即可，答题不写法条
+### 易错点
 
-#### 答题句
-- *The owner delegated health and safety responsibilities to the manager but did not check that the manager understood them, so the arrangement was ineffective.*
-- *Managers assumed the H&S team was responsible for day-to-day compliance, whereas the H&S team should only advise.*
-- *Workers reported near misses but never received feedback, so the feedback loop was not closed and they stopped reporting.*
-- *Directors can delegate tasks, but they cannot delegate their accountability for health and safety.*
+1. **考官说多数人失分在这里**：只列「某个角色应该负责什么」、只写理想做法，没有评价 *effectiveness*（做到没有）。（官方考官反馈 Task 2）
+2. **违反 Note**：题目说只写职责，不写管理体系、不写法律义务，有人还去写方针、调查。（官方考官反馈 Task 2）
+3. **交出去不等于完成。** 老板把职责交给经理，却没确认经理理解 → 无效。（官方考官反馈 Task 2）
+4. **安全顾问只提建议**，落实在直线经理，最终责任在高层。「交给安全团队处理」就是要抓的问题。（p220、p227；视频练习 Crescent Theatre）
+5. **评价题正反两面都写**：演出前做风险评估、安全团队提建议并监测，都是**做得好的**。（视频练习 Crescent Theatre）
+6. **「专注客户任务、间接提高士气」是干扰项**：让生产压过安全，正是问题本身。（视频练习 MetroServe）
+7. **明确职责不能代替沟通**：「不再需要班前会」是错的。（视频练习 Riverside）
+8. 英国法律（HSWA s37、Corporate Manslaughter Act）读懂即可，答题不写法条。
+
+### 练习题
+
+#### Q1 ⭐⭐⭐ *Comment on the effectiveness of roles and responsibilities in relation to health and safety management at the café. (10)* Note：只写职责，不写管理体系，也不写法律义务。（官方考官反馈 Task 2）
+
+**场景：** 咖啡馆（官方考官反馈 2023 年 NG1，场景细节见 3.4 Q1）。营业改成每周 7 天，新招的兼职值班经理（SM）管其中两天。员工说活太多，SM 生气地说「这对生意好，这才最重要」。台阶常绊倒人，你跟老板提过，老板只挂了块「小心台阶」的牌子。咖啡机坏了，老板留语音让 SM 全程监督来修的承包商，SM 没回电话。下大雨那天，SM 让你把室外桌椅搬进来放在通道上，你说地方不够，SM 坚持。承包商到了，柜台员工不知道有人要来，SM 说太忙，让员工自己去管。员工端着热饮被台阶绊倒烫伤，SM 慌了，你是唯一受过急救培训的人。SM 说之后再填事故记录，结果忘了。你打电话告诉老板，老板说会安排调查。
+
+**问什么：** 评价咖啡馆里每个人的安全职责**履行得怎么样**，做到的、没做到的都写。
+
+**涉及哪些方面：**
+- 老板（高层）：2.6 Roles and Responsibilities of People Within the Organisation，p220–223
+- 值班经理（直线经理）：2.6，p227–229
+- 工人：2.6，p230–232
+- 承包商：2.6，p233–237
+- 沟通和反馈环：2.6，p215–218
+
+**怎么写：** 角色 → 场景里他做了什么、没做什么 → 所以有效还是无效。
+
+**示范：**
+1. *The owner gave the SM responsibility for supervising the contractor, but only by voicemail and did not check that the SM had understood, so this was ineffective.*
+2. *The owner responded to the trip hazard only with a sign, rather than making sure the step was properly dealt with.*
+3. *The owner did not make sure the new part-time SM had been trained for the role, as the SM panicked after the accident.*
+4. *On the positive side, the owner agreed to arrange an investigation when told about the accident.*
+5. *The SM dismissed workers' concerns about workload and space, putting business before safety.*
+6. *The SM insisted that furniture be placed in the walkway, creating a hazard, despite being told there was not enough space.*
+7. *The SM did not supervise the contractor and left it to a worker, so no one was in control of the work.*
+8. *The SM did not record the accident, so the reporting responsibility was not fulfilled.*
+9. *The worker raised concerns about the step and the space, which shows workers were fulfilling their duty to report hazards.*
+10. *The SM did not know what to do after the accident and relied on the only worker trained in first aid, which shows the SM was not prepared for their responsibilities in an emergency.*
+
+#### Q2 ⭐⭐ *How effectively did the contractor fulfil its health and safety responsibilities during the library refurbishment?*（教材 p238–241 案例）
+
+**场景：** 市中心图书馆，每天 09:00–19:00 开放，一楼是大阅览室，旁边是儿童区。地方政府请承包商升级照明和通风，工期两周，图书馆照常开放。开工前，承包商的现场经理和图书馆管理层开会，主动把电锤打天花板等高噪声工作安排在 07:00–08:45 开馆前；规定只用 18V 电池工具，禁止带线的设备。第一天卡车送脚手架时，由受过训练、穿反光衣的指挥员引导倒车穿过步行广场。作业区用屏风围起，外面贴了说明、致歉和 24 小时联系电话。第二周标准开始下滑：两名工人把晚到的铝风管箱子堆在阅览室主消防出口前，挡住推杆三个小时；一名工人去接电话，把打开的易燃胶和浸透的抹布留在公共窗台上，气味让几位老年读者头痛恶心；儿童区附近有人用缺了两个防滑脚的梯子在抛光木地板上作业；工人带收音机放大声音乐、大喊交流，无视图书馆的安静规定。
+
+**问什么：** 评价承包商**履行职责的效果**，做得好的、做得不好的都写。
+
+**涉及哪些方面：**
+- 承包商的职责：2.6 Roles and Responsibilities of People Within the Organisation，p233–237
+- 教材的分析：2.6，p239–241
+- 共用场所的协调：1.8 Organisations Who Share Workplaces，p103–107
+
+**怎么写：** 承包商做的事 → 做好了哪项职责 / 违反了哪项职责 → 影响谁。
+
+**示范：**
+1. *The contractor coordinated with the library before starting, scheduling noisy work before opening hours, which showed good cooperation with the client.*
+2. *Using only battery-powered tools removed trailing cables, eliminating trip hazards for the public.*
+3. *A trained banksman guided the reversing delivery truck, protecting pedestrians in the plaza.*
+4. *Screens, signs and a 24-hour contact number kept the public informed.*
+5. *However, workers blocked the main fire exit with boxes for three hours, putting staff and the public at risk in an emergency.*
+6. *A flammable adhesive and soaked rag were left open and unattended, and patrons suffered headaches and nausea from the fumes.*
+7. *A damaged stepladder missing its anti-slip feet was used on a polished floor, showing equipment was not inspected.*
+8. *Loud music and shouting show there was no active supervision in the second week.*
+
+#### Q3 ⭐⭐ *What could managers at MetroServe do to help ensure everyone carries out their health and safety roles effectively?*（视频练习，选择题）
+
+**场景：** MetroServe 在多个写字楼提供清洁、维修和保安服务，约 80 名员工分散在客户现场。清洁工因为没有梯子，站在转椅上擦高处的架子；保安为了早点巡完，有时跳过防火门检查；维修工用客户的工具而不用公司配发的，说「拿现成的更方便」。员工通过内部平台报告了几起险兆，但说很少听到处理结果，有人已经不再报告了。主管偶尔下现场，大部分时间在总部做文书。团队会议上有员工问，为什么安全总是排在赶客户期限之后。
+
+**问什么：** 经理可以**做什么**，让每个人真正履行职责。
+
+**涉及哪些方面：**
+- 确保人人履行职责：2.6 Roles and Responsibilities of People Within the Organisation，p242–244
+- 反馈环：2.6，p216
+- 主管的职责：2.6，p227–229
+
+**怎么写：** 场景里的问题 → 经理的具体做法 → 作用。
+
+**示范：**
+1. *Managers should provide step ladders at each site, so cleaners do not need to stand on swivel chairs.*
+2. *Managers should provide suitable company-issued tools, so maintenance staff do not borrow clients' equipment.*
+3. *Managers should make sure there are enough staff and time to complete fire door checks, so security guards do not skip them.*
+4. *Managers should respond to near-miss reports promptly and tell workers what action was taken, closing the feedback loop.*
+5. *Supervisors should spend more time on site to monitor and correct unsafe practices.*
+6. *Managers should make clear that safety will not be sacrificed to meet client deadlines.*
 
 ### 视频练习截图
 
@@ -1202,55 +1536,27 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 
 ![2.6 视频练习：为什么要明确职责](img/2.6-quiz-riverside-answers.png)
 
-> 视频练习要点（Riverside：为什么要明确安全职责）：
-> - ✅ 可以问责（没做的事有人负责）；✅ 避免重复或空白（事故由谁跟进）；✅ 满足提供信息和指示的法律义务
-> - ❌「不再需要班前会和安全简报」：干扰项，明确职责不能代替沟通
-> - 场景证据：清洁主管说报告先交给保安，保安以为该由维修部负责 → 扶梯故障报告了也没人跟进 = 职责不清导致的**空白（gap）**
-> - 对应教材：分配职责的五个理由（p213–214）
-
 ![2.6 视频练习：Crescent Theatre 场景](img/2.6-quiz-crescent-theatre-scenario.png)
 
 ![2.6 视频练习：职责管理哪里无效](img/2.6-quiz-crescent-theatre-answers.png)
-
-> 视频练习要点（Crescent Theatre：职责管理哪里无效）：
-> - ✅ 经理以为日常合规是安全团队的事（"Pass it on to the H&S team"）
-> - ✅ 工人不清楚自己的职责，等人来告诉他们（"leave safety enforcement to the specialists"）
-> - ✅ 高层以为安全文化是安全团队的责任（"fix the H&S culture… it's your job"）
-> - ❌「演出前做风险评估」「安全团队既提建议也监测落实」是**正常、做得好的**，不是问题
-> - 核心：安全顾问只**提建议**，落实的责任在直线经理，最终责任在高层（p220、p227）
 
 ![2.6 视频练习：MetroServe 场景](img/2.6-quiz-metroserve-scenario.png)
 
 ![2.6 视频练习：经理怎样确保职责落实](img/2.6-quiz-metroserve-answers.png)
 
-> 视频练习要点（MetroServe：经理怎样确保大家履行职责）：
-> - ✅ 提供合适的设备（没有梯子 → 站在转椅上）
-> - ✅ 尽快处理隐患报告，并把结果反馈给工人（报告没回音 → 工人不再报告 = 反馈环断了）
-> - ✅ 多到现场（主管大部分时间在总部做文书）
-> - ✅ 保证人手足够，能安全完成工作（保安为赶时间跳过防火门检查）
-> - ❌「专注于按时完成客户任务，间接提高士气」：生产压力压过安全，正是问题本身
-> - 对应教材：确保人人履行职责（p242–244）
-
 ![2.6 教材案例：咖啡馆沟通不畅](img/2.6-case-cafe-poor-communication.png)
-
-> 案例要点（p218）：经理发现漏水没有正式报告 → 老板请了承包商却没告诉经理 → 经理没向承包商和员工交底，没隔离区域 → 顾客滑倒受伤。三处沟通断点，任何一处做到就能避免。**官方考试反馈里的 Task 2 也是咖啡馆场景，考的就是这一节。**
 
 ## 2.7 Practical Arrangements for Making it Work（教材 p248–252）
 
+**大纲：** *Recognise the key components of an effective health and safety policy*（方针的第三部分：怎么做）
+
 ### 考试重点
 
-**大纲：** 认识有效安全方针的关键组成部分。方针分三部分：方针声明（承诺，2.5）→ 组织（谁负责，2.6）→ **安排（怎么做，本课）**。
-
-**常考问法：**
-- 📖 *Based on the scenario only, what practical arrangements are currently in place to ensure the effectiveness of the health and safety policy?*（p250）
-- 可能问法：评价方针落实得怎样（和 2.5、2.6 一起考，见题型速查第 15、16 条）
-
 #### ⭐⭐⭐ 安排包括哪 6 块（p249–250）
-答「场景里已有哪些安排」时，按这 6 块逐个到场景里找证据。
 
 | 安排 | 包括什么 | 场景里找什么 |
 |---|---|---|
-| **计划和组织** | 定安全目标；识别危害、做风险评估；分配资源和职责；制定程序和安全作业方法 | 有没有目标、风险评估、预算、程序 |
+| **计划和组织** | 定安全目标；识别危害、做风险评估；分配资源和职责；制定程序和安全作业方法 | 目标、风险评估、预算、程序 |
 | **控制危害** | 落实安全作业方法；按计划维护和培训；应急程序和应急培训 | 维护记录、培训计划、消防演练 |
 | **与工人协商** | 和员工及安全代表协商；有反馈机制提出问题 | 安全委员会、工人代表、意见渠道 |
 | **沟通** | 信息上下、横向传递（简报、班前会、海报、内网）；人人清楚自己的职责 | 班前会、公告栏、入职交底 |
@@ -1258,63 +1564,109 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 | **评估效果** | 回顾事故、险兆、病假数据；分析审核结果；必要时修改体系 | 管理评审、数据分析、整改 |
 
 #### ⭐⭐ 没有安排会怎样（p248）
-- 方针只是「纸上谈兵」（paper exercise）
-- 员工不知道怎样安全工作
-- 危害失控 → 事故、违规、法律后果
+*The policy risks being a "paper exercise"*；员工不知道怎样安全工作；危害失控 → 事故、违规、法律后果
 
 #### ⭐⭐ 为什么安排要写下来（p251–252）
-1. **清楚一致**：人人知道程序、做法和负责人，不靠口口相传
-2. **问责**：要求写清楚了，才能检查是否做到、追究责任
-3. **守法**：检查员会要求看方针和安排
-4. **认证**：ISO 45001 认证必须有书面安排
-5. **延续**：人员变动后知识不丢失，新人能很快上手
-6. **监测基准**：写了「每月检查」，就能核对是否真的做了
+1. *clarity and consistency*：人人知道程序和负责人，不靠口口相传
+2. *accountability*：写清楚了，才能检查是否做到
+3. 守法：检查员会要求看方针和安排
+4. 认证：ISO 45001 要求书面安排
+5. *continuity*：人员变动后知识不丢失，新人很快上手
+6. 监测基准：写了「每月检查」，就能核对是否真做了
 
-#### ⚠️ 易错
-- 「based on the scenario only」：只写场景里**已经有**的安排，不要写应该有什么
-- 安排 ≠ 方针声明：「我们承诺保护员工」是声明；「每月检查一次，由主管负责」才是安排
+### 易错点
 
-#### 答题句
-- *The company has arranged monthly workplace inspections by supervisors, which helps to check that controls are being applied in practice.*
-- *A health and safety committee with worker representatives meets every quarter, which provides a formal arrangement for consultation.*
+1. **based on the scenario only 时，只写场景里已经有的安排**，不写应该有什么。（p250 例题）
+2. **安排 ≠ 方针声明。** 「我们承诺保护员工」是声明；「主管每月检查一次」才是安排。（p248–249）
+3. **课程的自动判分按关键词。** 「为什么写下来」我按教材写了 7 点，意思覆盖了，但只命中 consistency 和 accreditation。考试是人工判分，意思对就行；参考答案里的「作为培训的基础」「被起诉时可作辩护证据」教材没有明写，可以补进答案。（视频练习）
 
-### 我的题目和案例
+### 练习题
 
-#### Q:Based on the scenario only, what practical arrangements are currently in place to ensure the effectiveness of the health and safety policy?
+#### Q1 ⭐⭐ *Based on the scenario only, what practical arrangements are currently in place to ensure the effectiveness of the health and safety policy?*（教材 p250 例题）
+
+**场景：** 借用教材 p183 Northwood 精密工程**收购之前**的情况：董事每年定清楚、可衡量的安全目标；法规清单随时更新；每台新机器安装前都做严格的危害识别；培训预算充足；每周班前会鼓励双向沟通；只允许审查过的优质承包商进场；即使慢一点也严格按安全作业制度；主管每周检查现场；每年请外部顾问做内审；董事会每季度正式评审事故趋势；出现险兆，董事马上采取纠正措施。
+
+**问什么：** 只用场景，列出公司**已经有**哪些安排，并说明它们的作用。
+
+**涉及哪些方面：**
+- 安排的 6 块：2.7 Practical Arrangements for Making it Work，p249–250
+- ISO 45001 和 PDCA：2.3 ISO45001 - An International H&S Management System Standard，p170–182
+
+**怎么写：** 场景里的一项安排 → 属于哪一块 → 有什么作用。按 6 块逐个在场景里找。
+
+**示范：**
+1. *Directors set clear, measurable annual safety objectives, which give the policy targets to work towards.*
+2. *A legal register is kept up to date, so the company knows which laws apply.*
+3. *Every new machine is subject to hazard identification before installation, so risks are controlled from the start.*
+4. *A generous training budget means workers are competent to work safely.*
+5. *Only vetted, high-quality contractors are allowed on site.*
+6. *Safe systems of work are strictly followed even if production slows down.*
+7. *Weekly toolbox talks encourage two-way communication with workers.*
+8. *Supervisors carry out weekly site inspections to check that controls are applied.*
+9. *An external consultant carries out an annual internal audit, giving an independent check on the system.*
+10. *The board reviews incident trends at a quarterly management review.*
+11. *Corrective actions are taken immediately after near misses to prevent recurrence.*
+
+#### Q2 ⭐ *Why should practical arrangements be written down?*（视频练习）
+
+**问什么：** 安排为什么要**写成书面**，给理由。
+
+**涉及哪些方面：** 2.7 Practical Arrangements for Making it Work，p251–252
+
+**怎么写：** 每个理由一句话：清楚一致；可以问责；证明守法；认证需要；人员变动不丢知识、作为新人培训的基础；作为检查和审核的标准；被起诉或索赔时可作辩护证据。
+
+### 视频练习截图
+
+![2.5 视频练习：实际安排为什么要写下来（我的答案）](img/2.5-quiz-arrangements-written-my-answer.png)
+
+![2.5 视频练习：实际安排为什么要写下来（参考答案）](img/2.5-quiz-arrangements-written-sample-solution.png)
 
 ## 2.8 Keeping it Current（教材 p253–255）
 
+**大纲：** *Recognise the key components of an effective health and safety policy*（方针要随组织变化保持更新）
+
 ### 考试重点
 
-**大纲：** 认识有效安全方针的关键组成部分：方针（声明、组织、安排）必须**保持最新**，随组织变化而更新。
-
-**常考问法：**
-- 可能问法：*Why should the organisation review its health and safety policy?* 或 *When should the policy be reviewed?*（视频练习就是这样问的，答案要从场景里找触发事件）
-
 #### ⭐⭐⭐ 什么时候要审查方针（p253–255）
-答题时只写场景里**真的发生了**的触发事件。
-- **组织重组**：岗位增减或合并；建筑布局、工作时间、工作方法改变
-- **定期审查**：即使没有明显变化也要定期审查（如每年 1 月）
-- **关键人员变化**：新任 CEO 或新安全负责人（新 CEO 要审查并签署方针声明）
-- **工作安排变化**：改班次、增加夜班（带来照明、疲劳风险）
-- **引进新流程**：如手工包装改为自动收缩膜包装机
-- **审核发现**：如疏散计划里写的楼梯已经拆了
-- **事故调查**：调查发现体系某部分不起作用
-- **风险评估结果**：如发现 25 kg 箱子不能一个人搬 → 定两人搬运规则
-- **保险公司要求**：不更新就不续保或加保费
-- **执法行动**：收到改进通知或被起诉
-- **法律或指南变化**：如所用溶剂被重新分类为有毒
-- **地点变化**：搬迁 → 消防通道、集合点全都不同
-- **工人协商中提出问题**：如护目镜总起雾 → 审查 PPE 采购
+*The health and safety policy (which includes the general statement, roles/responsibilities, and practical arrangements) must be kept up-to-date*（p253）
+- *organisation restructures*：岗位增减或合并；布局、工作时间、工作方法改变
+- *routine timeframes*：即使没有明显变化也定期审查（如每年 1 月）
+- *changes in key personnel*：新 CEO 要审查并签署方针声明
+- *changes in working arrangements*：改班次、增加夜班（照明、疲劳风险）
+- *new processes introduced*：如手工包装改成自动收缩膜包装机
+- *audit findings*：如疏散计划里写的楼梯已经拆了
+- *incident investigations*：调查发现体系某部分不起作用
+- *risk assessment outcomes*：如 25 kg 箱子不能一个人搬 → 两人搬运规则
+- *insurer requirements*：不更新就不续保或加保费
+- 执法行动：收到改进通知或被起诉
+- *legal or guidance changes*：如所用溶剂被重新分类为有毒
+- *location changes*：搬迁后消防通道、集合点全都不同
+- *worker consultation*：如护目镜总起雾 → 审查 PPE 采购
 
-#### ⚠️ 易错
-- 只写场景里发生了的变化：视频练习里「法律刚改了」「引进了新流程」都是错的，因为场景没提（见下方截图）
-- 每点写清：触发事件 → 方针哪一部分要更新（声明、职责、安排）
-- 搬迁、新领导是最常见的两个触发点
+### 易错点
 
-#### 答题句
-- *The organisation has moved to new premises, so the fire evacuation arrangements in the policy must be updated to reflect the new escape routes and assembly points.*
-- *A new Director of Operations has been appointed, so the organisation section of the policy should be reviewed to set out their health and safety responsibilities clearly.*
+1. **只写场景里真的发生了的触发事件。** 视频练习里「法律刚改了」「引进了新流程」都是错的，因为场景没提。（视频练习 Riverside Housing）
+2. **每点写清方针哪一部分要更新**：声明、职责还是安排。（p253）
+3. **审查周期太长也是问题**：官方样卷的方针写「每 10 年审查一次」。（官方样卷 Task 3；p253）
+
+### 练习题
+
+#### Q1 ⭐⭐ *Why should the Riverside Housing Association review its health and safety policy?*（视频练习，选择题）
+
+**场景：** Riverside Housing Association 因为原来的办公室不够用，最近搬进了新办公楼。同时，新任了一位运营总监，负责设施和员工安全。员工会议上，几名员工反映备用消防出口经常被楼里的其他租户堵住。
+
+**问什么：** 场景里有哪些**理由**需要审查方针。
+
+**涉及哪些方面：**
+- 什么时候审查方针：2.8 Keeping it Current，p253–255
+- 共用场所的合作：1.8 Organisations Who Share Workplaces，p103–107
+
+**怎么写：** 场景里的变化 → 是哪种触发事件 → 方针哪一部分要更新。
+
+**示范：**
+1. *The association has moved to a new building, so the fire and evacuation arrangements must be updated for the new escape routes and assembly point.*
+2. *A new director of operations has been appointed, so the roles and responsibilities section should set out their health and safety duties.*
+3. *Workers raised concerns that the alternative fire exit is blocked by other tenants, so the arrangements for cooperating with other tenants need reviewing.*
 
 ### 视频练习截图
 
@@ -1322,131 +1674,177 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 
 ![2.8 视频练习：为什么要审查和更新方针](img/2.8-quiz-riverside-housing-answers.png)
 
-> 视频练习要点（Riverside Housing Association：为什么要审查方针）：
-> - ✅ 新任运营总监需要明确的职责（关键人员变化）
-> - ✅ 搬到新办公楼，消防疏散程序要更新（地点变化）
-> - ❌「法律最近改了」「引进了全新流程」：场景没提，不能写
-> - 场景里还有：员工反映备用消防出口经常被其他租户堵住 → 也是审查的理由（工人提出问题），也涉及共用场所里和其他租户的合作
-> - 对应教材：p253–255
-
-### 我的题目和案例
+# ELEMENT 3
 
 ## 3.1 Health and Safety Culture（教材 p263–276）
 
+**大纲：** *Recognise how health and safety culture influences performance*
+
 ### 考试重点
 
-**大纲：** 3.1 认识安全文化怎样影响安全绩效。改善文化的方法（大纲 3.2）在 3.2–3.6 课：管理承诺、能力、沟通、协商、人的因素。
+#### ⭐⭐⭐ 用指标评价安全文化（p266–270）
+文化看不见，要从场景里的**指标** *indicators* 判断。负面和正面一一对应：
 
-**常考问法：**
-- 🧪 *Based on the scenario only, comment on the current health and safety culture in the company. (15)*（官方样卷 Task 5）
-- 📖 *With reference to the scenario, comment on the organisation's health and safety culture. (10)*（p266）
-
-#### ⭐⭐⭐ 答题方法：用场景里的「指标」评价文化
-- 文化看不见，只能通过指标（indicators）判断。
-- 每点写：场景事实 → 这是正面还是负面指标 → 说明文化怎样。
-- comment on = 评价，正反两面都写；15 分的题要写 15 个以上独立的点。
-
-#### ⭐⭐⭐ 负面指标 ↔ 正面指标（p266–270）
-
-| 方面 | 负面文化的迹象 | 正面文化的迹象 |
+| 方面 | 负面指标 | 正面指标 |
 |---|---|---|
-| 管理层 | 很少到现场，不谈安全，对安全不感兴趣 | 经常到现场，积极谈安全，参与安全活动 |
-| 资源 | 不愿投入，只看成本、利润、产量 | 给足资源，也给足时间安全完成工作 |
-| 事故 | 多或上升，同类事故重复发生 | 少或下降 |
-| 报告 | 不报告；怕报复（reprisals）；只口头抱怨，不走正式渠道；投诉没有记录 | 报告多，受鼓励，报告人不受报复 |
-| 投诉 | 被忽视，没人处理，工人干脆不报了 | 紧急处理，并反馈给提出问题的人 |
-| 遵守规则 | 公开违规，尤其是经理自己违规 | 普遍遵守，经理带头遵守 |
-| 病假、人员流动 | 病假多，人员流动大 | 病假少，人员稳定 |
-| 现场、设备 | 现场杂乱，滑倒绊倒隐患没人管，设备维护差 | 设备维护良好 |
-| 调查、整改 | 不整改或拖延；不吸取教训 | 彻底调查，及时有效整改 |
-| 协商 | 没有工人代表，工人不参与 | 有工人代表和安全委员会 |
-| 风险评估 | 不充分或用通用模板 | 具体、更新、足够详细 |
-| 主动监测 | 没有检查和审核 | 检查和审核有效 |
-| 外部 | 被执法机构采取行动；索赔多 | 执法检查后无行动；索赔很少 |
-| 工人态度 | 抵触安全工作方式 | 支持安全，愿意守规矩，以安全为荣 |
+| 管理层 | *not visible on the frontline*，从不谈安全 | *visible, talk positively about H&S* |
+| 资源 | *unwilling to invest*，只看成本和利润 | *adequate resources*，*adequate time to complete tasks safely* |
+| 遵守规则 | *rules visibly flouted, especially when managers fail to comply* | *high levels of compliance, especially amongst the management team* |
+| 报告 | *afraid of reprisals*；*incidents unreported*；只在聊天时抱怨，不走正式渠道 | *feel safe reporting*，*no reprisals* |
+| 投诉 | *complaints ignored*，工人已经不报了 | *acted upon with urgency*，*feedback is given* |
+| 事故 | *high or increasing*，*similar incidents repeated*，*corrective actions not carried out* | *low or decreasing*，*thoroughly investigated*，*corrective actions timely* |
+| 现场和设备 | *visibly untidy*，*slip and trip hazards tolerated*，*equipment poorly maintained* | *equipment highly maintained* |
+| 人员 | *sickness absence high*，*turnover high* | 病假少，人员稳定 |
+| 协商 | *lack of worker representatives* | *worker representatives and H&S committees* |
+| 制度 | *risk assessments inadequate or generic*，*lack of inspections and audits* | *specific, kept up to date*，*inspections and audits effective* |
+| 外部 | *enforcement action*，*compensation claims* | 执法检查后没有采取行动，索赔很少 |
+| 工人态度 | *resistant to working safely* | *proud of working safely* |
 
-#### ⭐⭐ 文化和绩效的关系（p264–265）
-- 定义：个人和群体的价值观、态度、看法、能力和行为模式的产物；通俗说法是 "the way we do health and safety around here"
-- 两部分：**怎么想**（价值观、态度）决定**怎么做**（行为）；能力不足也会导致不安全行为
-- 正面文化 → 安全行为、更安全的业务决策、更多资源、沟通更坦诚 → 事故和职业病减少 → 绩效更好
+#### ⭐⭐⭐ 同伴压力 peer pressure（p273–275）
+- *they might break the rules if they see people breaking the rules*：看到别人违规，自己也可能违规（p274）
+- 影响最大的是 *older, experienced* 和 *popular and charismatic* 的员工（p274）
+- 负面：*social ostracism for safe behaviour*，守规矩的人被排挤，为了 *fit in* 只好违规（p275）
+- 正面：*leading by example*、*praising safe behaviour*、*expressing concern*、*sharing stories*、*peer-to-peer training*（p275）
+- 两面都有：*mocking or laughing at unsafe practices* 要慎用；*safety competitions* 可能让人不报告（p275）
+- 改变文化：先争取 *senior managers*，再争取一线 *influential people*（p274）
 
-#### ⭐⭐ 同伴压力（p273–275）
-- 人想 fit in（合群）：看到别人守规矩就守，看到别人违规也违规
-- 资深、受尊敬、有魅力的员工影响最大
-- 正面：以身作则、表扬安全行为、表达关心、分享事故经历
-- 有两面性：用玩笑指出不安全做法（要慎用）；安全竞赛（如无事故天数）可能让人不报告
-- 负面：因守规矩被排斥（social ostracism）→ 为了合群而违规
-- 改变文化要先争取**高层**，再争取一线**有影响力的人**；文化由上而下（p274）
+#### ⭐⭐ 文化怎样影响绩效（p264–265）
+- 定义：*values, attitudes, perceptions, competencies, and patterns of behaviours*；通俗说法 *"the way we do health and safety around here"*（p264）
+- 文化好 → 安全行为、*business decisions will be safer*、*more resources*、*communicate more freely and more honestly* → *fewer incidents, fewer cases of work-related ill health*（p265）
 
-#### ⚠️ 易错
-- 只列指标、不联系场景 = 不得分；每个指标都要落到场景里的一件事
-- 「事故少」不一定是好文化：可能是没人报告，要结合报告情况判断
-- 场景里有安全竞赛或「零事故奖金」，要指出它可能压制报告
-- reprisals（因报告而受惩罚）≠ blame（事后指责个人）
+### 易错点
 
-#### 答题句
-- *Managers rarely visit the shop floor and only talk about production targets, which is a negative indicator showing that health and safety is not valued.*
-- *Workers have stopped reporting near misses because they fear reprisals, so the true level of risk is hidden from management.*
-- *On the positive side, the company has a safety committee with worker representatives, which shows some commitment to consultation.*
+1. **指标要落到场景里的一件事。** 只列「管理层不重视」，不说场景里是哪件事，不得分。（官方样卷 Task 5 要求 *based on the scenario only*）
+2. **comment on 要正反两面都写。** 样卷场景里也有好的：新安全顾问认真负责、两位经理同意参加委员会、工人主动提出倒车入位。（官方样卷 Task 5）
+3. **事故少不一定是好文化**，可能是 *incidents are occurring but are unreported*。（p267）
+4. 场景里有安全竞赛、零事故奖金，要指出它**可能让人不报告**。（p275）
+5. **reprisals ≠ blame**：reprisals 是因为报告了问题而受惩罚；blame 是事后把事故怪到个人头上。
+6. 题目问**负面影响**时，把结果写成好事（轻松、自信、正常）的不对，要写出行为怎样变得不安全。（Element 3 QUIZ 1 错题）
 
-### 我的题目和案例
+### 练习题
 
-#### Q:With reference to the scenario, comment on the organisation’s health and safety culture. (10)
+#### Q1 ⭐⭐⭐ *Based on the scenario only, comment on the current health and safety culture in the company. (15)*（官方样卷 Task 5；教材 p266 的例题是同一类，10 分）
+
+**场景：** 建筑公司的办公楼。合同经理脾气差、难接近，只在上下班时露面，被打扰时会骂人。停车场没做过风险评估，多次发生险兆，工人怕被怪罪不报告，说报了也没人听、没人处理。工人和经理之间没有正式的安全讨论。运营经理说「这些年一直这样，没人受过重伤，让大家自己解决」。停车场的泛光灯坏了，没人报告。公告栏和内网上都找不到安全方针，工人不知道方针长什么样；合同经理说方针只在第三方需要时才拿出来。上一次安全委员会是一年多以前。你是新来的安全顾问，认真对待自己的职责；两位经理同意参加委员会会议；差点被撞的工人提出大家都倒车入位。
+
+**问什么：** 根据场景**评价**公司现在的安全文化，好的、坏的都写。只用场景，不写理论。
+
+**涉及哪些方面：**
+- 安全文化的正负指标：3.1 Health and Safety Culture，p266–270
+- 管理层的言行：3.2 Management Commitment and Leadership Involvement，p279
+- 报告和反馈环：2.6 Roles and Responsibilities of People Within the Organisation，p216
+- 协商：3.5 Cooperation and Consultation With the Workforce and Contractors，p339–341
+
+**怎么写：** 场景里的事 → 正面还是负面指标 → 说明文化怎样。
+
+**示范：**
+1. *The contracts manager is unapproachable and abusive when interrupted, which suggests managers do not welcome workers raising safety concerns.*
+2. *Workers do not report near misses because they are afraid of being blamed, which is a negative indicator and means hazards stay hidden.*
+3. *Workers said no one listened or took action when they raised concerns, so they have given up reporting.*
+4. *The operations manager said near misses had been happening for years and people should sort it out themselves, which shows management tolerates known risks.*
+5. *No one has assessed the risks in the car park, which suggests risk assessment is not taken seriously.*
+6. *The broken floodlights were not reported, which suggests there is no clear system for reporting defects.*
+7. *There is no formal health and safety discussion between workers and managers, and the last committee meeting was over a year ago, so workers are not consulted.*
+8. *The policy is only made available to third parties and workers do not know what it looks like, which suggests health and safety is seen as paperwork for outsiders.*
+9. *On the positive side, a health and safety advisor has been appointed who takes their responsibilities seriously.*
+10. *Both managers agreed to attend the committee meeting, which shows some willingness to engage.*
+11. *A worker suggested that everyone reverses into parking spaces, which shows workers are willing to contribute ideas.*
+
+#### Q2 ⭐⭐ *How did the team negatively influence Hasan's behaviour?*（Element 3 QUIZ 1 第 1 题，原题是选择题，这里改成写答案来练）
+
+**场景：** 建筑工地，新人 Hasan 想在老员工面前表现自己。老员工 Ahmed 和 Bilal 在低层脚手架上不扣安全带，说「太耽误事」；经验最多的 Zayd 干活时摘安全帽，说「我知道自己在干嘛」。Hasan 想融入，也不再检查自己的安全带，休息时不戴安全帽；Ahmed 开玩笑说他终于「是自己人了」。主管提醒 Hasan 扣好安全带，主管一走，Ahmed 和 Bilal 笑着说主管「只在乎纸上的规定」，让他「没人看着就接着干」。
+
+**问什么：** 团队怎样**带坏**了 Hasan 的行为。
+
+**涉及哪些方面：**
+- 同伴压力：3.1 Health and Safety Culture，p273–275
+- 年轻人更容易受同伴影响：3.6 Human Factors，p374
+
+**怎么写：** 老员工做了什么 → Hasan 的行为怎样变得不安全。
+
+**示范：**
+1. *Ahmed and Bilal left their harnesses unclipped, so Hasan saw that ignoring the rule was acceptable and stopped checking his own harness.*
+2. *Zayd, the most experienced worker, removed his helmet, which set a poor example and led Hasan to skip wearing his helmet.*
+3. *Ahmed joked that Hasan was finally "one of the team", which pressured him to keep working unsafely in order to fit in.*
+4. *After the supervisor's reminder, Ahmed and Bilal said supervisors "only care about rules on paper", which encouraged Hasan to ignore safety reminders.*
 
 ## 3.2 Management Commitment and Leadership Involvement（教材 p277–285）
 
+**大纲：** *Recognise how to improve health and safety culture at work*（*Without the commitment of top management, it is very difficult to improve health and safety performance*，p277）
+
 ### 考试重点
 
-**大纲：** 3.2 概述怎样改善安全文化（Summarise how health and safety culture at work can be improved）。管理层承诺是第一个手段，没有高层承诺，其他手段都很难推动。
+#### ⭐⭐⭐ 管理层怎样展示承诺（p279）
+*It is demonstrated through visible actions and consistent behaviour*，例如：
+- *following health and safety rules themselves, including wearing PPE*：自己守规矩、戴 PPE（*walk the talk*）
+- *never walking past unsafe conditions … without acting*：看到隐患不能走过去不管
+- *making health and safety the first item on the agenda*：开会先谈安全
+- *personally communicating with workers about health and safety*：亲自和工人谈安全
+- *providing the necessary resources*：给资源
+- *avoiding decisions that sacrifice health and safety for short-term gains*：不为赶工期、产量牺牲安全
+- *asking "why did it happen?" rather than "whose fault was it?"*：出事问原因，不问谁的错
 
-**常考问法：**
-- 📣 *Based on the scenario only, give examples of how verbal communication between all workers at the café could be improved. (11)*（官方考试反馈 Task 3，考的是 3.2；内容见 3.4 课）
-  - 考官说失分原因：只说需要改进什么，**没写怎么做**；没写清**谁和谁沟通什么**（如经理→工人、老板→经理）；泛泛写沟通方法或沟通的重要性，不联系场景
-- 可能问法：评价管理层的承诺；建议高层怎样展示承诺、怎样参与安全
+#### ⭐⭐⭐ 管理层怎样参与（p282）
+*visible safety tours … personally following up on issues raised*、*attending or chairing H&S committee meetings*、*delivering training*、*occasionally carrying out inspections and audits*、*leading high level investigations*、*setting H&S KPIs and holding managers accountable*、*reviewing policies, risk assessments, and procedures*、*consulting with workers before making decisions*
 
-#### ⭐⭐⭐ 高层怎样展示承诺（p279）和参与安全（p282）
-「改进／建议」题直接用；评价题反过来看场景里没做到哪些。
-- 自己遵守规则，正确穿戴 PPE（walk the talk）
-- 看到不安全情况不视而不见（如堵住的消防通道、坏掉的机器）
-- 会议第一项议程讨论安全
-- 亲自和工人谈安全；做可见的安全巡视，跟进工人提出的问题
-- 提供必要资源
-- 不为赶工期、产量牺牲安全；业务决策与安全方针一致
-- 出事后关心伤者，问「为什么发生」而不是「谁的错」
-- 做决定前听取工人意见、与工人协商
-- 参加或主持安全委员会；亲自介绍或讲授培训
-- 偶尔亲自检查、审核；主导严重事故的调查
-- 给团队设安全 KPI，并让经理对此负责
-- 审查和更新方针、风险评估、程序
-
-#### ⭐⭐⭐ 纪律处分的正确使用（p283–284，p648）
-1. **先讲清期望**：处分前要确认员工知道规则
-2. **一致**：对所有部门、所有级别（包括经理）一视同仁
-3. **最后手段**：培训、辅导、提醒都没用之后才用，不是犯错后的第一反应
-4. **针对行为，不针对人**：处理故意违规，不是找人背锅
-5. **相称**：轻微疏忽口头警告，故意或鲁莽违规从重
-6. **支持正面文化**：目的是强化标准，不是制造恐惧
-- 调查发现**鲁莽或故意违规**时，处分是合适且必要的；不处分等于告诉大家鲁莽行为被容忍（p648–649）
+#### ⭐⭐ 纪律处分怎样用才对（p283–284、p648）
+目的是 *not to create fear but to reinforce safe standards*：
+- *clear expectations*：处分前，员工已经得到信息、指示、培训和监督
+- *consistency*：对所有部门、所有人一样
+- *last resort*：培训、辅导、提醒都没用之后才处分
+- *targeting behaviour, not blame*：先查设备、工作量等根本原因
+- *proportionality*：轻微疏忽口头警告，故意违规从重
+- 调查发现 *reckless or wilful violations* 时，处分是合适且必要的（p648）
 
 #### ⭐⭐ 怎样争取管理层的承诺（p277–278）
-- 用法律、道德、经济三方面理由（看这个经理最在乎什么）
-- 道德：做正确的事，照顾好员工
-- 法律：民事和刑事责任，个人可能被起诉、留案底、被取消董事资格
-- 经济：事故的**非保险成本**；安全管理好，效率也高
-- 运营影响：损坏、返工、误工期
-- 监测安全表现并向各级管理层汇报，让他们无法推说不知道
-- 给经理培训（外部培训师有时更有说服力）、内部辅导
-- 找双赢方案：既安全又提高运营或财务表现
+- *legal, moral, and financial arguments*，看这位经理最在乎什么
+- *operational impact*：损坏、返工、误工期
+- *monitor … and report back to management*：让管理层没法说不知道
+- *training* 和 *coaching* 管理层
+- *win/win situations*：既更安全，又提高运营或财务表现
+- 视频补充：高层看重证据和效率；先对「问题」达成一致，再请他们提方案
 
-#### ⚠️ 易错
-- 场景里经理、董事自己不戴 PPE 或违规，是最强的负面证据，一定要写
-- 不要一上来就建议处分工人：先看培训、设备、监督是否到位
-- 争取管理层：不要「据理力争」或夸大安全的必要性；用事实、数据和双赢方案（视频练习）
+### 易错点
 
-#### 答题句
-- *Senior managers should lead by example by wearing PPE in production areas, which reinforces the message that health and safety is not negotiable.*
-- *The director should carry out regular safety tours and personally follow up issues raised by workers, so that workers see their concerns lead to action.*
-- *Disciplinary action should be a last resort and applied consistently to managers and workers, so that it reinforces safe standards rather than creating fear.*
+1. **经理、董事自己违规，是评价题里最有力的负面证据。** 教材案例：运营总监进装配车间不戴耳罩，经理们就很难让员工戴，员工会说「他都不戴，我们为什么要戴」。（p282–283）
+2. **「不处理隐患能让经理专心工作」是在替不作为找理由**，不是改进办法。（Element 3 QUIZ 1 错题；p279）
+3. **不要一上来就建议处分工人。** 先看培训、设备、监督、工作量有没有到位。（p284）
+4. **争取管理层，不要「据理力争」**，也不要夸大安全的必要性，用事实、数据和双赢方案。（视频练习）
+
+### 练习题
+
+#### Q1 ⭐⭐ *What can Zara do to promote better H&S standards in the workplace?*（Element 3 QUIZ 1 第 2 题，原题是选择题）
+
+**场景：** Zara 是金属零件厂的生产经理。最近出了几起滑倒、绊倒和割伤，工人抱怨工作区太挤。她为了赶产量，看到小隐患怕耽误生产就不管。她鼓励报告，但工人觉得报了没人及时、认真处理。工人说某项任务的 PPE 不够，她说现在的「应该没问题」，升级「这个月没预算」。班组会上安全一带而过，主要谈产量。她很少下车间，下去也只看生产流程，不和工人谈安全，看到洒漏的液体和堵住的出口直接走过。最近引进了新设备，她没给员工安排复训，相信员工「自己能搞明白」。
+
+**问什么：** 作为生产经理，Zara 可以**做什么**来提高安全标准。
+
+**涉及哪些方面：**
+- 管理层怎样展示承诺：3.2 Management Commitment and Leadership Involvement，p279
+- 管理层怎样参与：3.2，p282
+- 什么时候需要培训：3.3 Competent Workers，p291–292
+- 反馈环：2.6 Roles and Responsibilities of People Within the Organisation，p216
+
+**怎么写：** 场景里她没做到的 → 她应该怎么做 → 有什么作用。
+
+**示范：**
+1. *Zara should make health and safety the first item at team meetings, rather than discussing it briefly after production targets, so that workers see it is a priority.*
+2. *She should carry out regular safety tours of the production floor and talk to workers about their concerns, instead of only observing the workflow.*
+3. *She should stop and deal with spills and blocked exits when she sees them, which sets a positive example.*
+4. *She should respond promptly to reported issues and tell workers what has been done, so that they keep reporting.*
+5. *She should provide suitable PPE for the task workers raised concerns about, rather than saying upgrades are not in the budget.*
+6. *She should arrange refresher training on the new equipment, rather than trusting workers to "figure things out".*
+7. *She should not allow production targets to override safety, so that small safety issues are fixed before they cause injuries.*
+
+#### Q2 ⭐ *Which of the following are effective strategies to win over senior managers?*（视频练习，选择题，已做对）
+
+**问什么：** 怎样让高层**愿意**在安全上投入。
+
+**涉及哪些方面：**
+- 争取管理层的承诺：3.2 Management Commitment and Leadership Involvement，p277–278
+- 事故的非保险成本：1.2 The Financial Costs of Incidents
+
+**怎么写：** 一种理由或做法 → 为什么能说服这位管理者。可以写的 5 个做法：告诉他们 *uninsured costs*；持续监测安全表现，汇报进步或下滑；讲清 *legal implications*；拿出既更安全又更高效、更省钱的方案；讲道德责任。
 
 ### 视频练习截图
 
@@ -1478,188 +1876,222 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 
 ![3.2 视频：总结 2](img/3.2-webinar-14-summary-2.png)
 
-> 视频要点（选看 webinar：How to Win Over Senior Managers and Directors）：
-> - 高层的特点：外向、敢冒险，重纪律和效率，情绪稳定，同理心较低 → 吓唬和罚款故事不太管用，他们要**证据和数据**，看重效率
-> - 4 个原则：建立关系；做好本职工作（可靠、不添乱、支持他们的目标）；假设他们可能是对的（控制自我，先理解再被理解）；说真话（少观点多事实，不夸大安全的必要性）
-> - 技巧：少说多问；先对「问题」达成一致，再提方案；先请他们提方案；用 "and" 不用 "but"；不争吵
-> - 这些是沟通技巧，考试答题主要用教材 p277–278 的法律、道德、经济理由
-
 ![3.2 视频练习：争取高层的有效策略](img/3.2-quiz-win-over-senior-managers.png)
-
-> 视频练习要点：
-> - ✅ 告诉他们安全标准差的**非保险成本**；✅ 持续监测绩效并汇报进步或下滑；✅ 讲清法律后果；✅ 展示既更安全又更高效、更省钱的方案；✅ 诉诸道德
-> - ❌「据理力争、强硬地为安全辩护」
-> - 对应教材：p277–278
-
-### 我的题目和案例
 
 ## 3.3 Competent Workers（教材 p286–314）
 
+**大纲：** *Recognise how to improve health and safety culture at work*（员工有能力，是改善文化的手段之一）
+
 ### 考试重点
 
-**大纲：** 3.2 改善安全文化的第二个手段：工人有能力胜任工作（选人、评估能力、培训）。p310–314 的沟通内容和 3.4 课重复，复习看 3.4。
-
-**常考问法：**
-- 📖 *Based on the scenario only, suggest what types of training should be provided within the organisation to prevent this incident from reoccurring. (10)*（p293）
-- 📖 *You have been asked to redesign the content of the organisation's induction training. What contents should you include? (10)*（p295）
-- 📖 *What types of training should be provided for each of the different types of worker?*（p297，教材说考官爱考：从场景里找缺了什么培训）
-- 📣 改善口头沟通（官方考试反馈 Task 3，见 3.4 课）
-
 #### ⭐⭐⭐ 不同人群需要什么培训（p296–309）
-做法：从场景里的失败找到缺的培训 → 写**谁**、**什么培训**、**培训后能做到什么**。
+从场景里的失误，看出缺了什么培训：
 
-| 人群 | 需要的培训 | 场景里的缺口证据（例） |
+| 人群 | 需要的培训 | 场景里的缺口（教材的例子） |
 |---|---|---|
-| **所有员工** | 入职培训；消防、搬运、设备安全使用、PPE；按 SSoW 作业；报告隐患、险兆、事故；应急程序 | 搬箱子受伤 → 缺搬运培训；不报告险兆 → 缺报告培训 |
-| **主管、直线经理** | 风险评估、监督合规、事故调查、公平执行标准；自己的安全职责；带新人和派遣工 | 巡查发现不了隐患 → 缺风险评估培训；认为安全不是自己的事 → 缺职责培训 |
-| **专业岗位**（维修、司机、化验员） | 针对岗位的危害：作业许可、危险物质、受限空间、上锁挂牌 | 让承包商在带电设备上作业 → 缺许可和隔离培训 |
-| **董事、高层** | 法律义务、可见的领导力、把安全纳入业务规划、审查绩效数据、分配资源、变更管理 | 事故率上升却不行动 → 缺审查绩效和法律义务的能力 |
-| **安全代表、委员会成员** | 怎样代表工人、解读风险评估、参与检查和评审 | 代表不知道怎样参与，工人声音传不上去 |
-| **管理承包商的人** | 审查、选择、监控承包商；作业许可 | 承包商不安全作业无人管 |
+| *all employees* | *induction*、*fire safety*、*manual handling*、*safe use of equipment*、*PPE* | 搬箱子方法不对受伤 → 缺 *manual handling*（p296） |
+| *supervisors and line managers* | *risk assessments*、*monitor compliance*、*investigate incidents*、*enforce standards fairly*、自己的安全职责 | 检查时发现不了隐患 → 缺风险评估培训；觉得安全不归自己管 → 缺职责培训（p296–297） |
+| *specialist staff*（维修工、司机、化验员） | *permit-to-work*、*COSHH*、*confined space entry*、*lock-out/tag-out* | 让承包商在带电设备上作业 → 缺作业许可和安全隔离培训（p297） |
+| *senior managers and directors* | *legal duties*、*visible leadership*、*review performance data*、*allocate resources*、*managing organisational change* | 事故率上升却不行动 → 缺审查绩效的能力（p297–299） |
+| *H&S representatives* | *represent the workforce*、*interpret risk assessments*、*participate in inspections* | 代表不知道怎样参与（p297） |
+| 一线员工另外还要 | *worker legal responsibilities*、*following SSoW*、*pre-use equipment checks*、*housekeeping standards*、*hazard spotting and reporting*、*near-miss and accident reporting*、*emergency procedures*、*first aid arrangements* | （p304–306） |
 
 #### ⭐⭐⭐ 什么时候需要培训（p291–292）
-- 招聘时：入职培训（新员工、派遣工、临时工、承包商，必要时包括访客）
-- 引进新机器、设备、技术、软件
-- 岗位变化或升职（升职的人需要全新技能，如 Gary 案例，p292）
-- 法律或指南变化
-- 安全标准下滑（检查、审核发现问题，事故增加）
-- 保险公司要求
-- 有特殊需要的人（如视障员工的疏散培训）
-- 定期复训：技能会退化，人会自满；风险越高，复训越频繁
+*at time of recruitment*（入职）、*new machinery, equipment, technologies, and software*、*role or job changes*（包括升职）、*changes in legislation or guidance*、*a deterioration in standards*、*insurance companies*、*individual needs*、*periodically*（*skills fade*，风险越高，复训越频繁）
 
-#### ⭐⭐⭐ 入职培训包括什么（p294）
-- 方针里员工的职责和组织的承诺
-- 安全联系人（安全经理、工人代表、急救员）及联系方式
-- 工作场所的危害、风险和主要预防措施
-- 应急程序（怎么报警、警报种类、怎么做）；急救安排
-- 事故报告程序（怎么报、报给谁）
-- 现场安全规定；PPE（穿什么、谁穿、何时穿、怎么穿、怎么保管和更换）
-- 福利设施位置；限制区域和限制活动
-- 协商安排（工人代表、安全委员会）；怎样提出安全顾虑；去哪里找更多安全信息
-- **这个岗位的具体危害和安全要求**：场景里点名的危害都要加进入职培训，例如人工搬运和举升方法、梯子的安全使用、哪些货物只有授权人员才能取
+#### ⭐⭐⭐ 入职培训的内容（p294）
+*worker responsibilities under the H&S policy*、*key points of contact*、*workplace hazards and risks*、*key precautions*、*emergency procedures*、*first aid procedures*、*incident reporting procedures*、*site H&S rules*、*PPE requirements*、*welfare facilities*、*restricted areas and restricted activities*、*consultation arrangements*、*how to raise H&S concerns*；还要按 *the organisation's unique hazards* 加内容
 
 #### ⭐⭐ 怎样评估能力（p288–290）
-- 招聘时：培训记录、资格证书、以往经验、前雇主推荐、专业团体会员（如 IOSH）、能力面试题、测试、现场观察
-- 在职员工：看培训记录 → **观察**是否按程序作业（只看证书不够）→ 看事故和险兆报告找能力缺口 → 讨论和提问 → 看经验和记录
-- 最好几种方法结合使用
+*training records*、*qualifications*、*observation*（只看证书不够，要看实际操作）、*performance monitoring*（看事故和险兆报告）、*discussion and questioning*、*experience and track record*；几种方法结合使用
 
-#### ⭐⭐ 能力的含义（p286–287）
-- 能力 = 培训 + 技能 + 经验 + 知识，并能把它们用于安全完成任务；态度和体能也有影响
-- 先看**身体和心理能力**（capability）：体力不够、容易紧张、视力不好就不安排相应工作（可以合理调整）
+#### ⭐⭐ 能力和身体条件（p286–287）
+- *competence* = *training, skills, experience and knowledge*，并能用它们安全完成工作；*attitude and physical ability* 也有影响
+- *capability*：体力、心理、视力不适合的工作不安排（可以做 *reasonable adjustment*）
 
-#### ⭐ 怎样改善沟通（p310–314）
-- 和 3.4 课 p335–338 内容相同，见 3.4 课
+p310–314 讲沟通，和 3.4 重复，看 3.4。
 
-#### ⚠️ 易错
-- 发生事故**不一定**要培训：只有调查发现培训是原因时才培训（视频练习错题）
-- 只写 "provide training" 太笼统：要写谁、针对什么任务、培训后能做到什么
-- 资历长 ≠ 有能力：可能自满，仍需复训（p290）
-- 只看证书不够，要观察实际操作（p289）
-- 「出过多少次事故」不是招聘时评估能力的方法（视频练习）；但在职员工反复出事，可以提示能力缺口（p289）
-- 升职的人需要管理技能培训，不要以为技术好就能当经理
+### 易错点
 
-#### 答题句
-- *Supervisors should be trained in how to carry out workplace inspections, so that they can identify hazards such as blocked walkways before they cause injury.*
-- *New agency workers should receive a site induction covering the main hazards, emergency procedures and how to report incidents before they start work.*
-- *Because standards have deteriorated, shown by the rise in near misses, refresher training should be provided for forklift drivers.*
+1. **发生事故不一定要培训。** 只有调查发现培训不足是原因时，才写培训。（视频练习错题）
+2. **入职培训要加上场景里点名的危害。** StarMart 场景说新员工没学过搬运和梯子，我漏选了 *manual handling*。（Element 3 QUIZ 1 错题）
+3. **只写 *provide training* 太笼统**，要写谁、学什么、学完能做到什么。（p296–297）
+4. **只看证书不够**，要观察实际操作。（p289）
+5. **资历长不等于有能力**，可能已经麻痹大意，仍需复训。（p290）
+6. 招聘时评估能力，**不看「出过几次事故」「有没有保险」**。（视频练习）
+7. 技术好的人升职当经理，**需要管理技能的培训**。（p292 Gary 案例）
+
+### 练习题
+
+#### Q1 ⭐⭐ *Based on the scenario only, suggest what types of training should be provided within the organisation to prevent this incident from reoccurring. (10)*（教材 p293 例题）
+
+**场景：** 借用教材 p306–307 的 Crescent Home & Fashion 案例。服装店冬季促销前招了很多派遣工和 16 岁的学生。仓库很忙，他们搬重陶瓷餐具时扭着身子传箱子，或者一次搬三箱，最近一个月好几个人因严重腰痛请假。仓库很乱，地上到处是塑料膜、纸板和衣架。一名派遣工被一堆衣架绊倒，大家都笑了，他起身把衣架踢到货架底下接着干。同一天，另一名派遣工拉着手动托盘车在顾客通道上快跑，刹车拉杆断了，托盘车撞上玻璃展柜。玻璃没碎，他把托盘车扔在仓库角落去吃饭。经理后来问起，员工说「没碎也没人流血，没什么好说的」。
+
+**问什么：** 根据场景，给员工**安排哪些培训**，防止这些事再发生。只用场景。
+
+**涉及哪些方面：**
+- 一线员工的培训：3.3 Competent Workers，p304–306
+- 教材对这个案例的建议：3.3，p308–309
+
+**怎么写：** 场景里的哪件事 → 缺了什么培训 → 学完能做到什么。
+
+**示范：**
+1. *The young and agency workers should receive a site induction covering the stockroom rules, restricted areas and the safety standards expected.*
+2. *They should be trained in manual handling, as they twisted while passing heavy boxes and carried three at once, and several have had back pain.*
+3. *They should be trained in housekeeping standards, as hangers and wrapping were left on the floor and a worker tripped over them.*
+4. *Anyone using the pallet trucks should be trained in their safe use, including how to steer and stop them.*
+5. *They should be trained to carry out pre-use checks, such as testing the brakes, and to label a broken truck instead of abandoning it.*
+6. *They should be trained in defect reporting, so that the broken pallet truck is reported and fixed before someone else uses it.*
+7. *They should be trained in near-miss reporting, as they believed nothing needed reporting because no glass broke and no one was hurt.*
+8. *They should be trained in accident reporting, so that trips and back strains are recorded in the accident book.*
+9. *They should be trained in hazard awareness, as they did not see hangers on the floor as a trip hazard.*
+
+#### Q2 ⭐⭐ *You have been asked to redesign the content of the organisation's induction training. What contents should you include? (10)*（教材 p295 例题）
+
+**场景：** 借用 Element 3 QUIZ 1 的 StarMart 案例。Karolina 是一家商店的兼职仓库助理，入职两周。第一天只简单参观了商店、认识了同事，培训讲了店面布局、客服标准和打卡；因为人手紧张，入职培训被缩短。一天晚上，她用旁边的移动梯子去取高处的重箱子。她没学过梯子和搬运，也不知道肩膀以上的货只有授权员工才能取。梯子不稳，她连人带箱子摔下来，手腕骨折。安全经理调查后认为入职培训不够，建议全面修改。
+
+**问什么：** 入职培训**应该包括哪些内容**。
+
+**涉及哪些方面：**
+- 入职培训的基本内容：3.3 Competent Workers，p294
+- 这家店特有的危害：3.3，p294（*additional topics … unique hazards*）
+
+**怎么写：** 一项内容 → 结合场景说明为什么要加。先写场景里点名的危害，再写通用内容。
+
+**示范：**
+1. *Manual handling and lifting techniques, as Karolina was lifting a heavy box when she fell and had not been trained.*
+2. *Safe use of ladders, including checking that a rolling ladder is stable before climbing it.*
+3. *Restricted activities, such as the rule that only authorised staff may handle items stored above shoulder height.*
+4. *The specific procedures for working in the stockroom.*
+5. *The main hazards in the stockroom and the precautions to take.*
+6. *Emergency procedures and exits.*
+7. *First aid procedures and who the first aiders are.*
+8. *How to report incidents and hazards, and who to report them to.*
+9. *PPE requirements.*
+10. *Workers' responsibilities under the health and safety policy and the key health and safety contacts.*
+
+#### Q3 ⭐⭐ *What types of training should be provided for each of the different types of worker?*（教材 p297：考官常从场景里考「缺了什么培训」）
+
+**场景：** 借用教材 p300–301 的 Vertex Logistics 案例。配送中心新装了自动分拣线，突然加了一个固定夜班。场地总监没和员工协商，也没评估夜班对司机疲劳的影响，就直接实施。一名员工向运营经理反映压力大、累坏了，经理说「多喝咖啡，坚强点」。运营经理写的分拣线风险评估，漏了清理堵塞时要断电上锁；主管们经常看着工人爬上运转中的传送带去拉卡住的箱子，装作没看见。屋顶工来修漏水，人事经理在前台登记、发了访客证，就让他们自己上屋顶，没人查他们的安全文件，也没有任何管控措施。叉车倒车撞上货架立柱，货架部分倒塌，主管只骂了司机，让大家赶紧清理继续干，没有记录，也没查原因，场地总监只听说「有点货损」。
+
+**问什么：** 按**不同的人**分别写需要什么培训。
+
+**涉及哪些方面：**
+- 管理层的培训：3.3 Competent Workers，p298–300
+- 教材对这个案例的建议：3.3，p302–303
+
+**怎么写：** 某人做错了什么 → 缺了什么培训。教材的思路：工人不报险兆 → 缺事故报告培训；承包商不安全作业 → 经理缺承包商管理和作业许可培训（p297）。
+
+**示范：**
+1. *The Site Director needs training in managing organisational change, as the night shift was introduced without assessing driver fatigue.*
+2. *The Site Director needs training in worker consultation, as workers were not consulted before their working hours changed.*
+3. *The Operations Manager needs risk assessment training, as the assessment for the sorting matrix missed clearing jams.*
+4. *The Operations Manager needs training in safe isolation (lock-out/tag-out), as there was no safe way to power down the matrix when it jammed.*
+5. *The Operations Manager needs training in managing workplace stress, as he told an exhausted worker to "drink more coffee and toughen up".*
+6. *The HR Manager needs contractor management training, as the roofers' safety documents were not checked.*
+7. *The HR Manager needs permit-to-work training, as work on the fragile roof was allowed without any controls.*
+8. *Shift Supervisors need active supervision training, as they ignored workers climbing onto live conveyors.*
+9. *Shift Supervisors need incident investigation and reporting training, as the racking collapse was not recorded or investigated.*
 
 ### 视频练习截图
 
 ![3.3 视频练习：评估工人能力时可以查什么](img/3.3-quiz-assessing-competence.png)
 
-> 视频练习要点：
-> - ✅ 专业团体会员；✅ 资格证书和培训记录；✅ 笔试、口试或实操考核；✅ 观察他们能否完成任务
-> - ❌「出过多少次事故」「有没有保险」
-> - 对应教材：p288–290
-
 ![3.3 视频练习：什么情况需要培训](img/3.3-quiz-when-training-needed.png)
-
-> 视频练习要点：
-> - ✅ 引进新设备、机器或软件；✅ 岗位变化；✅ 法律或指南变化；✅ 新员工入职；✅ 技能退化（复训）
-> - ❌「每次发生事故后」（我选错了）：只有调查发现培训是原因时才培训
-> - 对应教材：p291–292
-
-### 我的题目和案例
-
-#### Q:Based on the scenario only, suggest what types of training should be provided within the organisation to prevent this incident from reoccurring. (10)
-
-#### Q:You have been asked to redesign the content of the organisation's induction training. What contents should you include? (10)
-
-#### Q: What types of training should be provided for each of the different types of worker?
-
-- For instance, if staff fail to report near misses, the missing element is incident reporting training; if contractors are allowed to work unsafely, the gap lies in manager training on contractor control and permit-to-work systems.
 
 ## 3.4 Good Communication Within the Organisation（教材 p315–338）
 
+**大纲：** *Recognise how to improve health and safety culture at work*（良好的沟通是改善文化的手段之一）
+
 ### 考试重点
 
-**大纲：** 3.2 概述怎样改善安全文化：良好的沟通是改善文化的手段之一。
+#### ⭐⭐⭐ 怎样改善沟通（p335–338）
+- **开放的文化：** *active listening on safety tours*、*'no-blame' reporting culture*、*lead by example*、*open-door policies*
+- **双向反馈：** *two-way street … confirm they have actually understood*、*utilise safety representatives*、*H&S committees*（结果告诉全体员工）、*suggestion schemes and anonymous reporting*
+- **融入日常工作：** *H&S the very first item on the agenda*、*shift handovers*（交班的人说明新危险、坏设备和警示）、*company-wide campaigns*、*one-to-one appraisals*
+- **克服障碍：** *quiet areas free from distractions*、*limit the number of attendees*、*mix your methods*、*translation and the "buddy system"*、*rely on visuals over text*
+- **内容清楚：** *ditch the jargon*、*write clearer emails*、*pair pictures with text*、*use storytelling*
+- **用好渠道：** *interactive toolbox talks*、*noticeboards in busy locations, regularly updated*、*organise the intranet*、*verify understanding*（书面信息发出后，当面或打电话确认对方读了、懂了）
 
-**常考问法：**
-- 📣 *Based on the scenario only, give examples of how verbal communication between all workers at the café could be improved. (11)*（官方考试反馈 Task 3，考的是 3.2）
-- 📖 *How could health and safety communication be improved at this organisation? (10)*（p319）
-
-#### ⭐⭐⭐ 考官说多数人失分的原因（官方考试反馈 Task 3）
-1. 只说需要改进什么，**没写怎么做**
-2. 没写清**谁和谁沟通什么**（如经理 → 工人、老板 → 经理）
-3. 泛泛写沟通方法、沟通的重要性，或「用清楚的语言」「有同理心」，**不联系场景**
-4. 照抄场景不解释：只说「机器上没挂 Danger 牌」，没说「所以承包商不知道机器有故障」
-5. 句子不完整；11 分的题要写很多不同的点
-
-得分写法：场景里谁没把什么信息告诉谁 → 造成什么问题 → 具体怎么改（谁、用什么方式、确认对方理解）。
-
-#### ⭐⭐⭐ 怎样改善沟通（p335–338，「改进」题直接用）
-
-| 类别 | 做法 |
-|---|---|
-| **开放、可见的文化** | 高层巡视时主动倾听工人的顾虑；无责报告，真诚提出问题不受惩罚；经理以身作则（戴 PPE、看到隐患马上处理）；开门政策，经理和安全顾问容易接近 |
-| **协商和双向反馈** | 双向沟通：鼓励提问和反馈，确认对方真的听懂；通过工会或员工安全代表沟通；安全委员会开会，结果反馈给全体员工；意见箱和匿名报告 |
-| **把安全融入日常工作** | 所有会议第一项讨论安全，排在产量目标之前；**规范交接班**：交班人员向接班人员说明新危险、故障设备和安全警示；每月安全主题活动；一对一考核时谈安全表现 |
-| **克服障碍** | 在安静、没有干扰的地方开会和交底；控制人数，让每个人都能发言提问；口头、书面、图示结合；**翻译核心规定 + 伙伴制**（新人、派遣工跟有经验的同事）；用图片和视频帮助有语言障碍、不识字或阅读障碍的人 |
-| **内容清楚** | 不用行话、技术术语或法律腔；邮件简短，重点放最前面；图片配简短文字说明；讲故事、用专业视频吸引注意力 |
-| **用好具体渠道** | 班前会要互动，提前准备好问题引发讨论；公告栏放在食堂、更衣室等人多的地方，醒目并定期更新；内网安全信息分类清楚、容易找到；**重要的书面信息发出后，当面或打电话确认对方读了、懂了** |
-
-#### ⭐⭐ 三种沟通方式的优缺点（p319–324）
-评价场景里的沟通是否有效时用：方式本身的缺点 + 场景里的人（语言、识字、听力、视力）。
+#### ⭐⭐⭐ 口头、书面、图示的优缺点（p317–324）
 
 | 方式 | 优点 | 缺点 |
 |---|---|---|
-| **口头**（会议、交底、谈话、培训） | 面对面，能看表情；可以当场提问反馈、确认理解；适合简单指令；随时可以说 | 语言障碍、口音；行话；长而复杂的指令容易忘；噪声、干扰；听力障碍；讲的人表达不清或赶时间；传给多人时每次说法不一样（传话走样） |
-| **书面**（邮件、程序、公告、警示） | 适合长而复杂的信息，可以反复查看；每个人收到的内容一样；容易翻译；**有记录**，可用于审核和法律抗辩 | 不识字、阅读障碍、语言障碍、视力障碍；容易过时；太长没人看；不能当场提问、不能确认对方读懂；行话或法律腔看不懂；潮湿或脏的地方不能用纸 |
-| **图示**（海报、标志、视频、照片） | 大多数人看得懂；不受语言和识字限制；可以挂在显眼处；安全标志颜色有国际标准；制作便宜 | 看久了变成「墙纸」没人注意；图片意思不一定清楚，要配文字；会被损坏、涂改、撕掉、晒褪色；色盲和视力障碍的人看不全；视频难更新；标志多，更新费力 |
+| *verbal* 口头（会议、交底、谈话、培训） | 能看到表情；*two-way communication is possible*，*you can check their understanding*；适合简单指令 | 语言和口音；*jargon*；长指令记不住；噪声、干扰；听力障碍 |
+| *written* 书面（邮件、程序、公告） | 能反复看；每个人收到的一样；容易翻译；*a record … useful for audits and legal defence* | 不识字、阅读障碍、语言、视力；容易过时；太长没人看 |
+| *graphic* 图示（海报、标志、视频） | 大多数人看得懂，不受语言和识字限制；安全标志有国际标准 | 看久了成了 *"wallpaper"*；意思不一定清楚；会被损坏、褪色；色盲；视频难更新 |
 
-#### ⭐⭐ 为什么要多种方式结合（p317–318）
-- 不同的人对不同方式反应不同
-- 同一信息用不同形式重复，能强化信息、避免看久了麻木
-- 语言障碍：听不懂口头指令的外籍工人，可能看得懂配图的书面指令
-- 不识字或有阅读障碍的人
-- 书面沟通留下证据，可用于审核或法律抗辩
-- 有些方式更能吸引注意（视频、讲故事），法律腔的书面方针很快让人厌倦
-- 有些方式能反馈：口头交底可以提问，安全标志不能
-- 沟通是双向的：接收者要反馈，确认收到并理解（Schramm 模型，p318）
+所以要 *a combination of all three*（p317）。
 
-#### ⭐ 具体渠道的问题（p326–334）
-- **公告栏**：位置要选在员工常去的地方；多块公告栏难以维护，容易过时；内容不醒目就没人看（委员会纪要、方针几乎没人读）；不更新就会被贴满菜单、广告
-- **视频**：调动多种感官，讲故事有感染力；大多不能互动、没有知识检查；难更新
-- **内网**：存程序和报告表很方便，但工人很少主动去看 → 发邮件附链接；内容要分类清楚
-- **邮件**：容易群发，可以设已读回执、方便回复；但人们邮件太多不看，附件常被忽略 → 写短、重点放前面，重要信息电话或当面跟进
-- **班前会（toolbox talk）**：主管和班组的简短互动交底；要求每人签名会让人觉得是为了防索赔、走形式 → 登记出席即可；提前给经理准备好卡片和问题
+#### ⭐⭐ 沟通要双向（p318）
+*The receiver should provide feedback to confirm they have received and understood the message*（Schramm 模型）
 
-#### ⚠️ 易错
-- 「用清楚的语言」「有同理心」太泛，考官明确说这种不加分；要写具体做法
-- 问 verbal communication 就只写口头沟通的改进，不要写公告栏、邮件
-- 每点写清谁 → 谁 → 什么信息 → 怎样确认理解
-- 只是把信息发出去不等于沟通成功：要写**确认对方理解**（复述、提问、演示）
+#### ⭐ 具体渠道（p326–334）
+- 公告栏：放在人多的地方，定期更新，不然会被菜单、广告盖住
+- 内网：工人很少主动去看，发邮件附上链接
+- 邮件：写短，重点放前面；重要的再打电话或当面确认
+- 班前会 *toolbox talks*：主管和班组的简短互动；只让人签名会变味（p333）
 
-#### 答题句
-- *At shift handover, the night supervisor should tell the incoming day team which forklift has faulty brakes and ask them to repeat back that it must not be used until repaired.*
-- *The site manager should brief the contractor face to face on the machine fault before work starts and check that they have understood which machine is isolated.*
-- *Key safety rules should be translated into the workers' first languages, and each new agency worker should be paired with an experienced colleague who can demonstrate the safe method.*
-- *Toolbox talks should include questions for the team, so that the supervisor can check understanding rather than just collecting signatures.*
+### 易错点
 
-### 我的题目和案例
+1. **只说「需要改进」，没写怎么做。**（官方考官反馈 Task 3）
+2. **没写清谁和谁沟通什么**，例如经理→工人、老板→经理。（官方考官反馈 Task 3）
+3. **「用清楚的语言」「有同理心」、沟通为什么重要**这类泛泛的话，考官明确说不给分。（官方考官反馈 Task 3）
+4. **照抄场景不解释**：只说「机器上没挂 Danger 牌」，没说「所以承包商不知道机器的故障」。（官方考官反馈 Task 3）
+5. **题目问 *verbal communication*，只写口头沟通。** 考官说有人写成了各种沟通方式。（官方考官反馈 Task 3）
+6. **信息发出去不等于沟通成功**，要写怎样确认对方理解：复述、提问、示范。（p318、p338）
 
-#### Q:How could health and safety communication be improved at this organisation? (10)
+### 练习题
+
+#### Q1 ⭐⭐⭐ *Based on the scenario only, give examples of how verbal communication between all workers at the café could be improved. (11)*（官方考官反馈 Task 3）
+
+**场景：** 咖啡馆（官方考官反馈 2023 年 NG1）。一个月前，营业从每周 5 天改成 7 天，新招的兼职值班经理（SM）管其中两天。员工说活太多，SM 生气地说「这对生意好，这才最重要」。台阶常绊倒人，你跟老板提过，老板挂了块「小心台阶」的牌子。一台咖啡机坏了，老板给 SM 留了语音，说两天后承包商来修，要 SM 全程监督，SM 没回电话。那天下大雨，客人很多，SM 让你把室外桌椅搬进来放在通道上，你说地方不够，SM 说「快去弄，别把客人弄丢了」。承包商到了，柜台员工不知道有人要来，也不知道修什么，去问 SM，SM 说太忙，让员工自己去管。员工端着热饮被台阶绊倒烫伤，SM 慌了，不知道怎么办，你是唯一受过急救培训的人。SM 说之后再填事故记录，结果忘了。你打电话告诉老板，老板说会安排调查。
+
+**问什么：** 只根据场景，咖啡馆里**所有人之间的口头沟通**怎样改进。
+
+**涉及哪些方面：**
+- 怎样改善沟通：3.4 Good Communication Within the Organisation，p335–338
+- 口头沟通的优缺点：3.4，p320
+- 反馈环：2.6 Roles and Responsibilities of People Within the Organisation，p215–217
+- 管理层的态度：3.2 Management Commitment and Leadership Involvement，p279
+
+**怎么写：** 谁和谁 → 哪件事没说清 → 用什么方式说、怎样确认对方明白。
+
+**示范：**
+1. *The owner should speak to the SM directly about the faulty machine and the contractor visit, rather than leaving a voicemail, and check the SM understands they must supervise the contractor.*
+2. *The SM should tell the workers on shift that a contractor is coming and which machine is faulty, so the worker at the counter knows what to expect.*
+3. *The SM should brief the contractor in person on where they will be working and how busy the café is, instead of leaving it to a worker.*
+4. *The SM should listen calmly to workers' concerns about the workload, rather than reacting angrily, so workers feel able to raise problems.*
+5. *The SM should listen when a worker says there is not enough space for extra tables, and agree where furniture can go safely.*
+6. *Before changing to seven days a week, the owner should have discussed the extra workload with staff.*
+7. *The owner should talk to workers about the repeated trips on the step and agree a proper solution, rather than only putting up a sign.*
+8. *The owner should brief the SM on what to do in an emergency and who the first aiders are, as the SM panicked after the accident.*
+9. *The owner and the SM should hand over at the start of each shift, covering equipment faults, contractor visits and incidents.*
+10. *The owner should remind the SM that accidents must be recorded in the accident book straight away.*
+
+#### Q2 ⭐⭐ *How could health and safety communication be improved at this organisation? (10)*（教材 p319 例题）
+
+**场景：** 借用官方样卷的场景。建筑公司办公楼里有 20 名办公室员工，其中一人听力受损；另有 20 名流动施工人员，偶尔开车回办公室。合同经理难接近，被打扰时会骂人。工人怕被怪罪，不报告险兆，说报了也没人听。工人和经理之间没有正式的安全讨论。停车场的泛光灯坏了，没人报告。公告栏和内网上都没有安全方针，工人不知道方针长什么样。
+
+**问什么：** 公司的安全沟通**整体**怎样改进，口头、书面、图示都可以写。
+
+**涉及哪些方面：**
+- 怎样改善沟通：3.4 Good Communication Within the Organisation，p335–338
+- 三种方式的优缺点：3.4，p317–324
+- 协商和安全委员会：3.5 Cooperation and Consultation With the Workforce and Contractors，p340–341
+
+**怎么写：** 场景里哪里沟通不好 → 用什么方式改 → 为什么适合这些人。
+
+**示范：**
+1. *The policy should be displayed on noticeboards and the intranet and explained at a briefing, as workers do not know what it looks like.*
+2. *Managers should be approachable and have an open-door policy, as the contracts manager is abusive when interrupted.*
+3. *A no-blame reporting system should be introduced, as workers do not report near misses for fear of blame.*
+4. *Managers should tell workers what action has been taken on reported issues, so they see that reporting leads to change.*
+5. *Health and safety should be a standing item at team meetings, as there is no formal discussion between workers and managers.*
+6. *The operations manager should give toolbox talks to the mobile workers on car park rules, as they are rarely in the office.*
+7. *The worker with impaired hearing should be given important information in writing as well as verbally, and their understanding should be checked.*
+8. *Car park rules should be shown on clear signs with pictures and short text, so they are easy to understand.*
+9. *Workers should be told how and to whom to report defects such as broken floodlights.*
 
 ## 3.5 Cooperation and Consultation With the Workforce and Contractors（教材 p339–362）
 

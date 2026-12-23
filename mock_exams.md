@@ -23,6 +23,21 @@
 
 - 老师建议：把这张图打印出来，考试当天贴在电脑旁边。
 
+## 问法动词 → 怎么写
+
+先看清两件事：**based on the scenario only**（只用场景，不加理论）还是 **support your answer using the scenario**（理论 + 场景）；题目后面的 **Note**（不要写什么）。
+
+| 问法 | 要写什么 |
+|---|---|
+| **comment on the effectiveness / how effectively** | 评价：做到没有、做得好不好，正反两面都写，每点落到场景里的一件事 |
+| **comment on the positive aspects** | 只写做得好的，每点说明为什么好 |
+| **explain how … could improve** | 建议：每点写一个具体做法，再写为什么能改善 |
+| **identify / comment on breaches** | 找违反：义务的主体 → 场景里的事实 → 危及谁 |
+| **justify / persuade / what arguments** | 说服：先写预防和合理性，再列成本或好处，最后回到建议 |
+| **explain why** | 给理由：每点写原因和后果 |
+| **outline / describe** | 写要点：outline 每点一两句，describe 写得更详细 |
+| **based on the scenario only** | 只写场景事实 + 一句说明它的作用，不写理论 |
+
 # 二、我的错题（按考试整理，考前重点看这里）
 
 > 每道错题都可以单独看懂，不用回头翻场景：场景 → 题目 → 我写的 → 错在哪（带教材页码）→ 怎么改 → 换个场景。
