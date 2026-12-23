@@ -1130,6 +1130,9 @@ ISO 45001 条款 5.1 也要求领导承诺（p89）。
 3. **一点只讲一件事。** 「制定了方针」和「董事会签署了方针」是两个点，签署要单独说它体现了高层承诺。（p199；Mock 2 NorthBridge 错题，见 mock_exams.md）
 4. **只用场景时，后半句也不能加场景没有的事。** 场景只说设定了目标，不能写「目标已经达到」「资源已经充足」。（Mock 2 NorthBridge 错题，见 mock_exams.md）
 5. **每个部分都要写到**，按分值分配点数。（Mock 2 NorthBridge：Plan 3、Do 5、Check 2、Act 2）
+6. **同一件事，定下来和执行要分开归类。** 方针由董事会签署 → Plan；把方针张贴到现场 → Do。（Mock 2 NorthBridge 视频讲评，见 mock_exams.md「PDCA 归类」）
+7. **发现问题归 Check，拿结果去改进归 Act。** 每周检查并记录 → Check；在月度会议上分享检查结果 → Act。（Mock 2 NorthBridge 视频讲评）
+8. **调查本身归 Check，调查之后的行动归 Act。** 调查找到根本原因 → Check；采取纠正措施、向全员分享结果、改变监督做法 → Act。按 ISO 45001 写；HSG65 把调查也放在 Act，见第 1 条。（Mock 2 NorthBridge 视频讲评；p181–183）
 
 ### 练习题
 
