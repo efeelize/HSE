@@ -4,6 +4,7 @@ QA.md
 
 > 读题 → 在这里找到题型，看从哪几个角度写、翻哪几课哪几页 → 翻到那几课，看「考试重点」和「易错点」→ 回到场景里找对应的事。
 > 每学完一课，把新的角度补进相关题型。
+> 星级：⭐⭐⭐ 官方考过，或答这类题必须用到 ｜ ⭐⭐ 教材例题、常用考点 ｜ ⭐ 了解即可
 
 ## 安全文化 Health and safety culture
 
@@ -122,7 +123,7 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 ## 3. 说服管理层投入（财务和法律理由）（1.2–1.3） 📋 ✏️
 - 问法：*Justify / persuade management to implement …*
 - 得分点：**先写预防和合理性**（建议能避免成本、合理可行、不作为代价更大、对投诉不作为会加重罚款），**再列成本**，每项回到 *This can be avoided if the proposals are implemented.*
-- 查：mock_exams.md 答题规则第 6 条；Mock 1 Task 2
+- 查：mock_exams.md 答题表达库第 8 类；Mock 1 Task 2
 
 ## 4. 执法机构：powers vs actions（1.3） 📋
 - 问法：*Comment on the application of powers by the inspector / What actions could the inspector take?*
@@ -163,7 +164,7 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 - 问法：*Using PDCA, comment on … / Which part of PDCA is …?*
 - 得分点：Plan（风险评估、法规清单、目标）、Do（培训、沟通、采购和承包商、运行控制）、Check（检查、险兆分析、内审、管理评审）、Act（纠正措施、持续改进）；每部分都要有点
 - ⚠️ 管理评审和事故调查：ISO 45001 放 Check，HSG65 放 Act，写明依据
-- 查：QA 2.3（Northwood 案例）；Mock 2 NorthBridge；mock_exams.md 答题规则第 8 条
+- 查：QA 2.3（Northwood 案例）；Mock 2 NorthBridge；mock_exams.md「PDCA 归类」
 
 ## 12. ILO-OSH 某个要素要做什么（2.2） 📋
 - 得分点：5 要素 Policy / Organising / Planning & implementation / Evaluation / Action for improvement，中心是 Audit；每个要素的具体要求见 QA 2.2
@@ -952,7 +953,7 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 #### ⭐⭐⭐ 说服题的写法
 1. 先承认起步的困难（成本、时间），再说明好处更大
 2. 从好处四组里挑 12 个点，每点结合场景（客户要不要认证、事故多不多、记录全不全）
-3. 参考 mock_exams.md 答题规则第 6 条
+3. 参考 mock_exams.md 答题表达库第 8 类
 
 #### ⚠️ 易错
 - 不写「认证能消除所有事故」或「认证保证守法」
@@ -1662,103 +1663,117 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 
 ## 3.5 Cooperation and Consultation With the Workforce and Contractors（教材 p339–362）
 
+**大纲：** *Recognise how to improve health and safety culture at work*（让员工参与、先协商再决定，是改善安全文化的办法之一）
+
 ### 考试重点
 
-**大纲：** 3.2 改善安全文化的手段之一：与员工协商、让员工参与；共用场所里各单位之间的合作。
-
-**常考问法：**
-- 🧪 *What formal meetings could you plan, that are likely to help improve consultation in this workplace? (5)*（官方样卷 Task 4；p341）
-- 📖 *Suggest a possible agenda for future health and safety committee meetings. (10)*（p356）
-- 可能问法：评价安全委员会是否有效；员工参与有什么好处；共用场所怎样合作（和 1.8 一起复习）
-
-#### ⭐⭐⭐ 协商 ≠ 沟通（p339）
-- **沟通**：传递信息，可以是单向，也可以是双向
-- **协商**：在**做决定之前**征求对方意见。决定做完了才问，对文化有害
-- 场景里「管理层先定好新排班，再通知工人」→ 是沟通，不是协商
+#### ⭐⭐⭐ 协商和沟通的区别（p339）
+- *consultation* 协商：**做决定之前**征求员工意见，例如改工时之前先问员工有什么影响、支不支持
+- *communication* 沟通：传递信息，单向、双向都算，例如通知大家下周开始换班
 
 #### ⭐⭐⭐ 协商的方式（p340–341）
-「formal meetings」题只写**正式会议**，并联系场景说明为什么能改善协商：
-- **安全委员会**：管理层和员工代表定期开会
-- 例行班组会议把安全作为固定议题
-- 全员大会（town hall）
-- 班前会（toolbox talk）
-- 专项工作组：工人和经理一起解决某个具体问题
+- **正式会议：**
+  - *H&S committee*：安全委员会，管理层代表和员工代表一起开
+  - *a standing item on the agenda of routine team meetings*：班组例会每次都谈安全
+  - *special workforce meetings / "town hall"*：全体员工大会
+  - *special working groups*：工人和经理一起解决某一个具体问题
+  - *toolbox talks*：主管和班组的班前会
+- **不是正式会议：** *one-to-one discussions* 一对一谈话、*walkabouts* 巡视时聊天、*staff surveys* 问卷、*suggestion schemes* 意见箱
 
-其他方式（不属于正式会议）：一对一谈话、管理层巡视时的非正式交流、让员工参与风险评估、问卷调查、意见箱、内网投票、公告栏和简报（要鼓励反馈）
+#### ⭐⭐⭐ 安全委员会怎样才有效（p355–360）
+- *neither group significantly outnumbered*：管理层和员工代表人数相当，各部门都有人（p355）
+- *enough seniority and authority*：管理层代表能当场拍板、批钱批人（p358）
+- *time, training, and support*：员工代表有时间参加，也受过培训（p358）
+- *regularly, such as quarterly*；*agendas circulated in advance*：定期开，议程提前发（p359）
+- *deadlines and named responsible persons*：每项行动写明谁做、什么时候做完，下次会议检查（p360）
+- *communicated to all employees*：会议结果告诉全体员工（p360）
 
-#### ⭐⭐⭐ 有效安全委员会的特点（p355–360，评价题直接用）
+#### ⭐⭐ 委员会议程（p359、p361）
+固定议题的原文见下面练习题 Q2。
 
-| 特点 | 有效 | 场景里无效的迹象 |
-|---|---|---|
-| 目的和范围 | 定位为协商和战略机构，覆盖所有部门 | 只讨论日常琐事；漏掉某些部门 |
-| 人数和结构 | 人数适中；大组织分两级（场所委员会 + 集团委员会） | 人太多开不出结果；人太少代表不了员工 |
-| 成员 | 管理层和员工代表人数均衡；管理层代表**有职级和权限**拍板、调资源；员工代表有时间、培训和支持 | 全是经理；管理层代表做不了主 |
-| 态度 | 合作、互相尊重、找解决办法，不互相指责 | 「us and them」对立（p362 案例） |
-| 角色 | 主席控制议程，秘书写纪要、跟踪行动 | 没人主持，开成聊天会 |
-| 权限 | 能提建议，在一定范围内能做决定；上报的建议要有回复时限 | 建议总被忽视 → 失去公信力 |
-| 会议 | 定期开（如每季度）；提前发议程；纪要写清行动、负责人、期限 | 很久不开；没有纪要 |
-| 信息 | 能看到事故、险兆数据，检查、审核结果，绩效指标 | 没有数据，只凭感觉讨论 |
-| 高层参与 | 高层出席，并跟进、给资源 | 高层不来，或来了不落实 |
-| 跟进 | 每项行动有期限和负责人，下次会议检查进度 | 同一问题反复讨论没人处理（talking shop） |
-| 反馈 | 会议结果通过公告栏、简报、班前会告诉全体员工 | 员工不知道开会讨论了什么 |
-| 评估 | 定期评估委员会本身：出勤率、行动完成率、员工反馈 | 从不评估 |
+#### ⭐⭐ 员工参与的好处（p346–347、p353–354）
+- *better hazard identification*：工人最清楚自己面对的危害
+- *realistic and practical solutions*：措施在现场行得通。Will 没问工人就买了 50 副手套，太滑，全部退回（p354）
+- *a sense of ownership*：自己参与定的程序，更愿意遵守
+- *reduced resistance to change*：参与过的人，更容易接受新做法
 
-#### ⭐⭐ 委员会议程（p359、p361，「议程」题直接用）
-- 确认上次会议纪要
-- 检查上次行动的进度
-- 事故、险兆、职业病报告和调查结果
-- 检查、审核、调查问卷的结果
-- 变更对安全的影响（新设备、新流程）
-- 培训需求和资源计划
-- 新法律或指南的影响
-- 不合规情况的讨论，商定改进办法
-- 员工代表提出的问题
+#### ⭐⭐ 共用场所的合作（p348–351，和 1.8 Organisations Who Share Workplaces 一起看）
+- *landlord* 房东和 *tenants* 租户各管各的，走廊、电梯、疏散通道没人管（p349）
+- 改进：职责写进租约 *tenancy or lease agreements*、成立 *liaison group* 定期开会（p349）、全楼用同一套疏散安排、每家指定一名联系人（p350）、一起检查公共区域 *joint inspections*（p351）
 
-#### ⭐⭐ 员工参与的好处（p345–347）
-- 危害识别更全面：工人最清楚自己面对的危害
-- 控制措施更实际、更可行
-- 工人参与设计的程序，更愿意遵守
-- 及早发现新风险；新 PPE、新流程先试用，避免浪费（Will 的 £500 手套案例）
-- 对变化的抵触更少；士气更高；信任和沟通更好
-- 事故和险兆更少；满足法律要求
-- 能提醒管理层照顾弱势群体（年轻人、残障员工、孕妇）
+#### ⭐ 安全代表的权利（p342–343，和 1.4 The ILO and Their Conventions/Recommendations p68–69 一起看）
+重大变化之前要被协商；履职时不能被解雇或处罚；有带薪时间履职和培训；能进入所有工作区域和工人交谈。
 
-#### ⭐⭐ 安全代表的权利（R164 para 12(2)，p342–343）
-- 获得足够的安全信息，能评估影响安全的因素、提出改进建议
-- 重大安全措施实施前被协商；工作流程、岗位变化前参与讨论
-- 履职时不被解雇或受到其他不利对待
-- 能进入所有工作区域，在工作时间和工人谈安全
-- 能自由联系劳动监察员
-- 有带薪时间履职和参加培训；可以咨询专家
+### 易错点
 
-#### ⭐⭐ 共用场所的合作（p348–351，和 1.8 一起复习）
-- 法律依据：C155 第 17 条、R164 第 11 段，同时在一个场所作业的单位必须合作
-- 困难：各租户各管各的；公共区域（走廊、电梯、疏散通道）归谁管不清楚；各单位标准不同
-- 改进：明确公共区域职责并写进租约；共享风险评估和应急程序；成立联络小组定期开会；全楼统一一套疏散安排；联合入职培训；联合检查并共享结果；每家指定一名联系人；新租户入住或布局变化时重新评审
+1. **先决定、再通知，不是协商。**「管理层定好新排班，然后告诉工人」只是沟通。（p339）
+2. **问 *formal meetings*，不写问卷、意见箱、巡视聊天。**（p340–341）
+3. **开了会，不等于委员会有效。** 同一个照明问题讨论三次还没修，就是 *talking shop*（只说不做）。（p357）
+4. **委员会不负责日常监督工人。** 它讨论方针、计划、监测结果和事故教训。（p357）
+5. **没有权限的委员会，效果差。** 教材的例子：委员会只能向上提建议，再等管理层批准。（p357）
+6. **C155 没有要求**「每年选一次安全代表」，也没有要求「雇一名全职带薪的安全代表」。它要求的是和代表协商、让代表受到培训。（视频练习）
+7. **安全代表最好自愿。** 硬指派的人，可能没有热情。（p343）
 
-#### ⚠️ 易错
-- 先决定再问 ≠ 协商；协商要在决定之前
-- 问 formal meetings 就只写正式会议，不写问卷、意见箱
-- 安全委员会是协商和战略机构，不负责日常安全监督
-- 安全代表最好是自愿的，硬指派的人往往没有热情（p343）
+### 练习题
 
-#### 答题句
-- *A health and safety committee with a balance of managers and elected worker representatives should meet quarterly, so that workers' concerns about the night-shift lighting are discussed before decisions are made.*
-- *Management should consult workers before introducing the new shift pattern, rather than informing them after the decision has been made.*
-- *Actions agreed at the committee should have named owners and deadlines, and progress should be reviewed at the next meeting, so that it does not become a talking shop.*
+#### Q1 ⭐⭐⭐ *What formal meetings could you plan, that are likely to help improve consultation in this workplace? (5)*
+*Note: You should support your answer, where applicable, using relevant information from the scenario.*（官方样卷 Task 4）
+
+**场景：** 建筑公司的办公楼，有 20 名办公室员工和 20 名流动施工人员。停车场多次发生险兆，工人怕被怪罪，不敢报告；报了也没人听。工人和经理之间没有正式的安全讨论，上一次安全委员会是一年多以前。有工人提议大家都倒车入位，运营经理说「没什么好担心的」。
+
+**问什么：** 安排哪些**正式会议**，让员工**在决定之前**能说上话。
+
+**涉及哪些方面：**
+- 有哪些正式会议可以选：3.5 Cooperation and Consultation With the Workforce and Contractors，p340–341
+- 委员会怎样开才有用：3.5，p355–360
+- 改变之前要先问安全代表：1.4 The ILO and Their Conventions/Recommendations，p68–69
+
+**怎么写：** 什么会、谁参加 → 解决场景里的哪个问题。
+
+**示范：**
+1. *A health and safety committee should meet every three months, as the last meeting was over a year ago.*
+2. *Health and safety should be a standing item at team meetings, as there is currently no formal discussion between workers and managers.*
+3. *A working group of office workers, construction workers and managers should discuss the car park, including the worker's idea of reversing into spaces.*
+4. *The operations manager should hold toolbox talks with the mobile workers and ask for their views on parking and reversing.*
+5. *Managers should meet elected safety representatives regularly, so that representatives can raise near misses for workers who are afraid of being blamed.*
+6. *A meeting of all workers should be held before new parking rules are introduced, so that they can comment first. The worker with impaired hearing should be supported to take part.*
+
+#### Q2 ⭐⭐ *Suggest a possible agenda for future health and safety committee meetings. (10)*（教材 p356 例题）
+
+**场景：** 这里借用 Q1 的场景来练。
+
+**问什么：** 委员会开会要**讨论哪些事**。不是问委员会怎样才有效。
+
+**涉及哪些方面：**
+
+教材列的固定议题（p361）：
+- *agreeing on the accuracy of the minutes from the last meeting*：确认上次会议记录没有写错
+- *reviewing progress against previously agreed actions*：上次说好要做的，做了没有
+- *reviewing incident statistics and investigation findings*：最近出了哪些事故、险兆，查出什么原因
+- *reviewing the findings from inspections and audits*：检查和审核发现了什么问题
+- *considering the H&S impact of any changes*：准备改的事，会不会带来新危险
+
+教材要求委员会还要做到（p361）：
+- *the views of … Representatives are heard*：员工代表说出工人的问题
+- *assist in setting H&S policies and rules*：员工代表一起定规则
+- *the effects of new H&S laws are considered*：新法律出来，公司要怎么做
+- *reports of non-compliance are discussed*：有人不守规矩，双方一起商量怎么改
+
+另外还有（p359）：*training needs and resource planning* 谁需要培训，需要多少钱和人
+
+**怎么写：** 议题 → 场景里要讨论的那件事。
+
+**示范：**
+1. *Progress on previous actions: check whether the actions agreed at the last meeting, over a year ago, were completed.*
+2. *Incidents and near misses: discuss the recent car park near miss and the earlier ones that workers did not report.*
+3. *Inspection findings: discuss the poor lighting and the floodlights that were not working.*
+4. *Changes: consider the safety impact of asking everyone to reverse into parking spaces.*
+5. *Policy: discuss how the health and safety policy will be shared with workers, as none of them know what it looks like.*
+6. *Workers' concerns: representatives report why workers are afraid to report near misses.*
 
 ### 视频练习截图
 
 ![3.5 视频练习：ILO C155 对协商的要求](img/3.5-quiz-c155-consultation.png)
-
-> 视频练习要点：
-> - ✅ 雇主应与安全代表协商；✅ 安全代表应接受充分培训；✅ 应有代表工人的安全代表
-> - ❌「每年选举一次安全代表」「雇用一名全职带薪安全代表」：C155 没有这样的要求
-> - 对应教材：p342（C155 第 19、20 条）
-
-### 我的题目和案例
-
-#### Q:What formal meetings could you plan that are likely to help improve consultation in this workplace? Note: You should support your answer, where applicable, using relevant information from the scenario.
 
 ## 3.6 Human Factors（教材 p363–377）
 
@@ -1766,11 +1781,20 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 
 ### 考试重点
 
-- **human factors 包括三类**（p363–364）：organisational、job、individual。工人出错（*mistakes*）或违规（*violations*），背后都可以从这三类找原因。
-- **organisational 组织因素**（p365–367）：*lack of management commitment* 管理层不重视、*management behaviour* 管理层的言行、*unrealistic targets and deadlines* 目标和期限不现实、*lack of resources* 资源不足、*shift patterns* 排班、*lack of supervision* 缺乏监督、*one-way communication* 单向沟通、*blame culture* 指责文化、*lack of systems and procedures* 缺少制度
-- **job 工作因素**（p368–371）：*cluttered work area* 现场杂乱、*environment* 温度照明噪声、*confusing displays and controls* 仪表和控制难懂、*impractical procedures* 程序不实际、*unsuitable tools* 工具不合适、*uncomfortable PPE* PPE 影响操作（安全帽挡住上方视线 → 工人摘掉；厚手套没有触觉 → 抓不稳零件，p369）、*interruptions* 经常被打断、*spikes in workload* 工作量突然增加
-- **individual 个人因素**（p372–375）：*lack of competence / experience* 能力经验不足、*fatigue* 疲劳、*ill health* 生病、*attitude* 态度、*personality* 性格、*age* 年龄、*language barriers* 语言障碍、*poor hazard awareness* 危险意识不足、*complacency* 麻痹大意
-- **三者联系**（p376–377）：通常是组织因素导致工作因素和个人因素，例如 *poor shift patterns → fatigue*、*cheap PPE → workers remove it*。个人因素管不了，但能用组织和工作上的安排减轻：*drug and alcohol testing*、*changing shift patterns*、*job rotation*。
+#### ⭐⭐⭐ human factors 包括三类（p363–364）
+organisational、job、individual。工人出错（*mistakes*）或违规（*violations*），背后都可以从这三类找原因。
+
+#### ⭐⭐⭐ organisational 组织因素（p365–367）
+*lack of management commitment* 管理层不重视、*management behaviour* 管理层的言行、*unrealistic targets and deadlines* 目标和期限不现实、*lack of resources* 资源不足、*shift patterns* 排班、*lack of supervision* 缺乏监督、*one-way communication* 单向沟通、*blame culture* 指责文化、*lack of systems and procedures* 缺少制度
+
+#### ⭐⭐⭐ individual 个人因素（p372–375）
+*lack of competence / experience* 能力经验不足、*fatigue* 疲劳、*ill health* 生病、*attitude* 态度、*personality* 性格、*age* 年龄、*language barriers* 语言障碍、*poor hazard awareness* 危险意识不足、*complacency* 麻痹大意
+
+#### ⭐⭐ job 工作因素（p368–371）
+*cluttered work area* 现场杂乱、*environment* 温度照明噪声、*confusing displays and controls* 仪表和控制难懂、*impractical procedures* 程序不实际、*unsuitable tools* 工具不合适、*uncomfortable PPE* PPE 影响操作（安全帽挡住上方视线 → 工人摘掉；厚手套没有触觉 → 抓不稳零件，p369）、*interruptions* 经常被打断、*spikes in workload* 工作量突然增加
+
+#### ⭐⭐ 三者联系（p376–377）
+通常是组织因素导致工作因素和个人因素，例如 *poor shift patterns → fatigue*、*cheap PPE → workers remove it*。个人因素管不了，但能用组织和工作上的安排减轻：*drug and alcohol testing*、*changing shift patterns*、*job rotation*。
 
 ### 易错点
 
@@ -1785,6 +1809,57 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 9. 问 ***positively* / *to what extent*** 时，要写做得好的组织安排，再用不足说明「程度」，不要只写问题。（Compassa 视频 Task 7）
 10. 每点写完 **so** 后面的结果，不要只复述场景。（咖啡馆练习）
 11. **违规还是失误，要看是不是明知故犯。** 工人知道必须戴安全帽，为了看清头顶故意摘掉 = 违规 *violation*；本想抓稳零件，因手套太厚失手 = 失误 *mistake*。场景只说「没戴安全帽」，判断不了是哪种（p364）。（我的笔记）
+
+### 练习题
+
+#### Q1 ⭐⭐⭐ *What organisational factors could have contributed to the accident? (12)*（官方考官反馈 Task 6a）
+
+**场景：** 咖啡馆很忙，员工端着热饮，为了躲开坐在加桌旁的客人，被台阶绊倒烫伤。完整场景和练习见 mock_exams.md「场景练习：咖啡馆」，先自己判断，再看答案。
+
+**问什么：** **公司管理上**的哪些事，**导致了这次**摔倒。
+
+**涉及哪些方面：**
+- 经理怎么说、怎么决定：3.6 Human Factors，p365–366
+- 人手和工作量：3.6，p366
+- 台阶以前绊倒过人，有没有真正解决：3.6，p367；3.1 Health and Safety Culture，p267–268
+
+**怎么写：** 谁做了什么 → *so* 员工因此怎样更容易摔倒。
+
+**示范：** *The owner knew people had tripped on the step but only put up a sign, so the hazard remained.*（其余的点在 mock 的答案里）
+
+#### Q2 ⭐⭐⭐ *What individual human factors of workers could have contributed to the accident? (8)*
+*Note: You do not need to consider the café owner and shift manager's individual human factors.*（官方考官反馈 Task 6b）
+
+**场景：** 同上。另外：员工反映活太多，被经理生气地顶了回去；大家都不想在她当班的日子上班；最近一个月病假明显增加。
+
+**问什么：** **员工本人**的哪些状态或特点，让事故更容易发生。Note 说了，老板和经理不写。
+
+**涉及哪些方面：**
+- 疲劳：3.6 Human Factors，p373
+- 危险意识、习惯了就不当回事：3.6，p373–375
+- 态度和情绪：3.6，p374；怕受处分，看 3.1 Health and Safety Culture，p267
+
+**怎么写：** 场景里的迹象 → 员工可能处于什么状态 → 对这次事故有什么影响。场景没有明说的，用 *may*。
+
+**示范：**
+1. *Workers may have been fatigued from serving a high volume of customers, so they reacted more slowly.*（考官点名的得分点）
+2. *Workers may have had poor hazard awareness, as they carried hot drinks through a crowded area with a known trip hazard.*（考官点名的得分点）
+3. *Workers may have become disheartened, as the SM angrily dismissed their concerns, so they stopped speaking up about hazards.*（考官说很多人漏了）
+4. *Workers may have feared being disciplined, so they rushed instead of slowing down to work safely.*（考官说很多人漏了）
+5. *Workers may have become complacent about the step, as no one had been seriously injured before.*
+
+#### Q3 ⭐⭐ *To what extent do organisational factors appear to influence health and safety behaviour positively at Garden Space? (13)*（Compassa 视频例题 Task 7a）
+
+**场景：** 手上只有题目截图，没有 Garden Space 的完整场景，所以这里不写示范。
+
+**问什么：** 公司的管理，**在多大程度上让员工更安全地做事**。
+
+**涉及哪些方面：**
+- 经理自己守规矩，员工会跟着守：3.6 Human Factors，p366；3.2 Management Commitment and Leadership Involvement，p279
+- 双向沟通、让工人参与决定：3.6，p366；3.5 Cooperation and Consultation With the Workforce and Contractors，p346–347
+- 给够人、钱、时间和监督：3.6，p366–367
+
+**怎么写：** 公司做了什么好事 → 员工的行为因此怎样变好。再写没做好的地方，说明这种好的影响**有多大**。
 
 ### 视频练习截图
 

@@ -82,7 +82,7 @@
   - 经理说「不归我管」→ 他们不了解自己的职责 → 雇主没有提供必要的培训
   - 工人的义务可以拆成两点写：照顾自己 / 照顾他人
 - Task 2
-  - 预防和合理性的 5 个论据（见答题规则第 6 条）
+  - 预防和合理性的 5 个论据（见答题表达库第 8 类）
   - 保费上涨、法院费用、急救的时间和耗材、设备和电路损坏
 
 ### 老师说我写得好的
@@ -142,6 +142,11 @@
 - ✅ *…so managers could see which hazards needed action.*
 
 ### PDCA 归类（视频讲解，我容易分错的）
+
+![老师提示：PDCA 题考的是能否区分管理体系的四个部分](img/exam-tip-pdca-four-parts.png)
+
+老师在 2.3 视频里说：这类题一部分是在考你能不能分清管理体系的四个部分，看到场景要能认出哪些属于 Plan。
+
 - 差距分析、和员工一起巡查车间 → **Check**（检查原有做法和集团要求的差距）
 - 方针由董事会签署 → Plan；在现场张贴 → Do
 - 主管记录进展并在例会汇报 → Check
@@ -298,67 +303,7 @@
 - **第二轮多选了 8、9**：看到经理做得不好就写，没核对和这次事故有没有关系。
 - **写英文时没写结果**：只写了「员工说地方不够，经理坚持放桌子」，没写 so 后面的「所以更容易绊倒」。考官反馈说，照抄场景、不加解释会丢分。
 
-# 三、我的答题规则
-
-## 1. 按分值写点
-- 10 分的题写 **12 个点左右**，5 分的题写 6–7 个点（More points than marks）。
-- **一点一段，不合并**，让考官一眼能数清。
-- **能拆就拆**，一个点只讲一件事。例如：
-  - 照顾**自己**的安全 / 照顾**他人**的安全
-  - 罚款 / 法院费用 / 辩护费
-  - 赔偿（有保险）/ 保费上涨
-- 字数紧张时，压缩每个点里的句子，**不减少点数**。
-- 分小问的题，每个小问单独封顶：(a) 3 分就写 4 点左右，多写的点**不会**挪到别的小问。
-
-## 2. 每个点三步（P.E.E.）
-1. **Point**：没做到什么义务，或者是哪一项成本
-2. **Evidence**：场景里的具体事实
-3. **Explain**：后果是什么，或者怎样做才合理
-
-> English: *The employer failed to provide adequate supervision (Point). Team leaders did not enforce the storage instruction given at induction (Evidence). It would be reasonable to check that the rule is followed (Explain).*
-
-## 3. 义务要写准
-- **义务的主体要对。** R164 para 10 的义务是**雇主**的，team leader 只是没做到的人。
-  - ❌ *the team leader should implement effective supervision*
-  - ✅ *the employer should provide adequate supervision, but team leaders failed to enforce…*
-- **工人的义务要写清危及谁。** R164 para 16(a) 是照顾**自己和他人**的安全，不是照顾「工作环境」。
-- 条款编号可写可不写，**义务的措辞要准**（标准答案没有写编号）。
-
-## 4. 场景证据要具体
-- 写到一件具体的事：不写 *what workers do*，写 *the storage instruction*。
-- 教材里的例子不要照搬（制造业的 clean-up、damaged materials），换成场景里的行业。
-- 题目写「Note: based on the scenario only」→ 只写场景事实 + 一句说明它的作用，不写理论。
-
-## 5. 推断的尺度
-- **从场景事实出发的推断可以得分。** 例：经理说「不是我负责」→ 说明不了解自己的职责 → 雇主没有提供必要的培训。
-- 场景**完全没提**的内容不要写。
-- **不要把结果写早**：场景只说设定了目标，就不能写目标已经达到。
-- **不要夸大**：场景没说的程度和性质不要加（普通例会不等于正式的管理评审）。
-- 推断用这个口吻：*There is no evidence in the scenario that…*
-
-## 6.「说服管理层 / justify」类的题
-- **先写预防和合理性，再列成本。**
-  - 实施建议可以避免下面的成本
-  - 未保险成本是保险成本的 8–36 倍
-  - 不作为的成本远大于行动的成本
-  - 这些开支在法庭上会被认为是合理的
-  - 对投诉和事故不作为，罚款会被加重
-- 每个成本最后回到：*This can be avoided if the proposals are implemented.*
-
-## 7. 语言
-- 小的拼写和语法错误不影响得分，**意思清楚**最重要。
-- 每句要有主语和动词，一句只写一条因果。
-- 写场景里已经发生的事，用**过去时**。
-
-## 8. 分小问、按 PDCA 评价的题
-- 按**这件事起什么作用**归类，不看场景里的先后顺序。
-- 各部分的内容和容易归错的项目，见 QA.md「题型速查」第 11 条。
-
-![老师提示：PDCA 题考的是能否区分管理体系的四个部分](img/exam-tip-pdca-four-parts.png)
-
-- 老师在 2.3 视频里说：这类题一部分是在考**你能不能分清管理体系的四个部分**，看到场景要能认出哪些属于 Plan。
-
-# 四、答题表达库（按答题功能分）
+# 三、答题表达库（按答题功能分）
 
 > 用法：想好要写的点 → 在这里找句型 → 换成场景里的人和事，自己打字写。不要整句照搬，考后面试会问你写的每一点。
 > 这里只放句型骨架。每类后面的「查」是 HSE_eng.md 里可以接着看的词条。
@@ -421,12 +366,19 @@
 
 ## 8. 说服管理层、讲成本
 
+先写这 5 个论据，再列具体成本：
+1. 实施建议可以避免后面列的成本
+2. 未保险成本是保险成本的 8–36 倍
+3. 不作为的成本远大于行动的成本
+4. 这些开支在法庭上会被认为是合理的
+5. 对投诉和事故不作为，罚款会被加重
+
 - *These costs can be avoided if the proposals are implemented.*
 - *Uninsured costs are usually far higher than insured costs, such as lost production, sick pay and fines, which cannot be insured.*
 - *The cost of inaction is far greater than the cost of action.*
 - *Investigating the incident would take up management time.*
 - *Although there are initial hurdles such as cost and time, these are outweighed by the long-term benefits.*
-> 查：QA 1.2 考试重点；⭐ Hurdles（2.4）；答题规则第 6 条
+> 查：QA 1.2 考试重点；⭐ Hurdles（2.4）
 
 ## 9. 连接和追加
 
@@ -442,7 +394,12 @@
 - *The … reduced the worker's ability to …, which may have led to …*
 - *The … may have encouraged workers to …, exposing them to …*
 
-# 五、场景职务 ↔ 教材角色速查（Element 1–4 Mock 通用）
+## 11. 协商（3.5）
+
+- *Management should consult workers before introducing the new shift pattern, rather than informing them after the decision has been made.*
+- *Actions agreed at the committee should have named owners and deadlines, and progress should be reviewed at the next meeting, so that it does not become a talking shop.*
+
+# 四、场景职务 ↔ 教材角色速查（Element 1–4 Mock 通用）
 
 > 做任何 Mock 题（无论是 Element 1 义务、Element 2 职责/PDCA、Element 3 培训/文化，还是 Element 4 调查/检查），**不要死背英文头衔，看「权力范围 + 场景里他在干嘛」**，归进下面 6 个角色桶里再套答题句型。
 
@@ -457,15 +414,7 @@
 | **Specialist Roles**<br>（专职支持人员） | `H&S Adviser / Officer / Coordinator`, `OH Adviser`, `Safety Engineer`, `Consultant` | 专职提供安全、健康或工程技术建议的人 | **1.7 胜任能力**：选顾问看资质/经验/PI 险；**顾问只提建议，不替雇主背责** | **2.6 汇报线**：职位太低或只有 `dotted line` 会管不动生产经理 | **3.03**：自身 CPD 培训、学会与工会代表合作；**4.12**：协助内部/独立审核 |
 | **Worker Representatives**<br>（员工代表） | `Safety Representative`, `Trade Union Rep`, `HSR` | 代表一线员工在安全委员会发声、与管理层沟通 | **1.4 权利（R164）**：带薪履职、免费培训、查阅事故记录、无报复投诉 | **3.05 间接协商**：参与安全委员会、避免 `"us and them"` 对立 | **3.03**：安全代表履职培训；**4.x**：陪同联合检查、讨论审核与调查结果 |
 
-## 2. Mock 考场最容易踩的 4 个职务坑
-
-1. **主体写错（Mock 1 已踩过）**：场景里是 `Team Leader` 或 `Shift Manager` 没管好，但 **1.4 义务的主体是 Employer（雇主）**。
-   - ✅ *The employer failed to provide adequate supervision, as shift supervisors turned a blind eye to workers bypassing guards.*
-2. **`Manager` 不一定是中层**：小公司里的 `General Manager` / `Site Manager` 如果就是全场最高负责人，按 **Top Management** 答；大厂里的 `Site Director` 也是最高层。**看谁定预算、谁管全体**。
-3. **`HR Manager` / `Receptionist` 跨界管承包商**：场景里让 HR 接待屋顶工、只发访客牌就放行（p301），得分点是**管理层把高风险审查交给了没有受过 RAMS / PTW 培训的人**，不能默认“这是 HR 该懂的”。
-4. **安全员被当成“背锅侠”**：只要场景里经理说 *“Pass it to the H&S team”* 或安全员管不动各部门，立刻写两点：① 日常安全落实在 **line managers**，H&S 团队只提建议；② 提高安全岗位的汇报层级（`direct reporting line to MD`）。
-
-## 3. 按角色直接套用的 P.E.E. 英文句型
+## 2. 按角色直接套用的 P.E.E. 英文句型
 
 - **Top Management（变更/资源/承诺）**：*The Site Director introduced [change/target] without assessing the safety impact or consulting workers, which shows a lack of visible leadership commitment.*
 - **Middle / Line Manager（RA 漏项/管承包商/反馈）**：*The Operations Manager's risk assessment only covered normal operation and missed [maintenance / jam clearing / contractors], leaving workers without a safe system of work.*
