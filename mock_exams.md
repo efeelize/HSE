@@ -38,7 +38,204 @@
 | **outline / describe** | 写要点：outline 每点一两句，describe 写得更详细 |
 | **based on the scenario only** | 只写场景事实 + 一句说明它的作用，不写理论 |
 
-# 二、我的错题（按考试整理，考前重点看这里）
+# 二、答题表达库（按答题功能分）
+
+> 用法：想好要写的点 → 在这里找句型 → 换成场景里的人和事，自己打字写。不要整句照搬，考后面试会问你写的每一点。
+> 这里只放句型骨架。每类后面的「查」是 HSE_eng.md 里可以接着看的词条。
+
+## 1. 指出问题：没做到什么义务
+
+- *The employer has a duty to provide …, but the scenario shows that …*（义务的主体写雇主，再写谁没做到）
+- *The employer failed to … / There was no … in place.*
+- *This is a breach of Article 16 of C155 / R164 para 10(c), because …*（条款号可写可不写，义务的措辞要准）
+- *Workers have a duty to take reasonable care of their own safety and that of others, but …*（写清危及谁）
+> 查：⭐⭐⭐ Responsibility / Accountability（1.6）；⭐⭐ Supervision（1.6）；R164 第 10、16 段（QA 1.4）
+
+## 2. 引用场景证据
+
+- *This is shown by … / as shown by …*
+- *For example, the scenario states that …*
+- *This is evidenced by the fact that …*
+> 证据要具体到一件事：不写 *what workers do*，写 *the storage instruction*。
+
+## 3. 推断：场景没明说，但可以推出来
+
+- *This suggests that … / It can be inferred that …*
+- *There is no evidence in the scenario that …*
+- *The fact that managers ignored the warnings suggests that health and safety is not a priority.*
+> 查：⭐⭐⭐ Inference（1.1）
+
+## 4. 写后果
+
+- *This could lead to / result in / increase the risk of …*
+- *… may give rise to / contribute to …*
+- *… may discourage workers from reporting near misses.*
+- *Workers become more fatigued and more likely to make mistakes.*
+- *…, which puts workers and visitors at risk of slipping and suffering fractures.*（写清什么伤害、谁受伤）
+- *…, so workers may stop reporting hazards.*
+- *…, which shows a gap between commitment and action.*
+> 查：⭐⭐⭐ Hazard / Risk（1.4）；⭐ Rationed（2.5）
+
+## 5. 提建议
+
+- *The employer should … / It would be reasonable to …*
+- *Defects should be reported and repaired promptly / in a timely manner.*
+- *… should be put in place before work starts.*
+- *… should be reviewed periodically and after any significant change.*
+- *… should be provided free of charge and preferably during working hours.*
+- *A named person should be responsible for …, with a deadline for completion.*
+> 查：⭐ Have … in place（1.2）；⭐⭐ Periodically review（1.4）；⭐⭐ Be free of charge（2.2）；⭐⭐⭐ Corrective actions（2.2）
+
+## 6. 评价：正反两面都写（comment on the effectiveness）
+
+- 正面：*The organisation appears to care about …, as shown by … / This is a positive aspect, as …*
+- 正面：*Performance matches the policy commitment to consultation, as the safety committee meets monthly.*
+- 负面：*However, … / Although …, …*
+- 对照标尺：*The policy commits to …, but in practice …, so performance falls short of the policy.*
+> 查：⭐⭐ Benchmark（1.1）；⭐⭐ Congruent with（2.5）
+
+## 7. 合理可行（SFAIRP）
+
+- *Fitting guard rails is reasonably practicable, as the cost is low compared with the risk of serious injury.*
+> 查：⭐⭐⭐ So far as is reasonably practicable（1.5）
+
+## 8. 说服管理层、讲成本
+
+先写这 5 个论据，再列具体成本：
+1. 实施建议可以避免后面列的成本
+2. 未保险成本是保险成本的 8–36 倍
+3. 不作为的成本远大于行动的成本
+4. 这些开支在法庭上会被认为是合理的
+5. 对投诉和事故不作为，罚款会被加重
+
+- *These costs can be avoided if the proposals are implemented.*
+- *Uninsured costs are usually far higher than insured costs, such as lost production, sick pay and fines, which cannot be insured.*
+- *The cost of inaction is far greater than the cost of action.*
+- *Investigating the incident would take up management time.*
+- *Although there are initial hurdles such as cost and time, these are outweighed by the long-term benefits.*
+> 查：QA 1.2 考试重点；⭐ Hurdles（2.4）
+
+## 9. 连接和追加
+
+- *In addition, … / Furthermore, … / not to mention …*
+- *Whereas …*（对比两种体系、两个角色）
+
+## 10. 人的因素（3.6）
+
+- *…, which is an organisational factor that encouraged workers to cut corners.*
+- *…, a job factor that made it easy for the operator to misread the display.*
+- *…, an individual factor that made him less able to recognise the fault.*
+- *The … made it difficult for workers to …, increasing the likelihood of …*
+- *The … reduced the worker's ability to …, which may have led to …*
+- *The … may have encouraged workers to …, exposing them to …*
+
+## 11. 协商（3.5）
+
+- *Management should consult workers before introducing the new shift pattern, rather than informing them after the decision has been made.*
+- *Actions agreed at the committee should have named owners and deadlines, and progress should be reviewed at the next meeting, so that it does not become a talking shop.*
+
+# 三、场景职务 ↔ 教材角色速查（Element 1–4 通用）
+
+> **用法：** 场景里出现一个职务，**不看头衔，看他在干什么、管多大范围**，按下面四步走：
+> 1. 用第 1 张表归进一个角色
+> 2. 看这个角色**有没有责任、有没有指挥权**（第 2 张表）
+> 3. 看场景里他做到了什么、没做到什么
+> 4. 套第 6 部分的句型
+>
+> **对应大纲：** *Recognise the main health and safety duties of different groups of people at work*（1.4–1.8、2.6）；*Describe how contractors should be selected, monitored and managed*（1.9–1.10）；外部专家和顾问（1.7）；员工代表和协商（3.5）；风险评估人（3.7）。
+
+## 1. 一眼认出：场景头衔 → 教材角色
+
+| 教材角色 | 场景常见头衔 | 怎么认（看行为） | 应该做什么（教材页码） | 场景里常见的失分证据 |
+|---|---|---|---|---|
+| **雇主 / 最高层**<br>Employer / Top management / Directors | CEO、Managing Director、Owner、Board、Site Director、小公司的 General Manager | 签方针、批预算、定产量目标、决定加夜班、扩建、外包大合同 | 定方向、签方针、**给资源**、以身作则、审查绩效、追究经理责任；**可以下放任务，不能下放问责**（1.6 Roles of Directors, Managers, and Supervisors，p84–86；2.6 Roles and Responsibilities of People Within the Organisation，p220–223） | 削减预算和人手；拒绝培训；以成本为由拒绝措施；只看事故数；无视安全团队的警告；从不下现场 |
+| **H&S champion**<br>安全牵头人 | 「分管安全的董事」 | 董事会里专门牵头安全的一位董事 | 让安全留在董事会议程上、做主要联系人；**不免除其他董事的责任**（1.7 How Top Management Can Demonstrate Commitment，p94；2.6，p221） | 指定了 champion，其他董事就不管了 |
+| **中层经理 / 直线经理**<br>Middle / Line managers | Operations / Production / Warehouse / Maintenance Manager、Shift Manager、HR Manager | 管一个部门、区域或整条线：写部门风险评估、采购设备、排班、批程序、管承包商 | 做和更新风险评估和程序、提供和维护设备与 PPE、安排监督、识别培训需求、与员工协商、调查并整改（1.6，p86–88；2.6，p224–226）；**对自己负责的区域问责**（2.2 ILO-OSH 2001，p156） | 风险评估多年没更新或漏了维修、清堵；说「旺季没时间」不调查险兆；把安全推给安全顾问 |
+| **一线主管**<br>First-line supervisors | Supervisor、Shift Supervisor、Team Leader、Foreman、Line Leader、Chargehand | 天天在车间、工地一线：分派任务、开班前会、看着工人干活 | 讲清要求、以身作则、监督、当场纠正、日常检查、初步调查、把处理结果告诉工人（1.6，p88；2.6，p227–229） | 看着违规不管；自己不戴 PPE；说「员工的东西放哪儿不归我管」；不记录险兆 |
+| **工人**<br>Workers | Operative、Technician、Driver、Cleaner、Agency worker | 直接动手干活、开叉车、操作机器 | 照顾**自己**、照顾**他人**（拆成两点）；遵守程序；正确使用安全装置和 PPE；报告隐患和事故（1.4 The ILO and Their Conventions/Recommendations，p75–79；2.6，p230–232） | 乱放东西挡路；抄近路；不报告险兆。**先查管理有没有到位，再写个人违规** |
+| **员工代表**<br>Worker / Safety representatives | Safety Representative、Trade Union Rep、HSR | 代表员工在安全委员会发声、和管理层沟通 | 代表员工、参加委员会和检查、查阅相关信息；**履职不受报复**、有时间、有培训（1.4，p68；3.5 Cooperation and Consultation With the Workforce and Contractors，p342–343） | 代表被开除；没有代表；委员会一年多没开 |
+| **专职支持人员**<br>Specialists | H&S Adviser / Officer / Coordinator、OH Adviser、Occupational Hygienist、Safety Engineer、外部 Consultant | 专门提供安全、健康或技术建议 | **只提建议，不负最终责任**，落实在直线管理层（1.7，p95–97；2.6，p214、p217）。区别见第 3 张表 | 经理把所有安全工作推给顾问；顾问职位太低、只有虚线汇报，管不动生产经理；顾问没有资质 |
+| **发包方 / 承包商**<br>Client / Contractor | Client、Principal contractor、Subcontractor、维修公司、外包保安和清洁 | 一方请另一方来干活 | 发包方：选有能力的承包商、提供现场危害、入场培训、监督、可以叫停（1.9 How Clients and Contractors Should Work Together，p111–115；1.10 Pre-selection and Management of Contractors，p125–142）。承包商：交 RAMS、遵守现场规定、管好自己的员工（1.9，p116–121） | 只看最低价；收到 RAMS 直接归档；签了合同就不管；承包商堵消防通道 |
+| **共用场所的其他雇主**<br>Other employers sharing a workplace | Landlord、其他租户、同一工地的其他承包商 | 几家单位在同一地方作业 | 互相告知危害、协调应急安排、合作；**各自仍对自己的员工负责**（1.8 Organisations Who Share Workplaces，p103–107；1.4，R164 第 11 段，p66–67） | 公共区域没人管；消防出口被其他租户堵住；各家一套疏散计划 |
+
+> **工人里要特别照顾的几类人**（场景里出现就要单独写）：
+> - **劳务派遣工** *agency workers*：用工单位不能因为是中介派来的就降低标准，入职交底、任务培训、日常监督仍是用工单位的责任（3.3 Competent Workers，p306–309）
+> - **独自作业的人** *lone workers*：没人监督、出事没人帮，要有联络和应急安排（3.18，p484–486，学到再补）
+> - **其他弱势人群**：年轻工人、孕妇和哺乳期女性、残障人士、实习生；风险评估要特别考虑（3.7 Meaning of Hazard, Risk, Risk Profiling, and Risk Assessment，p388）
+
+## 2. 有没有责任、有没有指挥权
+
+| | 雇主 / 最高层 | 中层 / 直线经理 | 一线主管 | 工人 | 安全顾问等专职人员 | 员工代表 |
+|---|---|---|---|---|---|---|
+| 负不负最终责任 | **负**，问责不能下放 | 对**自己负责的区域**负责 | 对自己的班组负责 | 对自己的行为负责（*reasonable care*） | **不负**，只提建议 | **不负**，代表员工 |
+| 有没有指挥权 | 有（战略） | **有**（对下属） | 有（对班组） | 没有 | **没有** | 没有 |
+| 层面 | 战略 | 管理 | 一线执行 | 执行 | 专业建议 | 协商 |
+
+> - **line manager 不是一个层级，是一种身份**：有直接下属、在指挥链上，中层经理和一线主管都可以是。middle manager 讲层级，line manager 讲有没有指挥权（2.2，p156）。
+> - **line manager 和 H&S adviser 最容易混**：前者有责任、有权力，后者只提建议。
+
+## 3. 专职支持人员怎么区分
+
+> 一句话记：**champion 带头，adviser 出主意，engineer 管技术，OH adviser 看人，hygienist 看接触，asbestos consultant 看石棉**。真正对安全负责的，是雇主和管理层。
+
+| | 是谁 | 做什么 | 场景里什么时候建议请他 | 教材 |
+|---|---|---|---|---|
+| **H&S champion** 安全牵头人 | 董事会里的一位董事（属于最高层，不是专职人员） | 牵头推动安全，展现管理层承诺 | 董事会从不谈安全 | 1.7，p94；2.6，p221 |
+| **Safety adviser** 安全顾问 | 有安全资质的人，内部或外部 | 建议：法律要求、风险评估、控制措施、调查、审核、培训 | 公司缺乏安全专业能力 | 1.7，p95–97 |
+| **Safety engineer** 安全工程师 | 有工程背景的技术专家 | 机器、电气、压力系统、结构、工艺的设计和检查 | 新设备调试、机器防护、压力系统 | 1.6，p84 |
+| **Occupational health adviser** 职业健康顾问 | 通常有医学资质（职业健康护士、医生） | 健康监护（如听力检测）、岗位适应性评估、伤病后复工、调整工作 | 长期病假、伤后复工、需要健康检查 | 1.6，p84；1.7，p95 |
+| **Occupational hygienist** 职业卫生师 | 测量和控制健康危害的专家 | 采样测量粉尘、烟尘、噪声、化学品，对比接触限值，提出控制措施 | 有粉尘、烟尘、噪声、化学品，但不知道严重程度 | 1.6，p84 |
+| **Asbestos consultant** 石棉顾问 | 石棉方面的专家 | 勘察建筑、评估石棉风险；不负责动手拆除 | 老建筑翻新或拆除前，发现可能碎裂的石棉板 | 1.7，p97 |
+
+> - 请专家前要查：资质、经验、专业会员资格、清楚自己能力的边界；外部顾问还要看职业责任险（*professional indemnity insurance*）和费用（1.7，p95–97）
+> - 职业健康顾问和安全顾问同时存在时，要互相沟通，避免遗漏和重复（1.7，p95）
+> - 等专家评估期间，要封闭受影响的区域（1.7，p97）
+
+## 4. 任务角色：谁去做这件事，有没有能力
+
+> 这些**不是职位，是任务**。考点不是「他负什么责任」，而是「**他有没有能力做这件事**」。学到新的任务角色就往这里加。
+
+| 任务角色 | 可能是谁 | 考点 | 教材 |
+|---|---|---|---|
+| **Risk assessor** 风险评估人 | 直线经理、主管、安全顾问；高风险或复杂的请外部专家 | 要有能力；组成团队，让员工代表和实际干活的工人参与；安全代表参与但不牵头 | 3.7 Meaning of Hazard, Risk, Risk Profiling, and Risk Assessment，p384–387 |
+| **First aider** 急救员 | 受过急救培训的员工 | 每个班次都要有；数量和培训看急救需求评估 | 1.4，C155 第 18 条，p56；3.23（学到再补） |
+| **Fire warden** 消防安全员 | 被指派并培训过的员工 | 覆盖每层楼、每个班次；共用场所要统一安排 | 1.8，p103；3.22（学到再补） |
+| **Accredited auditor** 经认可的审核员 | 独立、有资质的外部审核员或认证机构 | 审核员被 accredited，企业被 certified；内部审核不能发证。考法：认证体系可信，是因为有独立第三方审核；非正式体系缺少独立监督 | 2.4 Benefits/Limitations of Certified/Informal H&S Management Systems，p188–194 |
+
+## 5. 易错点
+
+1. **问雇主违反了什么，主语写 the employer**，主管、经理的表现是证据，放后半句。（1.4，p64；Mock 1 错题 1）
+2. **安全顾问只提建议**，「交给安全团队处理」本身就是问题，落实在直线经理，最终责任在雇主。（2.2，p156；2.6，p220、p227；视频练习 Crescent Theatre）
+3. **可以下放任务，不能下放问责**；指定了 champion，其他董事照样负责。（1.7，p94；2.6，p220）
+4. **请了专家，雇主仍要根据建议采取行动**。（1.7，p97 顾问案例）
+5. **安全代表参与风险评估，但不牵头、不负责**。（3.7，p385）
+6. **外包工作不等于外包安全责任**；共用场所合作，各家仍对自己的员工负责。（1.9，p111；1.4，R164 第 11 段）
+7. **写工人违规之前，先看管理有没有到位**：培训、设备、监督、工作量。（2.6，p242）
+8. **场景里有两家单位，两边都要写**：一家没协作，另一家没管好自己的员工，是两个点。（Element 1 Mock Task 1）
+
+## 6. 按角色套用的英文句型（P.E.E.）
+
+- **雇主 / 最高层（变更、资源、承诺）**：*The Site Director introduced [change / target] without assessing the safety impact or consulting workers, which shows a lack of visible leadership commitment.*
+- **中层 / 直线经理（风险评估漏项、管承包商、反馈）**：*The Operations Manager's risk assessment only covered normal operation and missed [maintenance / jam clearing / contractors], leaving workers without a safe system of work.*
+- **一线主管（监督失职、瞒报）**：*The employer failed to ensure adequate supervision, as shift supervisors allowed unsafe shortcuts to meet targets and failed to record near misses.*
+- **工人（管理到位时才写个人违规）**：*The worker failed to take reasonable care of others by [specific act], which put colleagues at risk of [specific harm].*
+- **直线经理 vs 安全顾问（推卸责任）**：*Line managers treated health and safety as the H&S adviser's responsibility, whereas the adviser only provides competent advice and line managers remain accountable for their areas.*
+- **请外部专家**：*An occupational hygienist should be appointed to measure workers' exposure to dust and fumes, as the company lacks this expertise in-house.*
+- **员工代表**：*Dismissing the safety representative for raising a complaint breaches the protection representatives should have when carrying out their functions.*
+- **共用场所 / 承包商**：*Each employer remains responsible for the health and safety of its own workers, even though they share the workplace.*
+- **风险评估人**：*The risk assessment should be carried out by a competent person, with input from the workers who actually do the task.*
+
+## 7. 教材原句
+
+- While all managers should support good health and safety management, it's a common best practice for the board to designate[指定、任命] one of their members as the health and safety 'champion.' This role doesn't mean they are the only one accountable — that always remains with the employer.（1.7，p94）
+- Integrating into corporate governance: Ensuring health and safety is embedded into main governance structures, such as board sub-committees for risk, remuneration, and audit, or by formally naming a specific director as the health and safety 'champion'.（2.6，p221）
+- Line managers are accountable for health and safety in their areas — OSH is not just a specialist's job.（2.2，p156）
+- Specialists with an engineering background who make sure that machinery, equipment, buildings, processes and systems are designed, built and maintained to be safe.（1.6，p84）
+- In HSE, a hygienist usually means an occupational hygienist: a specialist who identifies, measures and controls health hazards in the workplace, especially those that cause ill-health rather than injury.（我的笔记，1.6）
+- At times, it becomes necessary to seek additional professional advice, especially in specialised areas. For instance, hiring a noise consultant might be appropriate if there are complaints about a low-frequency hum from a factory or an asbestos consultant might be needed to assess a storeroom in a woodwork shop made of potentially crumbling asbestos cement panels.（1.7，p97）
+- The person carrying out the risk assessment should be competent.（3.7，p384）
+
+# 四、我的错题（按考试整理，考前重点看这里）
 
 > 每道错题都可以单独看懂，不用回头翻场景：场景 → 题目 → 我写的 → 错在哪（带教材页码）→ 怎么改 → 换个场景。
 
@@ -318,121 +515,3 @@
 - **第二轮多选了 8、9**：看到经理做得不好就写，没核对和这次事故有没有关系。
 - **写英文时没写结果**：只写了「员工说地方不够，经理坚持放桌子」，没写 so 后面的「所以更容易绊倒」。考官反馈说，照抄场景、不加解释会丢分。
 
-# 三、答题表达库（按答题功能分）
-
-> 用法：想好要写的点 → 在这里找句型 → 换成场景里的人和事，自己打字写。不要整句照搬，考后面试会问你写的每一点。
-> 这里只放句型骨架。每类后面的「查」是 HSE_eng.md 里可以接着看的词条。
-
-## 1. 指出问题：没做到什么义务
-
-- *The employer has a duty to provide …, but the scenario shows that …*（义务的主体写雇主，再写谁没做到）
-- *The employer failed to … / There was no … in place.*
-- *This is a breach of Article 16 of C155 / R164 para 10(c), because …*（条款号可写可不写，义务的措辞要准）
-- *Workers have a duty to take reasonable care of their own safety and that of others, but …*（写清危及谁）
-> 查：⭐⭐⭐ Responsibility / Accountability（1.6）；⭐⭐ Supervision（1.6）；R164 第 10、16 段（QA 1.4）
-
-## 2. 引用场景证据
-
-- *This is shown by … / as shown by …*
-- *For example, the scenario states that …*
-- *This is evidenced by the fact that …*
-> 证据要具体到一件事：不写 *what workers do*，写 *the storage instruction*。
-
-## 3. 推断：场景没明说，但可以推出来
-
-- *This suggests that … / It can be inferred that …*
-- *There is no evidence in the scenario that …*
-- *The fact that managers ignored the warnings suggests that health and safety is not a priority.*
-> 查：⭐⭐⭐ Inference（1.1）
-
-## 4. 写后果
-
-- *This could lead to / result in / increase the risk of …*
-- *… may give rise to / contribute to …*
-- *… may discourage workers from reporting near misses.*
-- *Workers become more fatigued and more likely to make mistakes.*
-- *…, which puts workers and visitors at risk of slipping and suffering fractures.*（写清什么伤害、谁受伤）
-- *…, so workers may stop reporting hazards.*
-- *…, which shows a gap between commitment and action.*
-> 查：⭐⭐⭐ Hazard / Risk（1.4）；⭐ Rationed（2.5）
-
-## 5. 提建议
-
-- *The employer should … / It would be reasonable to …*
-- *Defects should be reported and repaired promptly / in a timely manner.*
-- *… should be put in place before work starts.*
-- *… should be reviewed periodically and after any significant change.*
-- *… should be provided free of charge and preferably during working hours.*
-- *A named person should be responsible for …, with a deadline for completion.*
-> 查：⭐ Have … in place（1.2）；⭐⭐ Periodically review（1.4）；⭐⭐ Be free of charge（2.2）；⭐⭐⭐ Corrective actions（2.2）
-
-## 6. 评价：正反两面都写（comment on the effectiveness）
-
-- 正面：*The organisation appears to care about …, as shown by … / This is a positive aspect, as …*
-- 正面：*Performance matches the policy commitment to consultation, as the safety committee meets monthly.*
-- 负面：*However, … / Although …, …*
-- 对照标尺：*The policy commits to …, but in practice …, so performance falls short of the policy.*
-> 查：⭐⭐ Benchmark（1.1）；⭐⭐ Congruent with（2.5）
-
-## 7. 合理可行（SFAIRP）
-
-- *Fitting guard rails is reasonably practicable, as the cost is low compared with the risk of serious injury.*
-> 查：⭐⭐⭐ So far as is reasonably practicable（1.5）
-
-## 8. 说服管理层、讲成本
-
-先写这 5 个论据，再列具体成本：
-1. 实施建议可以避免后面列的成本
-2. 未保险成本是保险成本的 8–36 倍
-3. 不作为的成本远大于行动的成本
-4. 这些开支在法庭上会被认为是合理的
-5. 对投诉和事故不作为，罚款会被加重
-
-- *These costs can be avoided if the proposals are implemented.*
-- *Uninsured costs are usually far higher than insured costs, such as lost production, sick pay and fines, which cannot be insured.*
-- *The cost of inaction is far greater than the cost of action.*
-- *Investigating the incident would take up management time.*
-- *Although there are initial hurdles such as cost and time, these are outweighed by the long-term benefits.*
-> 查：QA 1.2 考试重点；⭐ Hurdles（2.4）
-
-## 9. 连接和追加
-
-- *In addition, … / Furthermore, … / not to mention …*
-- *Whereas …*（对比两种体系、两个角色）
-
-## 10. 人的因素（3.6）
-
-- *…, which is an organisational factor that encouraged workers to cut corners.*
-- *…, a job factor that made it easy for the operator to misread the display.*
-- *…, an individual factor that made him less able to recognise the fault.*
-- *The … made it difficult for workers to …, increasing the likelihood of …*
-- *The … reduced the worker's ability to …, which may have led to …*
-- *The … may have encouraged workers to …, exposing them to …*
-
-## 11. 协商（3.5）
-
-- *Management should consult workers before introducing the new shift pattern, rather than informing them after the decision has been made.*
-- *Actions agreed at the committee should have named owners and deadlines, and progress should be reviewed at the next meeting, so that it does not become a talking shop.*
-
-# 四、场景职务 ↔ 教材角色速查（Element 1–4 Mock 通用）
-
-> 做任何 Mock 题（无论是 Element 1 义务、Element 2 职责/PDCA、Element 3 培训/文化，还是 Element 4 调查/检查），**不要死背英文头衔，看「权力范围 + 场景里他在干嘛」**，归进下面 6 个角色桶里再套答题句型。
-
-## 1. 一眼认出场景职务属于哪一类
-
-| 教材角色 | 场景常见头衔 | 怎么认（看行为） | Element 1（义务/承诺） | Element 2（2.6 职责/PDCA） | Element 3–4（培训/文化/监测） |
-|---|---|---|---|---|---|
-| **Top Management / Directors**<br>（最高层/董事） | `CEO`, `Managing Director (MD)`, `Owner`, `Board`, `Site Director`, `General Manager`（小厂最高负责人） | 签方针、批预算、定产量目标、决定增设夜班/扩建/外包大合同 | **1.7 承诺**：批资源、以身作则、不无视安全警告；**问责不能下放** | **2.6 董事职责**：定方向、任命 Champion、年度评审（`Plan` / `Check`） | **3.03 培训**：安全领导力（平衡产量与安全）、重大变更前评估、员工协商；**4.09**：高层安全巡查（`safety tour`） |
-| **Middle / Line Managers**<br>（中层直线经理） | `Operations / Production / Warehouse / Maintenance Manager`, `Shift Manager`, `HR Manager` | 管一个**部门/区域/整条线**，写部门风险评估、采购设备、排班、批程序、管承包商 | **1.4 雇主义务落地人**：他没做到，法律责任算在 **Employer（雇主）** 头上 | **2.6 经理职责**：更新本部门 RA 与 SSoW、识别培训需求、主动监测+看事故趋势 | **3.03 培训**：通用 RA（**含维修/清堵**）、LOTO/SSoW、压力疲劳管理、RAMS/PTW 审批；**4.x**：查被动数据与跟进整改 |
-| **First-line Supervisors**<br>（一线主管/领班） | `Supervisor`, `Shift Supervisor`, `Team Leader`, `Foreman`, `Line Leader`, `Chargehand` | **天天站在车间/工地一线**，分派当天任务、开班前会、盯着工人干活 | **1.4 监督义务**：他纵容违规/不执行规定 → 写 **雇主未能提供充分监督**（Mock 1 考点） | **2.6 主管职责**：现场看人、当场纠正、日常检查、关闭反馈环 | **3.03 培训**：主动监督与行为安全、事故初步调查、如实上报险兆（不护短/不瞒报） |
-| **Workers**<br>（一线员工） | `Operative`, `Technician`, `Driver`, `Cleaner`, `Agency Worker` | 直接动手干活、开叉车、操作机器的人 | **1.4 工人义务**：照顾**自己**、照顾**他人**（拆成两点写）、遵守 SSoW、正确用 PPE、报告隐患 | **2.6 工人职责**：不破坏安全装置、不用坏设备、发现变化及时 `speak up` | **3.03 培训**：入职培训（`Induction`）、岗位实操、LOTO/应急；**3.01**：受负面同伴压力或担心报复而不敢报告 |
-| **Specialist Roles**<br>（专职支持人员） | `H&S Adviser / Officer / Coordinator`, `OH Adviser`, `Safety Engineer`, `Consultant` | 专职提供安全、健康或工程技术建议的人 | **1.7 胜任能力**：选顾问看资质/经验/PI 险；**顾问只提建议，不替雇主背责** | **2.6 汇报线**：职位太低或只有 `dotted line` 会管不动生产经理 | **3.03**：自身 CPD 培训、学会与工会代表合作；**4.12**：协助内部/独立审核 |
-| **Worker Representatives**<br>（员工代表） | `Safety Representative`, `Trade Union Rep`, `HSR` | 代表一线员工在安全委员会发声、与管理层沟通 | **1.4 权利（R164）**：带薪履职、免费培训、查阅事故记录、无报复投诉 | **3.05 间接协商**：参与安全委员会、避免 `"us and them"` 对立 | **3.03**：安全代表履职培训；**4.x**：陪同联合检查、讨论审核与调查结果 |
-
-## 2. 按角色直接套用的 P.E.E. 英文句型
-
-- **Top Management（变更/资源/承诺）**：*The Site Director introduced [change/target] without assessing the safety impact or consulting workers, which shows a lack of visible leadership commitment.*
-- **Middle / Line Manager（RA 漏项/管承包商/反馈）**：*The Operations Manager's risk assessment only covered normal operation and missed [maintenance / jam clearing / contractors], leaving workers without a safe system of work.*
-- **First-line Supervisor（监督失职/瞒报）**：*The employer failed to ensure adequate supervision, as shift supervisors allowed unsafe shortcuts to meet targets and failed to record near misses.*
-- **Workers（只在管理到位时才能写个人违规；否则先写管理缺失）**：*The worker failed to take reasonable care of others by [specific act], which put colleagues at risk of [specific harm].*
-- **H&S Adviser vs Line Manager（推诿责任）**：*Line managers treated health and safety as the H&S adviser's responsibility, whereas the adviser only provides competent advice and line managers remain accountable for compliance in their areas.*

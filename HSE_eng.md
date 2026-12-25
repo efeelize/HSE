@@ -303,78 +303,6 @@
 
 # 1.4 The ILO and Their Conventions/Recommendations（教材 p46–79）
 
-## ⭐⭐⭐ Incident（事件） = Accident（事故，造成了伤害）+ Near miss（未遂，差点造成伤害）
-
-> 考试里怎么用:企业不仅要调查事故，也要调查未遂事件。未遂事件和事故的原因是一样的，只是运气好没人受伤。从未遂事件中吸取教训，可以预防以后的事故。
-
-- keep records as requires,including of accidents and incidents.
-
-### Incident 事件（总称）
-
-> 考试里怎么用：事故 + 未遂事件的**总称**。答题时两者都包括就用 incident。
->
-> English: All incidents, including near misses, should be recorded and investigated.
-
-### Accident 事故
-
-> 考试里怎么用：**已经造成**伤害、健康损害、损坏或损失的意外事件。成本题、调查题里都会用。
->
-> English: The accident caused a broken arm and two weeks of lost production.
-
-### Near miss 未遂事件
-
-> 考试里怎么用：**差点**造成伤害或损失，但没有造成。考点：未遂事件也要报告和调查，因为它和事故的原因一样。
->
-> English: Near misses should be reported and investigated, because they have the same causes as accidents.
-
-### 怎么区分
-
-|  | Accident 事故 | Near miss 未遂 | Incident 事件 |
-|---|---|---|---|
-| 有没有造成伤害或损失 | **有** | **没有**，只是差点 | 两种都包括 |
-| 要不要报告和调查 | 要 | **也要** | 要 |
-| 例子 | 工人被叉车撞伤 | 叉车差点撞到工人 | 以上两种都是 |
-
-## ⭐⭐⭐ Hazards/ Risk/ Dangers
-
-> 考试里怎么用：答题用 hazard（伤害来源）和 risk（可能性 + 严重程度），不要把 danger 当专业术语用。描述风险要写清：什么伤害、谁会受伤。
->
-> English: There is a risk of workers slipping on the wet floor, which could cause fractures.
-
-- tell their supervisor about any hazards or dangers they can’t fix themselves.
-
-### Hazard 危害
-
-> 说伤害的来源，用 hazard："车间的危害包括噪声、运动的机器和动火作业。"The hazards in the workshop include noise, moving machinery and hot work.”
-> 考试里怎么用：**可能造成伤害的东西**，是伤害的来源。答题时找危害就写 hazard。
->
-> English: The hazards in the workshop include noise, moving machinery and hot work.
-
-- Each contractor should be made aware of key site information, hazards, risks, and the precautions to take.
-
-### Risk 风险
-
-> 说伤害的可能性和严重程度，用 risk。Risk 的关键是要同时说清楚三件事：会发生什么伤害、谁会受伤、可能性和严重程度有多大,Risk of workers and visitors slipping, causing bruises or broken bones. Likely, because many people use the corridor.
-> 考试里怎么用：伤害发生的**可能性 + 严重程度**。描述风险要写清：什么伤害、谁会受伤、可能性和严重程度。
->
-> English: There is a high risk of workers slipping on the wet floor, which could cause fractures.
-
-- Organisations that hire contractors to carry out work for them must have systems in place to reduce the risk to the contractors and others so far as is reasonably practicable.
-
-### Danger 危险
-
-> 考试里怎么用：日常用语，**不是专业术语**。考试避免使用。主要出现在固定说法里，比如 serious and imminent danger。答题时用 hazard 和 risk 代替。
->
-> English: Workers have the right to leave a situation of serious and imminent danger.
-
-### 怎么区分
-
-|  | Hazard 危害 | Risk 风险 | Danger 危险 |
-|---|---|---|---|
-| 是什么 | 伤害的**来源**（东西） | 可能性 × 严重程度 | 日常说法 |
-| 例子 | 湿滑的地面 | 有人滑倒摔伤的可能性有多大、有多严重 | "地面很危险" |
-| 考试里 | 找危害时用 | 评估风险时用 | 尽量不用（固定说法除外） |
-
 ## ⭐⭐⭐ injuries [伤害]  illnesses/ill-health（疾病、健康损害）
 
 ### Injury 伤害
@@ -621,54 +549,6 @@
 - To talk to their representative groups[代表工人发声的组织], like unions[比如工会、工人协会], about the safety information they get, as long as[前提是] they don’t share any business secrets.
 
 # 1.5 Where You Can Find Information on National Standards（教材 p80–83）
-
-## ⭐⭐⭐ So far as is reasonably practicable 在合理可行的范围内
-
-> 考试里怎么用：高频！答题时说明措施合理可行：…as the cost is low compared with the risk of serious injury。
->
-> English: Fitting guard rails is reasonably practicable, as the cost is low compared with the risk of serious injury.
-
-> 常见搭配：weigh the risk against the cost, time, trouble and effort 把风险和成本、时间、麻烦、精力放在一起权衡；grossly disproportionate 严重不成比例
-
-> Here, employers weigh the costs of following the duty against the risk involved. This includes considering time, effort, and money. The risk depends on how likely and serious the harm could be if the duty isn’t followed. If the risk is low, the costs might also be low. But for higher risks, the costs are expected to be higher. If the costs are much more than the risk, then cheaper options should be thought about.
-
-- employers shall be required to ensure that, so far as is reasonably practicable[在合理可行的范围内], the chemical, physical and biological substances and ‘agents under their control are without risk to health when the appropriate measures of protection are taken”.
-- take all reasonably practicable measures[采取一切合理可行的措施] with a view to [旨在，以便] eliminating excessive physical[体力疲劳] and mental fatigue[精神疲劳];
-- the aim of the policy shall be to prevent accidents and injury to health arising out of, linked with or occurring in the course of work[与工作有关或在工作过程中发生的], by minimising[通过尽量减少], so far as is reasonably practicable, the causes of hazards[危害的成因] inherent in the working environment.”
-
-### 怎么区分：义务的四个等级（教材 p80–82）
-
-|  | Absolute 绝对 | Practicable 可行 | Reasonably practicable 合理可行 | Reasonable 合理 |
-|---|---|---|---|---|
-| 措辞 | shall / must | so far as is practicable | so far as is reasonably practicable | reasonable care |
-| 考不考虑成本 | **不考虑** | **不考虑**，技术上做得到就要做 | **考虑**：风险和成本权衡 | 按常理 |
-| 常用于 | 风险极高的事项 | 高风险、技术不断进步的领域 | 雇主的大部分义务 | **工人**的义务 |
-
-> 绝对义务（absolute）以外的三种都叫 qualified duties（有限定的义务）。
-
-## ⭐⭐ Shall / Must 应当,必须
-
-> 考试里怎么用：绝对义务：必须做到，不考虑成本。
->
-> English: This is an absolute duty, so it must be done whatever the cost.
-
-- Here, employers must completely follow the duty, no matter how much it costs or how hard it is. This type of duty is usually written in laws with words like ‘must’ and ‘shall.’ 
-
-## ⭐⭐ So far as is practicable 在可行的范围内
-
-> 考试里怎么用：严格义务：技术上可行就必须做，不考虑成本。
->
-> English: Where a duty is 'so far as is practicable', the measure must be taken if it is technically possible, whatever the cost.
-
-- For this duty, what an employer has to do is based on what’s currently known and possible, not on how much it costs or how hard it is. This is often used for managing high risks where technical solutions might change over time. 
-
-## ⭐⭐ Without prejudice to 不影响……的适用"或"在不影响……的前提下"
-
-> 考试里怎么用：共用场所（1.8）：几家单位要合作，但不影响各雇主对自己员工的责任，合作不等于免责。
->
-> English: Organisations sharing a workplace must cooperate, but each employer remains responsible for its own workers.
-
-- whenever two or more undertakings[企业] engage in activities simultaneously at one workplace, they should collaborate in applying the provisions regarding occupational safety and health and the working environment, without prejudice to the responsibility of each undertaking for the health and safety of its employees. In appropriate cases, the competent authority or authorities should prescribe general procedures for this collaboration.[应当协作执行职业安全健康的相关规定，但不影响每个企业对其本单位员工安全健康所负的责任]
 
 ## ⭐⭐ Codes of practice 工作守则, Guidance notes 指引, Leaflets 宣传册, and Statistics 统计数据
 
@@ -924,57 +804,9 @@
 > - ⭐⭐⭐ Tick-box mentality（2.4）：检查流于形式
 > - ⭐⭐ Apprentice（新员工、学徒要监督得更紧）
 
-## ⭐⭐ The Health and Safety ‘Champion.’ 安全健康倡导者、安全健康牵头人 ⭐⭐ A safety advisor 安全顾问 ⭐ Safety engineers  安全工程师 
-
-> 一句话记： champion 带头，adviser 出主意，engineer 管技术；真正对安全负责的，是管理层和雇主。
-
-### ⭐⭐ The Health and Safety ‘Champion.’ 安全健康倡导者、安全健康牵头人
-
-> 考试里怎么用：H&S champion ⭐⭐： 1.7 最高管理层展现承诺的方法之一。考点是：指定一位董事牵头是好做法，但不能免除其他董事的责任，最终责任始终在雇主。
->
-> English: The board should appoint one director as health and safety champion, but all directors remain responsible.
-
-- While all managers should support good health and safety management, it’s a common best practice for the board to designate[指定、任命] one of their members as the health and safety ‘champion.’ This role doesn’t mean they are the only one accountable — that always remains with the employer. [倡导者负责牵头推动；所有管理者都要支持；法律上的最终责任始终在雇主（组织）身上。]
-
-> 补充（2.6 董事职责，p221）：把安全纳入公司治理（corporate governance）有两种做法，原句用 or 连接，可以各写一个点，也可以同时采用：
->
-> | | 董事会委员会 board sub-committee | 安全牵头人 champion |
-> |---|---|---|
-> | 是什么 | 董事会下的一个小组 | 董事会里的一个人 |
-> | 怎么推动安全 | 在风险、审计等委员会会议上讨论、审议安全问题 | 由这名董事专门负责，在董事会层面代表安全发声 |
-> | 打个比方 | 风控小组 | 分管安全的董事 |
->
-> *Health and safety should be integrated into corporate governance, for example by discussing it at the board risk committee or appointing a director as the health and safety champion.*
-
-- Integrating into corporate governance: Ensuring health and safety is embedded into main governance structures, such as board sub-committees for risk, remuneration, and audit, or by formally naming a specific director as the health and safety 'champion'.（p221）
-
-> - remuneration [rɪˌmjuːnəˈreɪʃn] committee 薪酬委员会（可以把安全表现纳入高管薪酬考核，p203 目标与绩效考核、奖惩挂钩）
-
-### ⭐⭐ A safety advisor 安全顾问
-
-> 考试里怎么用：两个高频考点。一是顾问只提供建议，不对安全负责，责任在直线管理层；二是选顾问要看胜任能力（知识、技能、经验、清楚自己能力的边界、资质、专业会员资格），外部顾问还要看职业责任险和费用。1.7 的案例就是顾问没有资质、给了错误建议。
->
-> English: The health and safety adviser provides advice, but line managers remain responsible for health and safety.
-
-### ⭐ Safety engineers  安全工程师
-
-> 考试里怎么用：⭐： 内部能力不够、遇到技术性问题时（机器防护、新设备调试、工艺安全），建议请安全工程师。
->
-> English: A safety engineer should assess the new machine before it is commissioned.
-
-- Specialists with an engineering background who make sure that machinery, equipment, buildings, processes and systems are designed, built and maintained to be safe.[负责的领域:机械安全、电气安全、压力系统、结构安全、工艺安全]
-
-### 怎么区分：H&S champion / Safety adviser / Safety engineer
-
-| | H&S champion 安全健康倡导者 | Safety adviser 安全顾问 | Safety engineer 安全工程师 |
-|---|---|---|---|
-| 是谁 | **董事会里的一位董事** | 有安全资质的专业人员，内部员工或外部顾问 | 有**工程背景**的技术专家 |
-| 作用 | **牵头推动**：让安全留在董事会议程上，做主要联系人，展现管理层承诺 | **提供建议**：法律要求、风险评估、控制措施、调查、审核、培训 | **技术安全**：机器、电气、压力系统、工艺的设计和检查 |
-| 负不负最终责任 | 不是唯一负责的人，**最终责任在雇主** | **不负责**，责任在直线管理层 | 不负责，只提供技术意见 |
-| 层面 | 战略 | 管理 | 技术 |
-| 教材 | 1.7（p94） | 1.7（p95–97） | 1.6（p84） |
-
 ## ⭐⭐ Fire wardens [ˈfaɪər ˌwɔːrdnz]/Fire marshals 消防安全员、消防员（企业内部的）
+
+> 各角色的区别和考法，见 mock_exams.md「三、场景职务 ↔ 教材角色速查」。
 
 > 考试里怎么用：应急安排：场景里疏散慢或混乱 → 指派并培训足够的消防安全员，覆盖每层楼、每个班次。
 >
@@ -1013,49 +845,6 @@
 > - 员工参与：有员工代表参加时，也是一种协商（involves workers）
 
 - Joint inspections are another practical tool for coordination and cooperation. They demonstrate a shared commitment to safety and help maintain consistent standards throughout the building or site.（p106）
-
-## An occupational health advisor 职业健康顾问 ⭐ Hygienists  [haɪˈdʒiːnɪst] 职业卫生师 ⭐ An Asbestos  [æzˈbestəs] 石棉 Consultant
-
-> 一句话记：职业健康顾问看**人**，职业卫生师看**接触**，石棉顾问看**石棉**。
-
-> 考试里怎么用：三者都属于**外部专家建议**：内部能力不够时，要请**有能力的**专家，并写清楚请谁、为什么。
-> - 专家只**提供建议**，雇主仍然要负责根据建议采取行动。
-> - 职业健康顾问和安全顾问同时存在时，要互相沟通，避免遗漏和重复劳动（p95）。
-> - 石棉：等专家评估期间，要**封闭受影响区域**（p97）。石棉本身的细节属于 GIC2。
-
-### ⭐ An occupational health advisor 职业健康顾问
-
-> 考试里怎么用：健康监护、复工评估、岗位适应性。和安全顾问要沟通，避免遗漏和重复劳动。
->
-> English: An occupational health adviser should carry out health surveillance, such as hearing tests.
-
-- 工人是否健康、能否胜任工作？通常有医学资质，比如职业健康护士或医生，对工人进行健康监护（比如听力检测）、岗位适应性评估、伤病后复工、为有健康问题的工人调整工作、压力和身心健康
-
-### ⭐ Hygienists  [haɪˈdʒiːnɪst] 职业卫生师
-
-> 考试里怎么用：外部专家：场景里有粉尘、烟尘、噪声、化学品，内部又缺乏能力 → 建议请职业卫生师测量接触水平。
->
-> English: An occupational hygienist should be appointed to measure workers' exposure to dust and fumes.
-
-- 工人接触了什么、接触了多少？In HSE, a hygienist usually means an occupational hygienist: a specialist who identifies, measures and controls health hazards in the workplace, especially those that cause ill-health rather than injury.[负责的危害：化学的：粉尘、烟尘、蒸气、溶剂;物理因素：噪声、振动、高温、辐射;生物因素：细菌、霉菌;人因工效：不良姿势、重复性工作]
-
-### ⭐ An asbestos  [æzˈbestəs] 石棉 consultant
-
-> 考试里怎么用：外部专家建议：内部能力不足时请有能力的专家，写清楚请谁、为什么。雇主仍然要负责。
->
-> English: The employer should appoint a competent asbestos consultant to survey the storeroom, as the panels may contain asbestos.
-
-- At times, it becomes necessary to[有时候，就有必要……] seek additional professional advice, especially in specialised areas. For instance, hiring a noise consultant might be appropriate if there are complaints about a low-frequency hum [低频嗡嗡声] from a factory or an asbestos consultant might be needed to assess a storeroom [储藏室] in a woodwork shop [木工车间] made of potentially crumbling asbestos cement panels[可能正在碎裂的石棉水泥板].
-
-### 怎么区分：Occupational health adviser / Occupational hygienist / Asbestos consultant
-
-| | Occupational health adviser 职业健康顾问 | Occupational hygienist 职业卫生师 | Asbestos consultant 石棉顾问 |
-|---|---|---|---|
-| 关注什么 | **工人本人**：健康吗？能胜任工作吗？ | **工作环境**：工人接触了什么、接触了多少？ | **石棉**这一种特定危害 |
-| 是谁 | 通常有**医学资质**，比如职业健康护士或医生 | 测量和控制健康危害的专家 | 石棉方面的专家 |
-| 做什么 | 健康监护（比如听力检测）、岗位适应性评估、伤病后复工、为有健康问题的工人调整工作 | 采样测量粉尘、烟尘、噪声、化学品，对比接触限值，提出控制措施（比如通风） | 勘察建筑、评估石棉风险、编写管理计划；**不负责动手拆除** |
-| 典型场景 | 员工长期病假、伤后复工、需要健康检查 | 有粉尘、烟尘、噪声、化学品，又不知道严重程度 | 老建筑翻新或拆除前，或发现可能碎裂的石棉板 |
-| 教材 | 1.6（p84）、1.7（p95） | 1.6（p84） | 1.7（p97） |
 
 ## ⭐ Egress [ˈiːɡres] 离开、出去；出口通行
 
@@ -2107,33 +1896,6 @@
 
 - The principal contractor … should be responsible for planning and coordinating safety and health measures and, in so far as is compatible with national laws and regulations, for ensuring compliance with such measures.（p123）
 
-## ⭐⭐ Line manager [laɪn ˈmænɪdʒə] 直线经理、直属上级
-
-> 考试里怎么用：2.2 ILO-OSH Organising（教材 p156）：*Line managers are accountable for health and safety in their areas — OSH is not just a specialist's job.* line manager 不是一个层级，而是一种身份：有直接下属、在指挥链上（中层经理、一线主管都可以是）。与之相对的是安全顾问这类专业角色——只提建议、没有指挥权。场景里"安全的事都推给安全顾问，经理们不管" → 指出安全责任在 line managers 身上，顾问只提供 competent advice；经理要对自己负责的区域问责。
->
-> English: Line managers are accountable for health and safety in their own areas; the H&S adviser only provides competent advice and does not take over the managers' responsibility.
-
-> 常见搭配：
-> - line managers are accountable for … 直线经理对……负责
-> - in their areas / within their area of control 在他们负责的区域内
-> - the line of command / chain of command 指挥链
-> - not just a specialist's job 不只是专职人员的事
-
-### 怎么区分：Senior manager / Line manager / Supervisor / H&S adviser
-
-| | Senior manager 高层 | Line manager 直线经理 | Supervisor 主管 | H&S adviser 安全顾问 |
-|---|---|---|---|---|
-| 是什么 | 一个层级（最高层） | 一种身份：有直接下属、有指挥权 | 一个层级（一线） | 专业／顾问角色 |
-| 有没有指挥权 | 有（战略层面） | **有**（对自己的下属） | 有（对班组） | **没有**，只提建议 |
-| 对谁的安全负责 | 整个组织 | **自己负责的区域和下属** | 自己的班组和作业区 | 不直接负责，提供 competent advice |
-| 和 1.6 的关系 | = directors + senior managers | 通常 = middle managers，也包括 supervisors | = first-line / front-line managers | 1.6 的 specific H&S positions |
-| 教材 | 1.6（p84–86） | **2.2（p156）** | 1.6（p88–89） | 1.6（p84）、1.7 |
-
-- 易混：line manager 和 middle manager 常常是同一个人，但角度不同——middle manager 讲**层级**，line manager 讲**有直接下属、有指挥权**。
-- 易混：line manager 和 H&S adviser：前者**有责任、有权力**，后者**只提建议**。
-
-- Line managers are accountable for health and safety in their areas — OSH is not just a specialist's job.（教材 p156）
-
 ## ⭐⭐ At … intervals [ˈɪntəvlz] 每隔一段时间、定期
 
 > 考试里怎么用：万能答题短语，各 Element 都能用。*initial and refresher training, reviewed at appropriate intervals*。场景里"培训只在入职时做一次" → 写 *refresher training should be provided at appropriate intervals*。写检查、审核、维护、风险评估回顾时加上 at regular / planned intervals，答案更具体；频率取决于风险高低（*depending on the level of risk*）。
@@ -2494,6 +2256,8 @@
 
 ## ⭐⭐ An accredited auditor [əˈkredɪtɪd] 经认可的审核员、认证审核机构
 
+> 各角色的区别和考法，见 mock_exams.md「三、场景职务 ↔ 教材角色速查」。
+
 > 考试里怎么用：一般不单独考，而是当作「理由」，解释为什么认证体系有用、非正式体系有缺陷。accredited auditor = 独立、有资质的外部审核员。注意：审核员被 accredited，企业被 certified；内部审核不能发证。
 >
 > **题型 1：说服管理层申请 ISO 45001 认证（p190 例题）**
@@ -2829,6 +2593,8 @@
 - Short-term actions are quick wins that immediately reduce risk at little cost (e.g. safety briefings, additional supervision, temporary guarding, or PPE).（p666）
 
 ## ⭐⭐ Lone worker 独自作业人员
+
+> 各角色的区别和考法，见 mock_exams.md「三、场景职务 ↔ 教材角色速查」。
 
 > 考试里怎么用：独自工作、身边没有直接或近距离监督的人（p484）。不一定在野外，在大楼里一个人值夜班也算。属于需要特别照顾的弱势人群（3.18）。独自作业本身不产生新危害，但会放大已有风险。
 >
@@ -3388,6 +3154,8 @@
 
 ## ⭐⭐⭐ Agency workers / Agency staff  劳务派遣工、中介临时工
 
+> 各角色的区别和考法，见 mock_exams.md「三、场景职务 ↔ 教材角色速查」。
+
 > 考试里怎么用：横跨 Element 1（义务与审查）、3.03（入职与培训）、3.18（风险评估弱势群体）的高频场景角色。核心考法是“用工单位不能因为对方是临时派遣工就降低安全标准”。
 
 > ⚠️ 易错：不要在答案里顺着场景说“因为是中介派来的，所以由中介全权负责”；用工单位对现场工作环境、入职交底、任务培训和日常监督负有直接责任。
@@ -3456,6 +3224,8 @@
 - High-quality first aid can prevent a minor injury from deteriorating into a severe or permanent...（p605）
 
 ## ⭐⭐⭐ Trade Union Safety Representatives 工会安全代表
+
+> 各角色的区别和考法，见 mock_exams.md「三、场景职务 ↔ 教材角色速查」。
 
 > 考试里怎么用：由工会任命或推选、代表一线员工参与安全健康沟通与协商的代表（无工会时为员工选举的 *elected worker representatives*）。贯穿 `1.4`（R164 权利）、`3.03`（培训）、`3.05`（协商与安全委员会）和 `Element 4`（检查、调查、审核）。
 
@@ -4092,6 +3862,324 @@
 
 - Job rotation can be introduced to share jobs and reduce monotony and boredom.（p377）
 
+# 3.7 Meaning of Hazard, Risk, Risk Profiling, and Risk Assessment（教材 p378–392）
+
+## ⭐⭐⭐ Hazard 危害 / Risk 风险 / Danger 危险
+
+> 考试里怎么用：场景题几乎每题都要从场景里**找出危害，再说清它带来的风险**。一个得分点的标准写法：
+> **危害（什么东西、在哪里）→ 会发生什么 → 谁会受伤 → 伤得多重**
+> *The step between the two seating areas (hazard) could cause workers carrying hot drinks (who) to trip (what happens), resulting in serious scalds (how bad).*
+> 只写 hazard 不写后果，或者只写「很危险」，都拿不到分。
+
+### Hazard 危害
+
+> 考试里怎么用：**会伤人的东西本身**（p378：*Something with the potential to cause harm*）。写具体：来源 + 在做什么 + 在哪里（3.09，p406）。
+> - ❌ *knife* ✅ *use of a sharp knife to cut boxes in the stockroom*
+> - ❌ *vehicles* ✅ *vehicles reversing out of spaces in the car park*
+
+> ⚠️ 易错：**缺少控制措施不是危害**。「没戴防割手套」「没有护栏」「没做风险评估」都是控制没做到，写在「现有控制是否充分」里，不写成危害。判断方法：这个东西本身能伤人吗？（p395；视频练习：*Operative not wearing a cut-resistant glove* ❌，*Use of a sharp knife* ✅）
+
+> **题型：场景里有哪些危害？（找危害是风险评估、违反义务、人的因素等题的第一步）**
+> 场景：咖啡馆（官方考官反馈）——台阶常绊倒人；下雨天把室外桌椅搬进通道；员工端着热饮穿过拥挤的座位区；咖啡机压力系统有故障，营业时间维修。
+> 逻辑：先列「东西」，再一个个连到后果和人。
+> - *The step to the second seating area, which customers and new workers have often tripped over.*
+> - *Extra tables and chairs placed in the walkways, narrowing the route for workers carrying trays.*
+> - *Hot drinks carried through crowded areas, which could scald workers and customers.*
+> - *The faulty pressure system of the coffee machine being repaired while the café is open.*
+
+> 常见搭配：
+> - identify the significant hazards 识别重大危害
+> - a trip / slip hazard 绊倒／滑倒的危害
+> - the hazard posed by … ……带来的危害
+
+### Risk 风险
+
+> 考试里怎么用：**可能性 + 严重程度**（p378）。评价题里用它来说明「为什么这个问题严重、应该先处理」：可能性为什么高（场景证据），后果为什么重（合理的最坏情况）。
+> *The risk is high: trips on the step have often been recorded in the accident book, and a fall while carrying hot drinks could cause serious scalds.*
+
+> ⚠️ 易错：**严重程度按「合理的最坏情况」（worst reasonable consequence）写**，不按理论上最坏，也不按最常见、最轻的（p380）。
+> - 办公室地上的电线 → 手腕骨折（不是「撞桌角死亡」，也不是「磕青一块」）
+> - 端热饮绊倒 → 手和手臂大面积烫伤（咖啡馆员工休息 5 周）
+> - 5 米以上高处坠落 → 死亡（p379），照实写
+
+> ⚠️ 易错：**可能性要看现有控制措施**（p388）。只挂了「小心台阶」的牌子、员工照样常绊倒 → 现有控制不够，可能性仍然高。
+
+> 常见搭配：
+> - the likelihood and severity of harm 伤害的可能性和严重程度
+> - the risk is not adequately controlled 风险没有得到充分控制
+> - reduce the risk to an acceptable level 把风险降到可接受的程度
+> - residual risk 剩余风险（采取措施后还剩下的风险，p388）
+
+### Danger 危险
+
+> 考试里怎么用：日常用语，**不是专业术语**，答题避免使用。只出现在固定说法里，比如 *serious and imminent danger*（1.4，C155 第 19 条：工人可以撤离）。其他时候用 hazard 和 risk。
+
+### 怎么区分：Hazard / Risk / Danger
+
+|  | Hazard 危害 | Risk 风险 | Danger 危险 |
+|---|---|---|---|
+| 是什么 | 会伤人的**东西** | 可能性 × 严重程度 | 日常说法 |
+| 咖啡馆例子 | 那级台阶 | 端热饮的员工绊倒烫伤：常发生，后果严重 | 「台阶很危险」 |
+| 答题里 | 找危害时写 | 说明后果和轻重时写 | 不写（固定说法除外） |
+
+- Hazard: Something with the potential to cause harm. Risk: The combination of the likelihood of a hazardous event and the potential severity of the harm the event could realise.（p378）
+- When we consider the "risk", we do NOT consider the worst possible consequence. … Instead, we consider the "worst reasonable" consequence.（p380）
+
+## ⭐⭐⭐ Risk assessment 风险评估
+
+> 考试里怎么用：两种考法，教材各给了一道例题。
+> 1. **为什么要做或改进风险评估**（p381，10 分）：用 p382 的好处，每个好处连到场景里没做风险评估造成的问题。
+> 2. **评价风险评估是否 suitable and sufficient**（p383，5 分）：拿 p384–385 的标准逐条对照场景。
+
+> **题型 1：Prepare notes for the management meeting on why the organisation should improve its risk assessments. (10)**（p381）
+> 场景：官方样卷——停车场车位不够，有人把车横停堵住别人；多次险兆和轻微碰撞；*No one has assessed the risks in the car park*；天黑后光线差，泛光灯坏了；有一名听力受损的员工。
+> 逻辑：p382 的好处 → 连到停车场。
+> - *A risk assessment would identify the hazards in the car park, such as vehicles reversing and blocked-in cars.*
+> - *It would show who is at risk, including pedestrians and the worker with impaired hearing who may not hear a reversing vehicle.*
+> - *It would help prioritise the risks, as reversing vehicles have already caused several near misses.*
+> - *It would check whether existing controls are adequate, such as the floodlights, which were not working.*
+> - *It would identify additional controls, such as reversing into spaces, which a worker suggested.*
+> - *Risk assessment is a core part of the ILO principles (C155 Article 16), and it would help the company meet its other legal duties, as the advisor believes it is breaking the law.*
+> - *Ultimately, it would help prevent injuries before someone is struck by a vehicle.*
+
+> **题型 2：Comment on the suitability and sufficiency of the organisation's risk assessment. (5)**（p383）
+> 场景：教材 p300–301 Vertex Logistics——运营经理写的分拣线风险评估，漏了清理堵塞时要断电上锁，主管常看着工人爬上运转中的传送带；新加夜班前，没评估对司机疲劳的影响，也没和员工协商。
+> 逻辑：p384–385 的标准逐条对照：有没有找出所有重大危害；有没有问受影响的员工；控制措施是否合理、剩余风险是否低；评估人是否有能力；情况变了有没有重新评估。
+> - *The assessment was not sufficient, as it missed the significant hazard of clearing jams on the sorting matrix.*
+> - *It did not include a safe isolation procedure, so the remaining risk was not low.*
+> - *Workers were not involved, otherwise they would have explained how jams are cleared in practice.*
+> - *It was not reviewed when the night shift was introduced, so driver fatigue was not considered.*
+> - *The operations manager may not have been competent to carry out the assessment.*
+
+> ⚠️ 易错：**风险评估的目的是让人采取行动**，不是为了守法或做文件（p383 Will's Insights）。场景里「有风险评估但没落实」，同样是不充分。
+
+> ⚠️ 易错：**suitable and sufficient 不等于面面俱到**：不用写琐碎、不切实际的风险，详细程度和风险高低相称（p384）。
+
+> 常见搭配：
+> - carry out / review a risk assessment 做／审查风险评估
+> - a suitable and sufficient risk assessment 适当且充分的风险评估
+> - the adequacy of existing controls 现有控制措施是否充分
+> - review the risk assessment after a change / an incident 变更或事故后审查风险评估
+
+> 笔记关联：
+> - 风险评估的五步：3.08–3.11（识别危害 → 评估风险 → 控制 → 记录 → 回顾，p386–389）
+> - 什么时候要重新评估：p389（新机器、新流程、人员变化、事故或险兆之后、执法行动之后、至少每年一次）
+
+- The main goal of risk assessment is not legal compliance or to produce paperwork. It is to identify risks that are not under control and to produce ACTION that reduces those risks.（p383）
+- A proper check was made. … You asked who might be affected. … You dealt with all the obvious significant risks … The precautions were reasonable, and the remaining risk is low. … You involved your workers or their representatives in the process.（p384–385）
+
+## ⭐⭐ Risk assessor 风险评估人
+
+> 考试里怎么用：**做风险评估的人，是一项任务，不是职位**：可能是直线经理、主管、安全顾问，高风险或技术复杂的要请外部专家（p384）。评价风险评估是否 suitable and sufficient 时看三件事：做的人有没有能力（p384、p387）；有没有组成团队、让员工代表和实际干活的工人参与（p387）；风险高的有没有请合格的专业人员（p384）。各角色的区别见 mock_exams.md「三、场景职务 ↔ 教材角色速查」第 4 部分。
+
+> ⚠️ 易错：**安全代表要参与风险评估，但不牵头、不负责**，负责的仍是管理层（p385）。
+
+> **题型：Comment on the suitability and sufficiency of the organisation's risk assessment. (5)**（p383；视频练习 DML 案例）
+> 场景：安全主管一个人做了车间的风险评估，没和机器操作工商量，也没去生产区看，只参照以前的文件。
+> *The health and safety officer carried out the assessment alone without consulting the machine operators or visiting the production area, so a proper check was not made and significant hazards were missed.*
+
+> 常见搭配：
+> - a competent risk assessor 有能力的风险评估人
+> - involve workers and their representatives in the risk assessment 让员工和员工代表参与风险评估
+> - input from suitably qualified professionals 合格专业人员的意见
+
+- The person carrying out the risk assessment should be competent.（p384）
+- Select a competent risk assessor and assemble a suitable team to assist them, ensuring it includes worker representatives and the workers who actually carry out the daily tasks.（p387）
+- They should not "lead" the process or take responsibility for it. But they should be involved, and you can ask for their views on risks and precautions.（p385）
+
+## ⭐ Risk profiling 风险概况分析
+
+> 考试里怎么用：很少单独考。场景里如果说「公司不知道该把钱和精力先花在哪里」，或「高层只看单个事故，不看整体」，可以用它：把**整个组织**的主要风险排出优先级，常见的（滑倒绊倒、人工搬运）和罕见但灾难性的（火灾、爆炸）都要考虑，结果记在 *risk register* 里，并定期审查（p390–392）。
+> *A risk profile would help senior managers rank the main threats across the company and decide where to allocate resources.*
+
+> ⚠️ 易错：**范围不同**。risk profiling 看整个组织或一个大的业务单元，**不用于一线的具体任务**；具体任务做 risk assessment（p380、p390）。
+
+> 常见搭配：
+> - carry out a risk profile 做风险概况分析
+> - a risk register 风险登记册（按风险从高到低排列）
+> - allocate resources to the key risks 把资源分配给主要风险
+
+- It is not something that is done for a frontline task.（p390）
+
+## ⭐⭐⭐ Incident（事件） = Accident（事故）+ Near miss（未遂）
+
+> 考试里怎么用：**事故是风险变成了现实，未遂是差一点变成现实**。考得最多的是「为什么要调查险兆」（官方样卷 Task 2）和「调查险兆怎样能防止这次事故」（官方考官反馈 Task 4）。
+> 得分思路：险兆和事故原因相同，只是运气好 → 调查能在伤人前找到原因 → 采取控制措施 → 发现同类险兆的趋势 → 鼓励报告。
+
+> ⚠️ 易错：问「为什么调查险兆」，**不写怎样调查**（步骤、根本原因的分类），考官说很多人这样写不得分（官方考官反馈 Task 4）。
+
+> **题型：What arguments can you give to convince the committee to investigate this car park near miss? (10)**（官方样卷 Task 2）
+> 场景：分心的工人鲁莽倒车，差点撞到同事；以前也多次有险兆和轻微碰撞；工人怕被怪罪不报告；运营经理说「这些年一直这样，没人受过重伤」。
+> - *The near miss had the same causes as an accident; only luck prevented a worker being struck.*
+> - *There have been previous near misses and minor collisions, which shows a pattern that could lead to a serious injury.*
+> - *Investigating would identify the causes, such as limited spaces, blocked-in cars and poor lighting, before someone is hurt.*
+> - *It would show workers that management takes their safety seriously, encouraging them to report without fear of blame.*
+
+> 常见搭配：
+> - report and investigate near misses 报告和调查未遂事件
+> - learn lessons before an injury occurs 在受伤前吸取教训
+> - identify trends 发现趋势
+
+### 怎么区分：Accident / Near miss / Incident
+
+|  | Accident 事故 | Near miss 未遂 | Incident 事件 |
+|---|---|---|---|
+| 有没有造成伤害或损失 | **有** | **没有**，只是差点 | 两种都包括 |
+| 要不要报告和调查 | 要 | **也要** | 要 |
+| 例子 | 工人被倒车撞伤 | 倒车差点撞到工人 | 以上两种都是 |
+
+> 笔记关联：
+> - QA.md 第一部分「险兆调查」
+> - 调查险兆不追责：2.2 ILO-OSH 2001，p163
+
+- keep records as required, including of accidents and incidents.（1.4，R164 第 15 段）
+
+## ⭐⭐⭐ So far as is reasonably practicable 在合理可行的范围内（SFAIRP）
+
+> **考试里怎么用：三类题都会用到，看到场景里有「钱、时间、麻烦」的借口，就该想到它。**
+> - **违反义务题**（C155 第 16 条、R164 第 10 段）：雇主的义务以「合理可行」为限 → 论证「这项措施合理可行，雇主却没做，所以违反了义务」
+> - **说服、财务题**：先论证「措施合理可行、不作为代价更大」，再列成本
+> - **建议、改进题**：说明你建议的措施为什么值得做
+>
+> **场景里的触发信号：** 经理以成本为由拒绝（*on the grounds of cost*）、怕耽误工期、说「只是临时的」「接受这个风险」、预算没批、「一直这样也没出过大事」。
+>
+> **得分写法：措施 → 代价小（具体）→ 和风险比（场景里的可能性 + 严重程度）→ 所以应该做／所以违反了义务**
+> *Rerouting the cables is reasonably practicable, as it is cheap and quick compared with the risk of workers tripping and suffering fractures, which is already happening.*
+
+> 怎么理解：practicable = 技术上做得到；加了 reasonably，就要把**风险**（可能性 + 严重程度）和**代价**（钱、时间、精力）放上天平比较。风险高，花很多也要做；只有代价**远远超过**风险才可以不做（p81）。
+
+> ⚠️ 易错：**只写 *it is reasonably practicable*，不写和什么比、为什么合理，拿不到分**。要把场景里的代价和风险都写出来。（官方样卷说明：*Single word answers or lists are unlikely to gain marks*）
+
+> ⚠️ 易错：**解释概念不得分，要用到场景上**。考官说有人只解释了义务，没说场景里怎么违反了。（官方考官反馈 Task 5）
+
+> ⚠️ 易错：**「没钱」「临时的」「会耽误工期」都不是理由**。Hull 市议会嫌 $31 的防滑靴太贵，3 年 11 起摔倒，罚款 $234,000（2.2，p153–154）；家具作坊为了不耽误三天工期拆掉锯片护罩（1.4，p53）。
+
+> ⚠️ 易错：**工人的义务不用 SFAIRP**，用 *reasonable care*（p81）：*Workers failed to take reasonable care for the safety of others.*
+
+> **题型 1：违反义务**（Element 1 Mock Task 1：*What are the possible breaches of ILO Recommendation 164 by both the employer and the workers? (10)*）
+> 场景：IT 公司呼叫中心，绊倒占事故一半以上；电暖器的电线拉过通道；运营总监说电线只是临时的，愿意接受这个风险；以成本为由拒绝给员工买保暖衣服。
+> 逻辑：义务 → 场景证据 → 措施合理可行 → 雇主没做。
+> *The employer failed to keep the workplace safe so far as is reasonably practicable, as trailing cables and boxes caused trips. Rerouting the cables and clearing the floor would be cheap and simple compared with the risk of injury, so the Director's view that the cables are "temporary" is not acceptable.*
+
+> **题型 2：说服管理层（财务理由）**（Element 1 Mock Task 2：*What financial arguments could you use to justify your proposals? (10)*）
+> 场景：同上。
+> 逻辑：老师的示范答案开头就是这两点：不作为代价更大；措施合理，不做可能被起诉。
+> - *The cost of inaction would be far greater than the cost of acting: keeping the floors clear is neither complicated nor expensive.*
+> - *The cost of sorting out the cables, boxes and heating would be considered reasonable by a court; failing to do what is reasonable could lead to legal action and fines.*
+
+> **题型 3：雇主违反了 C155 第 16 条的哪些义务**（官方考官反馈 Task 5 IG1 版，15 分）
+> 场景：咖啡馆，台阶常绊倒人，事故簿里多次记录；老板只挂了一块「小心台阶」的牌子。
+> 逻辑：牌子不够 → 还有合理可行的措施没做 → 违反「工作场所安全」的义务。
+> *The employer failed to keep the workplace safe so far as is reasonably practicable. Only a sign was put up, although marking the edge of the step and keeping the area clear of extra tables would be low-cost compared with the risk of workers falling while carrying hot drinks.*
+
+> 常见搭配（答题直接用）：
+> - … is reasonably practicable, as the cost is low compared with the risk of … ……合理可行，因为和……的风险相比代价很小
+> - the cost of inaction would be far greater than the cost of acting 不作为的代价远大于采取措施的代价
+> - cost is not a valid reason for failing to … 成本不是不采取……的正当理由
+> - weigh the risk against the cost, time, trouble and effort 把风险和成本、时间、麻烦、精力放在一起权衡
+> - the cost is not grossly disproportionate to the risk 代价和风险并非严重不成比例
+
+> 笔记关联：
+> - 1.4 C155 第 16 条、R164 第 10 段：雇主的义务以 SFAIRP 为限（违反义务题）
+> - 3.07 风险评估：评估要把风险降到「合理可行的最低程度」，p382、p388
+> - mock_exams.md 答题表达库第 8 类：说服管理层的 5 个论据
+> - Mock 1 错题：财务题漏掉了「合理可行、不作为代价更大」这几个论据（mock_exams.md）
+
+- Here, employers weigh the costs of following the duty against the risk involved. This includes considering time, effort, and money. The risk depends on how likely and serious the harm could be if the duty isn't followed. If the risk is low, the costs might also be low. But for higher risks, the costs are expected to be higher. If the costs are much more than the risk, then cheaper options should be thought about.（p81）
+- employers shall be required to ensure that, so far as is reasonably practicable[在合理可行的范围内], the chemical, physical and biological substances and agents under their control are without risk to health when the appropriate measures of protection are taken.（1.4，C155 第 16 条）
+- take all reasonably practicable measures[采取一切合理可行的措施] with a view to [旨在，以便] eliminating excessive physical[体力疲劳] and mental fatigue[精神疲劳];（1.4，R164 第 10 段）
+- the aim of the policy shall be to prevent accidents and injury to health arising out of, linked with or occurring in the course of work[与工作有关或在工作过程中发生的], by minimising[通过尽量减少], so far as is reasonably practicable, the causes of hazards[危害的成因] inherent in the working environment.（1.4，C155 第 4 条）
+
+### 怎么区分：义务的四个等级（教材 p80–82）
+
+|  | Absolute 绝对 | Practicable 可行 | Reasonably practicable 合理可行 | Reasonable 合理 |
+|---|---|---|---|---|
+| 措辞 | shall / must | so far as is practicable | so far as is reasonably practicable | reasonable care |
+| 考不考虑成本 | **不考虑** | **不考虑**，技术上做得到就要做 | **考虑**：风险和成本权衡 | 按常理 |
+| 用于谁 | 风险极高的事项 | 高风险、技术不断进步的领域 | **雇主**的大部分义务 | **工人**的义务 |
+| 答题里 | 很少用 | 很少用 | 违反义务题、说服题、建议题 | 写工人违反义务时用 |
+
+> 绝对义务（absolute）以外的三种都叫 qualified duties（有限定的义务）。
+
+## ⭐ Shall / Must 应当、必须（绝对义务）
+
+> 考试里怎么用：很少单独考。读条文时看到 shall / must，就知道这是**绝对义务**：不论成本、难度，都必须做到（p81）。答题里最有用的是 **C155 第 21 条**：*Occupational safety and health measures shall not involve any expenditure for the workers*（p61）。安全措施不能让工人花钱，雇主不能拿成本当理由。
+
+> ⚠️ 易错：**PPE 和安全措施让工人自己出钱，是直接违反，不用讨论合不合理可行**。
+
+> **题型：雇主违反了哪些义务？**（Element 1 Mock Task 1；Element 1 QUIZ 第 3 题 BrightSpark）
+> 场景：承包商的保安和设施人员被要求自己掏钱买公司品牌的保暖衣服；BrightSpark 要求工人自己付钱更换损坏的 PPE。
+> *The employer breached the duty to provide protective clothing free of charge, as contractors' staff had to pay for the branded warm clothing themselves.*
+
+> 常见搭配：
+> - free of charge / at no cost to the workers 免费、不让工人花钱
+> - an absolute duty 绝对义务
+
+- Here, employers must completely follow the duty, no matter how much it costs or how hard it is. This type of duty is usually written in laws with words like 'must' and 'shall.'（p81）
+- Occupational safety and health measures shall not involve any expenditure for the workers.（1.4，C155 第 21 条，p61）
+
+## ⭐ So far as is practicable 在可行的范围内
+
+> 考试里怎么用：读懂即可，答题很少用。比 SFAIRP 更严：**技术上做得到就必须做，不考虑成本**，多用于高风险、技术在不断进步的领域（p81）。
+
+> ⚠️ 易错：不要和 *reasonably practicable* 混。少了 reasonably，就**不做**风险和成本的权衡。
+
+- For this duty, what an employer has to do is based on what's currently known and possible, not on how much it costs or how hard it is. This is often used for managing high risks where technical solutions might change over time.（p81）
+
+## ⭐⭐ Without prejudice to 不影响……；在不影响……的前提下
+
+> 考试里怎么用：**共用场所和承包商题**里用：几家单位要合作，但**各家仍对自己的员工负责**，合作不等于免责，外包工作也不等于外包安全责任（R164 第 11 段，p66–67；1.8、1.9）。
+> 答题时不用写 *without prejudice to* 这个词，写它的意思：*Each employer remains responsible for the health and safety of its own workers.*
+
+> ⚠️ 易错：**两边都要写到**。场景里有两家单位时，一家没协作，另一家没管好自己的员工，是两个点，不要只写一边。
+
+> **题型 1：违反义务**（Element 1 Mock Task 1）
+> 场景：IT 公司总部常驻保安和设施承包商，承包商多次向运营总监反映寒冷和绊倒隐患，没人理；承包商的员工还要自己掏钱买保暖衣服。
+> - *The IT company failed to collaborate with the contractors sharing the workplace, as it ignored their repeated complaints about the cold and trip hazards.*
+> - *The contractors' employer remains responsible for its own staff, and breached its duty by making them pay for warm clothing.*
+
+> **题型 2：共用场所怎样合作**（视频练习 Riverside Housing，见 2.8）
+> 场景：搬进新办公楼，备用消防出口经常被楼里其他租户堵住。
+> *The association should agree emergency arrangements with the other tenants and the landlord, but it remains responsible for making sure its own staff can evacuate safely.*
+
+> 常见搭配：
+> - remain responsible for its own workers 仍对自己的员工负责
+> - cooperation does not remove each employer's duties 合作不免除各雇主的义务
+
+> 笔记关联：
+> - 1.8 共用场所：三个 C（communicate / coordinate / collaborate）
+> - 1.9 发包方和承包商：外包工作不等于外包安全责任，p111
+
+- whenever two or more undertakings[企业] engage in activities simultaneously at one workplace, they should collaborate in applying the provisions regarding occupational safety and health and the working environment, without prejudice to the responsibility of each undertaking for the health and safety of its employees. In appropriate cases, the competent authority or authorities should prescribe general procedures for this collaboration.[应当协作执行职业安全健康的相关规定，但不影响每个企业对其本单位员工安全健康所负的责任]（1.4，R164 第 11 段，p66）
+
+## ⭐⭐ ALARP（As Low As Reasonably Practicable）合理可行的最低程度
+
+> 考试里怎么用：风险评估的步骤 3 和步骤 5 都要用：控制措施要把风险降到**低**，或者合理可行的最低程度（p388）；回顾时要确认剩余风险仍然是这个水平（p389）。评价风险评估是否 suitable and sufficient 时，看措施做完后的**剩余风险**（residual risk）够不够低。
+> 句式：*The remaining risk should be reduced as low as reasonably practicable.*
+
+> ⚠️ 易错：**中等风险不能就这样留着**。HSG65 对 suitable and sufficient 的要求是剩余风险要「低」，中等风险要继续加措施（p384：*allowing a "medium" risk to exist is not acceptable*）。
+> *After the controls, the residual risk was still medium, so further controls were needed to reduce it to a low level.*
+
+> ⚠️ 易错：**答题不要只写缩写 ALARP**，写全称或直接写意思。
+
+> 常见搭配：
+> - reduce the risk as low as reasonably practicable 把风险降到合理可行的最低程度
+> - the residual risk is low / still medium 剩余风险低／仍为中等
+> - further controls are needed 还需要更多控制措施
+
+> 笔记关联：
+> - ⭐⭐⭐ So far as is reasonably practicable（本课上面，教材 1.5 p81）：同一架天平，SFAIRP 讲雇主要做到什么程度，ALARP 讲风险最后要降到多低
+> - ⭐⭐⭐ Risk assessment（3.7）：评价是否 suitable and sufficient
+
+- Ensure proposed controls reduce the risk to a low level—or as low as is reasonably practicable (ALARP)—and achieve full legal compliance.（p388）
+- Verify that the remaining risk level stays as low as is reasonably practicable.（p389）
+- The precautions were reasonable, and the remaining risk is low. This means that allowing a "medium" risk to exist is not acceptable.（p384）
+
+
+
+
+
+
 # 读懂即可的词（不用于答题表达）
 
 > 读教材遇到只需读懂、答题不用的词，加到这张表里，「课」写所在课号。
@@ -4207,3 +4295,5 @@
 | 3.6 | Nauseous [ˈnɔːziəs] | 感到恶心、想吐的 | 身体不适导致注意力下降，增加操作失误的可能性 | p373 |
 | 3.6 | Perceptual [pəˈseptʃuəl] | 感知方面的、知觉的 | perceptual disability 感知障碍，例如听力障碍可能使员工听不到车辆倒车警报 | p373 |
 | 3.6 | Impede [ɪmˈpiːd] | 妨碍、阻碍 | impede safe performance 妨碍安全操作；impede communication 妨碍沟通 | p373–374 |
+| 3.07 | Mitigate / Mitigation | 减轻、降低（风险或伤害） | 读懂即可，答题写 reduce / control the risk；mitigate the harm 指事故后减轻伤害（如及时急救，3.23 p605），和 prevent（防止发生）不同 | p380、p382、p377 |
+| 3.07 | Trivial / Fanciful | 琐碎的（会发生但后果很轻）／想象出来的（几乎不会发生） | suitable and sufficient 的标准：风险评估只关注重大风险，不写纸划伤、陨石砸中这类风险；答题写 the assessment should focus on the significant risks | p384 |

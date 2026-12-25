@@ -268,6 +268,21 @@ Note：只写职责，**不写管理体系，也不写法律义务**。
 
 考官说：很多人把这题写成了「怎样调查事故」，或者写成风险评估。要写的是调查险兆**能怎样防止事故**：吸取教训、发现可能的后果、找到合适的控制措施。
 
+## 风险评估 Risk assessment
+
+**教材例题：** *Prepare notes for the management meeting on why the organisation should improve its risk assessments. (10)*（p381）；*Comment on the suitability and sufficiency of the organisation's risk assessment. (5)*（p383）
+
+| 分析角度 | 场景线索 | 课程与页码 |
+|---|---|---|
+| 为什么要做或改进 | 没做风险评估；险兆反复发生；不知道谁有风险 | 3.7 Meaning of Hazard, Risk, Risk Profiling, and Risk Assessment，p382–383 |
+| 是否 suitable and sufficient | 没去现场；没问员工；漏了重大危害；风险都定为「中等」就接受了 | 3.7 Meaning of Hazard, Risk, Risk Profiling, and Risk Assessment，p384–385 |
+| 谁来做 | 一个人在办公室完成；评估人能力不够；员工代表没参与 | 3.7 Meaning of Hazard, Risk, Risk Profiling, and Risk Assessment，p384–387 |
+| 有没有及时更新 | 新机器、新流程、加夜班、发生事故或险兆之后没重新评估 | 3.7 Meaning of Hazard, Risk, Risk Profiling, and Risk Assessment，p389 |
+| 措施够不够 | 现有控制不够；剩余风险仍然中等；以成本为由不加措施 | 3.7 Meaning of Hazard, Risk, Risk Profiling, and Risk Assessment，p384、p388；1.5 Where You Can Find Information on National Standards，p81 |
+| 做了有没有落实 | 风险评估存档了，现场照旧 | 3.7 Meaning of Hazard, Risk, Risk Profiling, and Risk Assessment，p383 |
+
+**相关易错点：** 3.7
+
 # ELEMENT 1:WHY
 
 ## 1.1 Moral Expectations（教材 p11–27）
@@ -2303,3 +2318,167 @@ organisational、job、individual。工人出错（*mistakes*）或违规（*vio
 ![3.6 视频：怎样答人的因素的考题](img/3.6-video-exam-questions-human-factors.png)
 
 ![3.6 视频：Task 7 人的因素考题（Garden Space）](img/3.6-video-exam-task7-garden-space.png)
+
+## 3.7 Meaning of Hazard, Risk, Risk Profiling, and Risk Assessment（教材 p378–392）
+
+**大纲：** *Apply the principles of the risk assessment process*；*Produce a suitable and sufficient risk assessment*（这一课讲概念、目的和「适当且充分」的标准；五个步骤在 3.8–3.11 展开。GIC1 和 GIC2 都考）
+
+### 考试重点
+
+#### ⭐⭐⭐ 评价风险评估是否 suitable and sufficient（p384–385）
+教材 p383 例题考的就是这个。HSG65 的五条标准，评价场景里的风险评估时逐条对照：
+1. *A proper check was made*：真的去现场看了、问了，不是坐在办公室抄旧文件
+2. *You asked who might be affected*：问了会受影响的人
+3. *You dealt with all the obvious significant risks*：重大风险都处理了，不写琐碎（*trivial*）或想象出来的（*fanciful*）风险
+4. *The precautions were reasonable, and the remaining risk is low*：剩余风险要「低」，**中等风险不能接受**（*allowing a "medium" risk to exist is not acceptable*）
+5. *You involved your workers or their representatives*：员工或代表参与；安全代表参与但不牵头、不负责
+
+另外：评估人要有能力（*competent*）；详细程度和风险高低相称；在合理的时间内保持有效（p384）。
+
+#### ⭐⭐⭐ 为什么要做风险评估（p382–383）
+教材 p381 例题考的就是这个。好处：识别危害；排出风险的优先级；知道谁会受伤、怎样受伤；看现有控制够不够；找出还要加的控制措施；守法（C155 第 16 条、SFAIRP）；最终防止伤害和疾病。
+
+Will's Insights（p383）：*The main goal of risk assessment is not legal compliance or to produce paperwork. It is to identify risks that are not under control and to produce ACTION that reduces those risks.*
+意思是风险评估是用来改变现场的，不是用来存档的。做了不落实，等于没做。课程里的反面例子：钢结构倒塌案例里，客户收到 RAMS 直接归档没看，压死了一名工人（1.10，p137）；官方样卷里，合同经理说方针「只在第三方需要时才拿出来」，是同一种把安全文件当摆设的心态。
+
+#### ⭐⭐⭐ 四个概念的区别（p378–381）
+- *hazard*：会造成伤害的东西，是伤害的来源（*something with the potential to cause harm*）
+- *risk*：伤害的可能性 × 严重程度（*likelihood* × *severity*）
+- *risk assessment*：针对**一个具体**的工作场所、活动、设备或情况，评估风险、看现有控制够不够、决定加什么措施、判断剩余风险能不能接受
+- *risk profiling*：把**整个组织**面临的威胁排出优先级，决定资源先投到哪里；结果写进 *risk register*（p390–392）
+
+用咖啡馆串起来：台阶是 hazard；端热饮的员工被台阶绊倒烫伤，可能性高、后果严重，这是 risk；单独评估「在座位区上热饮」这项工作，是 risk assessment；老板把绊倒、烫伤、压力设备、员工疲劳、承包商维修放在一起排优先级，是 risk profiling。
+类比：risk profiling 像给公司做整体法律风险排查，risk assessment 像逐份审一份合同。
+
+#### ⭐⭐ 严重程度按「合理的最坏情况」算（p379–380）
+*we consider the "worst reasonable" consequence*：不按理论上最坏（任何事理论上都能致死），也不按最常见、最轻的那种，而是现实中可能发生的最严重后果。
+- 办公室地上的电线：合理的最坏情况是手腕骨折
+- 端热饮绊倒：手和手臂大面积烫伤（咖啡馆员工休息 5 周）
+- 5 米以上高处坠落：死亡（p379），照实写
+
+#### ⭐⭐ 风险评估的五个步骤（p386–389）
+HSE 原版的说法（视频练习用这一版）：
+1. *Identify the hazards*
+2. *Decide who might be harmed and how*
+3. *Evaluate the risks and decide on precautions*
+4. *Record the significant findings*
+5. *Review the findings*
+
+教材 p386 把第 2 步并进第 1 步，写成：识别危害 → 评估风险 → 控制风险 → 记录 → 回顾。每一步的具体内容在 3.8–3.11 学。
+开始前要指定有能力的评估人、组成团队（含员工代表和实际干活的工人）、划定范围（p387）。
+
+#### ⭐⭐ 什么时候要重新评估（p389）
+新机器、流程或人员变化；事故或险兆之后；健康监护结果、员工反馈、法律或指南变化、执法行动之后；没有变化也要定期回顾，一般至少每年一次。
+
+#### ⭐ 合理可行（SFAIRP）和 ALARP（p382、p388–389）
+- p382：*"so far as is reasonably practicable" implies that employers must weigh the level of risk against the costs involved*。practicable 是技术上做得到；加了 reasonably，就要把风险和代价放上天平：风险高，花很多也要做；代价远远超过风险，才可以不做（1.5，p81）。
+- ALARP：风险要降到合理可行的最低程度。SFAIRP 讲雇主要做到什么程度，ALARP 讲风险最后要降到多低，是同一架天平。
+- 详细的考法见 HSE_eng.md 的 SFAIRP、ALARP 词条。
+
+#### ⭐ GIC2 项目的风险评估表（p380）
+「危害」一列只写 hazard，「谁会受伤、怎样受伤」一列才写 risk。GIC1 用不到表格，但评价风险评估时，「把危害和风险写混了」也是一个可以指出的问题。
+
+### 易错点
+
+1. **不是危害的三类东西**（p378、p395；视频练习两道题）
+   - 考点：hazard 是可能造成伤害的东西，题目常把「缺少控制措施」和「伤害的结果」混在选项里。
+   - 我错在哪：选了 *Work-related mental ill-health* 和 *Dog bite suffered by Royal Mail worker*。前者是员工已经得的病，题目解释说 *more of a health effect*，造成它的危害是 *Culture of bullying and unrealistic work demands*；后者是已经发生的受伤，题目解释说 *This is an injury, not a hazard*，伤人的是 *Aggressive dog*。另一道题里，*Operative not wearing a cut-resistant glove* 是缺少控制措施，危害是 *Use of a sharp knife*。
+   - 用一条链来分：危害（霸凌和不合理的工作要求／有攻击性的狗／锋利的刀）→ 发生了什么（长期压力／狗扑向邮递员／刀滑了）→ 伤害（心理疾病／被咬伤／割伤）。题目问危害，要的是最左边那一环。
+   - 三类看起来像危害、其实不是：缺少控制措施（没戴手套、没有护栏）；伤害的结果（被咬伤、心理疾病）；写得太笼统（*mental ill-health*）。判断方法：这个东西本身能伤人吗？
+   - 另外，霸凌、工作压力、顾客辱骂这类看不见的东西也算危害，叫心理社会危害（*psychosocial hazards*，3.8 p394）。
+
+2. **HSG65 的五条标准，选项只改一个词就是错的**（p384–385；视频练习，得分 1/5）
+   - 考点：suitable and sufficient 的五条标准要记准原话。
+   - 我错在哪：选了三个改过词的干扰项，漏了一个正确项。
+     - *The precautions were reasonably practicable* 是错的，原话是 *The precautions were reasonable, and the remaining risk is low*。HSG65 比 SFAIRP 更严，要求剩余风险是「低」（p384：*the risk should not just be reduced so far as is reasonably practicable. It should be reduced to "low"*）。
+     - *You involved your management* 是错的，原话是 *your workers or their representatives*。
+     - *You asked who was involved* 是错的，原话是 *who might be affected*。
+     - 漏选了 *You dealt with all the obvious significant risks*。
+   - 记法：看现场（proper check）→ 问受影响的人（who might be affected）→ 处理重大风险（significant risks）→ 措施合理、剩余风险低（remaining risk is low）→ 员工参与（workers or representatives）。
+
+3. **风险评估的五步和风险概况分析的五步不要混**（p386–391；视频练习，得分 0/5）
+   - 考点：两者步骤相似，范围不同。风险评估针对具体活动，风险概况分析针对整个组织。
+   - 我错在哪：选了 *Gather Information*、*Identify Risks*、*Control Measures*，题目都标注 *This is a step to Risk Profiling*；漏选了 *Identify who might be harmed and how*、*Record the significant findings*、*Review the findings*。
+   - 风险概况分析的五步（p391）：*Gather Information* → *Identify Risks* → *Who Might Be Affected* → *Control Measures* → *Report, Record and Review*（做成 risk register）。
+   - 风险评估的五步（HSE 原版）：*Identify the hazards* → *Who might be harmed and how* → *Evaluate the risks and decide on precautions* → *Record the significant findings* → *Review*。
+   - 区分方法：风险评估从 **hazards** 开始，第三步是「评估风险并决定措施」；风险概况分析从**收集信息**开始，识别的是整个组织的 **risks**，控制措施单独作为一步。
+
+4. **评价风险评估时，「重大风险没处理」和「没有及时更新」是两个点**（p384、p389；视频练习 DML 案例，得分 3/4）
+   - 考点：同一个场景里会有好几条标准同时不满足，要分开写。
+   - 我错在哪：漏选了 *Not all the obvious significant risks were dealt with*。
+   - 场景里的证据是：没考虑重物搬运和高速切割机；三次险兆的油污滑倒隐患被忽略、没有措施；新切割机缺防护罩没被识别为重大危害。这些是「重大风险没处理」。「没及时更新」说的是另一件事：只参照旧文件，没检查近 12 个月新装的机器。
+
+5. **中等风险不能就这样接受**（p384）
+   - 考点：HSG65 要求剩余风险是「低」。
+   - DML 的风险评估把所有风险都定为「中等」并认为可以接受、不需要更多措施，这本身就不是 suitable and sufficient。
+
+6. **有风险评估但没落实，也不是适当且充分**（p383 Will's Insights）
+   - 场景里「文件齐全，事故照样发生」「风险评估只是为了应付检查或客户」，都可以用这一点评价。
+
+7. **严重程度不要往轻了写，也不要写成理论上最坏**（p380）
+
+8. **评估人要有能力，员工要参与**（p384–387）
+   - 场景里风险评估由一个人在办公室完成、没问操作工，就说明这两条都没做到。
+
+### 练习题
+
+#### Q1 ⭐⭐ *Prepare notes for the management meeting on why the organisation should improve its risk assessments. (10)*（教材 p381 例题）
+
+**场景：** 借用官方样卷（场景细节见 3.1 Q1）。停车场车位不够，有人把车横停堵住别人；多次险兆和轻微碰撞，工人怕被怪罪不报告；*No one has assessed the risks in the car park*；天黑后光线差，泛光灯坏了，没人报告；有一名员工听力受损；有工人建议大家都倒车入位。
+
+**问什么：** 给管理层准备会议要点，说明**为什么要改进风险评估**。
+
+**涉及哪些方面：**
+- 为什么要做风险评估：3.7 Meaning of Hazard, Risk, Risk Profiling, and Risk Assessment，p382–383
+- 谁会受伤、弱势人群：3.7，p388
+- 合理可行：1.5 Where You Can Find Information on National Standards，p81
+- 道德、法律、财务理由：1.1 Moral Expectations，p13–16；1.2 The Financial Costs of Incidents，p29–34
+
+**怎么写：** p382 的一个好处 → 连到停车场里的一件事。最后可以补一两句道德和财务理由。
+
+**示范：**
+1. *A risk assessment would identify the hazards in the car park, such as vehicles reversing out of spaces and cars blocked in by others.*
+2. *It would identify who is at risk, including pedestrians walking to their cars and the worker with impaired hearing, who may not hear a reversing vehicle.*
+3. *It would help prioritise the risks, as reversing vehicles have already caused several near misses and minor collisions.*
+4. *It would check whether existing controls are adequate, such as the floodlights, which were not working.*
+5. *It would identify additional controls, such as everyone reversing into spaces, as one worker suggested.*
+6. *Risk assessment is a core part of the ILO principles under C155 Article 16, and would help the company meet its legal duties.*
+7. *Workers would be involved in the assessment, which would encourage them to report near misses rather than fear blame.*
+8. *Controls such as repairing the lights are reasonably practicable, as the cost is low compared with the risk of a pedestrian being struck.*
+9. *Preventing an injury would avoid uninsured costs such as sick pay, investigation time and possible fines.*
+10. *Most importantly, it would lead to action that prevents someone being seriously injured or killed in the car park.*
+
+#### Q2 ⭐⭐⭐ *Comment on the suitability and sufficiency of the organisation's risk assessment. (5)*（教材 p383 例题；场景用视频练习的 DML 案例）
+
+**场景：** Dale Manufacturing Ltd，35 人的小型工程公司，给汽车行业加工金属零件。安全主管最近给车间做了风险评估，没有和机器操作工商量，也没去生产区看；评估参照以前的文件，没有检查近 12 个月新装的机器。评估没考虑重物搬运和高速切割机作业，也忽略了油污导致滑倒的风险，而这个风险最近已经造成三次险兆，一直没有控制措施。评估结论是所有风险都是「中等」，可以接受，不需要更多措施。评估之后，两名工人反映一台新切割机缺少防护罩，这个也没被识别为重大危害。
+
+**问什么：** 评价这份风险评估**是否适当且充分**。5 分，逐条对照标准写。
+
+**涉及哪些方面：**
+- suitable and sufficient 的标准：3.7 Meaning of Hazard, Risk, Risk Profiling, and Risk Assessment，p384–385
+- 评估人的能力和团队：3.7，p387
+- 什么时候要重新评估：3.7，p389
+
+**怎么写：** 一条标准 → 场景里哪件事没做到 → 后果。正面的点场景里几乎没有，所以以负面为主。
+
+**示范：**
+1. *A proper check was not made, as the officer did not visit the production area and relied on previous documentation.*
+2. *The machine operators, who are affected by the risks, were not consulted, so hazards they know about were missed.*
+3. *Not all the obvious significant risks were dealt with, such as heavy lifting, high-speed cutting machines and the missing guard on the new cutting machine.*
+4. *The slip risk from oil spills was ignored, even though it had caused three recent near misses, and no controls were introduced.*
+5. *The assessment was not up to date, as the new machinery installed over the last 12 months was not inspected.*
+6. *Concluding that all risks were "medium" and acceptable is not sufficient, as the remaining risk should be reduced to a low level.*
+
+### 视频练习截图
+
+![3.7 视频练习：四个概念的定义（12/12）](img/3.7-quiz-definitions.png)
+
+![3.7 视频练习：哪些是危害（2/4）](img/3.7-quiz-which-are-hazards.png)
+
+![3.7 视频练习：HSG65 suitable and sufficient 的标准（1/5）](img/3.7-quiz-hsg65-suitable-sufficient.png)
+
+![3.7 视频练习：风险评估的五个步骤（0/5）](img/3.7-quiz-5-steps-risk-assessment.png)
+
+![3.7 视频练习：DML 案例场景](img/3.7-quiz-dml-scenario.png)
+
+![3.7 视频练习：DML 风险评估哪里不适当（3/4）](img/3.7-quiz-dml-answers.png)
